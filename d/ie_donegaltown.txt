@@ -1,0 +1,19 @@
+@ie_donegaltown|54.5|-8.3|ie|Donegal Town
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lough Eske Castle|h|5|124|Lough Eske|F94 HX59||1g8|1st||1
+Abbey Hotel|h|3|113|The Diamond|F94 AP8W||16q|1gk||1
+Central Hotel, Conference and Leisure Centre|h|3|112|The Diamond, The Diamond|F94 X79D|||||1
+Mill Park Hotel|h|4|110|The Mullins, Killybegs Road|F94 HD99||189|1ek||1
+Harvey's Point|h|4|91|Friary, Lough Eske|F94 E771||1ik|1wk||1
+The Cliffe at the Quay Townhouse|mh||3|Quay Street|F94 K4V9||163|1g8|o
+Ardlenagh View B&B|mh||||||112|1ek|o
+Cove Lodge B&B|mh||||||10p|1i4|o
+Donegal Town Hostel|ah||||||17e|1cc|o
+Haywoods Bed & Breakfast|mh||||||16m|1jw|o
+Island View House B&B|mh||||||146|1f6|o
+Rosearl Bed & Breakfast|mh||||||15a|1gt|o
+The Arches|mh|||Ardatowel, Co.Donegal|F94 EP28||1jt|253|o
+The Water’s Edge Bed & Breakfast|mh||||||15n|1ff|o
+Donegal Estuary Holiday Homes|x|||Rossylongan|F94 V2NO||||m|1
+Donegal House|x|||The Diamond|F94 VWR2||16s|1gu|m|1
+Donegal Manor|x|||Donegal Manor, Clarcarricknagun|F94 XV60||||m|1

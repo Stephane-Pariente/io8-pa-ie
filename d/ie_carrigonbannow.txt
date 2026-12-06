@@ -1,0 +1,6 @@
+@ie_carrigonbannow|52.1|-6.9|ie|Carrig-on-Bannow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Carrig House|mh|3|2|The Cross|Y35 EN28|||||1
+Ambrose Mews B&B|mh||||||13v|1t3|o
+Maison d'hôtes (nom non renseigné)|mh||||||w6|147|mo
+Maison d'hôtes (nom non renseigné)|mh||||||126|1a4|mo

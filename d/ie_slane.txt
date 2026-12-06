@@ -1,0 +1,16 @@
+@ie_slane|53.6|-6.7|ie|Slane
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Conyngham Arms Hotel|h|3|15|Main Street|C15 HN52||u6|175||1
+The Millhouse|h|3|15|The Old Mill|C15 FFK7||sk|19f||1
+Boyne House Slane|mh|4|10|Chapel Street|C15 P657|||||1
+Slane Farm Hostel|ah|||Harlinstown|C15 X3XH|||||1
+The Fáilte B&B|mh||||||un|163|o
+Tankardstown House|x||6|Rathkenny|C15 D535||||m|1
+Boyne Valley Villages|x|||Orchard Way|C15 P5FK||||m|1
+Devlin's Cottage|x|||Lobinstown|C15 EF64||||m|1
+Old Post Office|x|||Main Street|C15 RYP1||||m|1
+Rock Farm Slane|x|||Fennor|C15 FNP4||||m|1
+Slane Castle|x|||Slane Castle|C15 XP83||||m|1
+Slane Farm Cottages|x|4||Harlinstown|C15 X3XH||||m|1
+Tankardstown Hospitality|x|||Tankardstown Estate, Rathkenny|C15 D535||||m|1
+Tankardstown Lodge|x|||Rathkenny|C15 D535||||m|1

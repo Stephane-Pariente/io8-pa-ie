@@ -1,0 +1,3 @@
+@ie_rathgormack|0|0|ie|Rathgormack
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rathgormack Hostel & Hiking Centre|x|||Rathgormack Community Centre|E32 FY67||||m|1

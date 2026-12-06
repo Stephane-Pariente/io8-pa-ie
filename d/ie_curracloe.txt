@@ -1,0 +1,4 @@
+@ie_curracloe|52.2|-6.5|ie|Curracloe
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hotel Curracloe|h|2|29|Ballaghablake|Y21 T2R2||1hr|tg||1
+Robin Hill Bed and Breakfast|mh||||||1ho|t5|o

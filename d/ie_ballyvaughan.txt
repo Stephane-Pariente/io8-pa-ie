@@ -1,0 +1,19 @@
+@ie_ballyvaughan|52.9|-9.3|ie|Ballyvaughan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hylands Burren Hotel|h|3|32|The Square|H91 EY00||1nt|15x||1
+Wild Atlantic Lodge|h||22|Main Street|H91 HD90||1ny|165||1
+Gregans Castle Hotel|h|4|21|Gragan East|H91 CF60|||||1
+Burren Atlantic Hotel|h|3|20|Old Coast Road|H91 T44P||1oj|14q||1
+Barrymor Twin, Family and Double Room|mh||||||1mx|18d|o
+Dolmen Lodge|mh||||||1mn|19a|o
+Drumcreehy House|mh||||||1qh|1d7|o
+Gregan's Castle Hotel|h|||Gregan's East|H91 CF60||1d3|w5|o
+Oceanville|mh||||||1p6|148|o
+Rusheen Lodge|mh||||||1lb|146|o
+The Wildflower|mh||||H91 HD90||1nz|166|o
+Ballyvaughan Cottages|x|3||Knocknagroagh|H91 YD68||||m|1
+Burren Court Lodge|x|||Dooneyvarden, Corkscrew Hill|H91 TXP6||||m|1
+Cappabhaile House|x|||Newtown|H91 TC59||1ku|12x|m|1
+Country Cottages|x|3||Bishop's Quarter|H91 AEX9||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1p1|14i|mo
+Monks|x|||Lisnanard|H91 W9TN||||m|1

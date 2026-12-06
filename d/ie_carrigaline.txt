@@ -1,0 +1,7 @@
+@ie_carrigaline|51.7|-8.5|ie|Carrigaline
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Carrigaline Court Hotel and Leisure Centre|h|4|91|Main Street|P43 RH21||w8|tx||1
+Fernhill Lodge|h||38|Fernhill Road|P43 Y018||104|xo||1
+Chestnut Lodge|mh|||Shannonpark|P43 D702||10p|sj|o
+Shannon Park House|mh|||Cork Road|||yu|t6|o
+Maison d'hôtes (nom non renseigné)|mh||||||101|xb|mo

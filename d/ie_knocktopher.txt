@@ -1,0 +1,5 @@
+@ie_knocktopher|52.3|-7.4|ie|Knocktopher
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Carrolls Hotel|h|2|10|Main Street|R95 X82T||1fo|1el||1
+Abbey House B & B|mh||6|Jerpoint Hill|||1mu|1v4|o
+Oldtown House|mh||||||1ph|1gq|o

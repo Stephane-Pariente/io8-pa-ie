@@ -1,0 +1,6 @@
+@ie_carrickonsuir|52.2|-7.7|ie|Carrick-On-Suir
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Carraig|h|3|23|33-36 Main Street|E32 HT32||14e|27w||1
+Rathgormack Hostel|ah||||||tn|1jo|o
+Hôtel (nom non renseigné)|h||||||15h|1dj|mo
+Millvale Old Mill|ch||||||114|1uw|mo

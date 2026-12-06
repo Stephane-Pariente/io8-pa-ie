@@ -1,0 +1,11 @@
+@ie_leenane|53.4|-9.9|ie|Leenane
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Delphi Resort|h|4|51|Tawnyinlough|H91 DP08||1pr|14b||1
+Leenane Hotel|h|3|49|Clifden Road|H91 NH93||1i3|1i6||1
+Glen Valley House|mh||||||1dg|168|o
+Killary Adventure Company|ah||||||1hj|10b|o
+Delphi Lodge|x||13|Tawnyinlough|H91 R5Y6||1sd|16i|m|1
+Killary Adventure Centre|x|||Derrynacleigh|H91 PY61||||m|1
+Otter Hostel|x|||Derrynasliggaun|H91 TP63||||m|1
+The Killary Lodge|x|||Derrynasliggaun|H91 A2RY||||m|1
+Wild Atlantic Hostel|x|||Delphi Resort, Tawnyinlough|H91 DP08||||m|1

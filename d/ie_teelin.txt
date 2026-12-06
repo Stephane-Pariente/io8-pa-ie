@@ -1,0 +1,3 @@
+@ie_teelin|0|0|ie|Teelin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Rusty Mackerel Bar, Restaurant & Accommodation|x|||Cruachlann|F94 VP99||||m|1

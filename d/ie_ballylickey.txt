@@ -1,0 +1,9 @@
+@ie_ballylickey|51.6|-9.6|ie|Ballylickey
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Seaview House Hotel|h|4|25|Ballylickey|P75 N283|||||1
+Aran Lodge|mh|3|4|Reendesert|P75 P294||y7|17z||1
+Ard Na Greine B&B Ballylickey|mh||||||12n|1bi|o
+Bantry Bay Haven|mh||||||wi|186|o
+Green Lodge|mh||||P75KV09||147|1ev|o
+Ouvane Falls|h||||||y9|18e|o
+Ardnagashel Estate|x|3||Ardnagashel|P75 TK27||||m|1

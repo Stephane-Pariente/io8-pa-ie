@@ -1,0 +1,6 @@
+@ie_crosshaven|51.6|-8.5|ie|Crosshaven
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bellevue B&B|mh||||||1f1|1ix|o
+Crosshaven House|mh||||||1jv|1kw|o
+The Royal Cork Yacht Club|x|||Lower Road|P43 HD40||||m|1
+Whispering Pines|x|||Carrigaline Road|P43 EP64||1kq|1f4|m|1

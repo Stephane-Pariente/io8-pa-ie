@@ -1,0 +1,11 @@
+@ie_ballyshannon|54.3|-8.4|ie|Ballyshannon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Dorrians Imperial Hotel|h|3|47|Main Street|F94 TKA4|||||1
+Cavangarden House|mh|3|6|Cavangarden|F94 AK25||1s6|1w0||1
+Elm Brook|mh|3|4|East Port|F94 DK03||1jb|1ni||1
+Dorrian's Imperial Hotel|h||||||1k5|1lx|o
+Randwick B&B|mh||||||1ii|1f2|o
+Boortree Touring & Camping|x|||Rossnowlagh Lower|F94 W64W||||m|1
+Campview Farm|x|4||Campview Farm, Campview House|F94 X4H1||||m|1
+Lakeside Caravan and Camping Park|cp|4||Belleek Road|F94 T9RY||||m|1
+The Castle Lookout|x|||Wardtown Castle|F94 C1W7||||m|1

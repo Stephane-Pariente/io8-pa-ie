@@ -1,0 +1,16 @@
+@ie_sneem|51.7|-10.1|ie|Sneem
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Parknasilla Hotel|h|4|89|Parknasilla|V93 EK71||we|1qm||1
+Sneem Hotel|h|4|69|Drimna Beg|V93 XV44|||||1
+Coomassig View|mh|4|4|Inchinaleega West|V93 XY83||12i|1ft||1
+Sneem River Lodge|mh|4|4|Inchinaleega|V93 AP92||11p|1hw||1
+An Glaisin B&B|mh||||||z0|1xo|o
+Bank House|mh||||||12i|1ja|o
+Sneem Leisure Village|mh||||||11y|1hu|o
+The Stone House|mh||||||12i|1iy|o
+Courtyard Lodges at Parknasilla|ap|4||Parknasilla Resort|V93 EK71||||m|1
+Goldens Cove Lodge|ch||||||10u|1je|mo
+Goldens Cove Self Catering Apartments|ap||||||10y|1jw|mo
+Sneem Studios|ap||||||12o|1j3|mo
+The Woodland Villas at Parknasilla Resort & Spa|x|4||Parknasilla Resort|V93 EK71||||m|1
+Winnies Cottage|x|4||Tahilla|V93 H4X0||||m|1

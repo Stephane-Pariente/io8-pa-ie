@@ -1,0 +1,8 @@
+@ie_cootehill|53.9|-7.3|ie|Cootehill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Errigal Country House Hotel|h|4|29|Cavan Road, Errigal|H16 KX07||19w|1iu||1
+Killyliss Country House|mh||||||1fi|2c1|o
+The Manse B&B|mh||||||1cd|1ny|o
+An Maide Bán|x|||An Maide Bán, Maudabawn|H16 FH33||||m|1
+Chalet (nom non renseigné)|ch||||||1ed|1mw|mo
+Orchard View Holiday Home|x|4||Middle Chapel, Corcreeghagh|H16 PY18||||m|1

@@ -1,0 +1,4 @@
+@ie_laytown|53.5|-6.4|ie|Laytown
+Highfield House B&B|mh||||||1fw|180|o
+Tara House|mh||||||1e3|194|o
+The Cottages|mh||||||1gu|17o|o

@@ -1,0 +1,3 @@
+@ie_carna|0|0|ie|Carna
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Sonas|mh|3|4|Carna|H91 A3AW|||||1

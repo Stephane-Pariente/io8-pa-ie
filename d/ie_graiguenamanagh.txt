@@ -1,0 +1,5 @@
+@ie_graiguenamanagh|0|0|ie|Graiguenamanagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Waterside House|mh|3|10|The Quay|R95 XH3K|||||1
+Brandon View House|mh|4|4|Ballyling Lower|R95 E4PD|||||1
+Mount Brandon Cottages|x|4||Mount Brandon, Tinnahinch|R95 P046||||m|1

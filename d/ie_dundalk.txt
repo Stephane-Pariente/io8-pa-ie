@@ -1,0 +1,27 @@
+@ie_dundalk|53.7|-6.6|ie|Dundalk
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Crowne Plaza Dundalk|h||129||||25x|1mo|o
+The Gateway Hotel Dundalk|h|4|129|Green Park, Inner Relief Road|A91 EF88|||||1
+The Fairways Hotel|h|4|112|Dublin Road, Haggardstown|A91 E6KC||22e|1n1||1
+Ballymascanlon Hotel|h|4|99|Ballymascanlon|A91 PF57||2k5|1wr||1
+Hotel Imperial|h|4|48|Park Street|A91 ND6P|||||1
+Lismar Guesthouse|mh|3|11|8/9 Stapleton Place|A91 E223||2az|1hn||1
+Glen Gat House|mh|3|6|18/19 The Crescent|A91 WT78||2b0|1ha||1
+Krakow|mh|4|5|190 Ard Easmuinn|A91 AR28||2cn|1e7||1
+Lynolan House|mh|4|5|Mullagharlin Road, Haynestown|A91 N529||236|1fp||1
+Arlee House B&B|mh|||Dublin Road|||26b|1kx|o
+Carnbeg Hotel & Spa|h|||Armagh Road|||2k0|1hp|o
+Failte B&B|mh||||||2ac|1i0|o
+Fairlawns B&B|mh|||Dublin Road|||24q|1m0|o
+Green Gates B&B|mh||||||1ze|1oa|o
+Homestead House|mh|||Seatown Place 22|||2cs|1ly|o
+Ivy House B&B|h||||||21p|1ta|o
+Keernaun House B&B|mh||||||1zd|1nv|o
+Oriel House|mh||||||2ba|1i1|o
+Rosemount B&B|mh||||||261|1l4|o
+Village Rooms|mh||||||23e|vc|o
+whitemill|mh||||||29y|1lo|o
+Bellingham Castle|x|||Castlebellingham|A91 RP44||1i3|1lo|m|1
+Bellingham Estate|x|||The Coach Stables, Castlebellingham|A91 HT96||||m|1
+Darver Castle|x|||Readypenny|A91 RDX2||1r5|111|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Carrickmacross Road|||2bf|1fa|mo

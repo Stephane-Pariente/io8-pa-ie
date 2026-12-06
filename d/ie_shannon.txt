@@ -1,0 +1,8 @@
+@ie_shannon|52.5|-9.1|ie|Shannon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Treacys Oakwood Hotel|h|4|116|Smithstown, Airport Road|V14 NH97|||||1
+Park Inn Shannon Airport|h|3|114|Shannon Airport|V14 N763|||||1
+Shannon Springs Hotel|h|4|71|Ballycasey More|V14 A336||1nq|1u6||1
+Ashgrove B&B|mh||||||1qc|1jk|o
+Park Inn|h||||V14 N763||1h0|1e3|o
+The Oakwood Arms|h||||||1n5|1qu|o

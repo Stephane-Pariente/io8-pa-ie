@@ -1,0 +1,13 @@
+@ie_midleton|51.7|-8.4|ie|Midleton
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Talbot Hotel Midleton|h|4|82|Old Cork Road|P25 AX67|||||1
+Amanda B&B|mh||||||1nk|1yz|o
+An Stór|ah|||Drury's Avenue|||1nr|1rd|o
+Decies B&B|mh||||||1mu|1x8|o
+Loughcarrig House|mh||||||1fe|1qk|o
+Midleton Park Hotel|h|||New Cork Road|||1nn|1pj|o
+Teach Na Coille|mh||||||162|1r3|o
+The Brambles B&B|mh||||||1o2|1hi|o
+White Hall B&B|mh||||||1nk|1os|o
+An Stór Townhouse|x|||Drury's Avenue|P25 R718||||m|1
+Rohans Farm|x|||Ramhill, Ballinacurra|P25 NW40||||m|1

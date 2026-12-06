@@ -1,0 +1,4 @@
+@ie_glencar|51.8|-10.0|ie|Glencar
+Stepping Stone B and B|mh||3|Bridia Valley|V93 A8N1||1bw|1os|o
+Lough Acoose|mh||||||1n5|1hl|o
+The Climber's Inn|ah||||||1i2|13i|o

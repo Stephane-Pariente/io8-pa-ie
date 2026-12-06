@@ -1,0 +1,35 @@
+@ie_waterford|52.1|-7.5|ie|Waterford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tower Hotel and Leisure Centre|h|4|173|37 The Mall|X91 VXE0|||||1
+Treacy's Hotel and Leisure Club Waterford|h|3|130|1 Merchants Quay|X91 AV9W|||||1
+Dooley's Hotel Waterford|h|3|112|Merchants Quay|X91 P86C|||||1
+Granville Hotel|h|4|98|62-66 Meagher's Quay|X91 XH5R||191|2zq||1
+Viking Hotel Waterford|h|4|98|Cork Road|X91 Y657||13i|2l5||1
+Fitzwilton Hotel|h|4|90|Bridge Street|X91 RC9A||19e|2xn||1
+Waterford Marina Hotel|h|4|82|Canada Street|X91 PK2W|||||1
+Travelodge Waterford|h|3|56|Cork Road|X91 YV04|||||1
+Woodlands Hotel|h|3|47|Dunmore Road|X91 VC2R||12r|3d7||1
+Samuels Heritage|mh|4|6|Ballymaclode Knockboy, Dunmore Road|X91 NX48|||||1
+Belmont House|mh|3|4|Belmont Road, Ferrybank|X91 P659|||||1
+Avondale|mh|||Parnell Street 2|||186|30s|o
+Dawn Bed and Breakfast|mh||||||115|1ia|o
+Dooley's Hotel|h|3||Merchants Quay|X91 P86C||199|2yr|o
+Foxmount Country House|mh|||Passage East Road|||106|3mg|o
+Granny's B&B|mh||||||ru|2k1|o
+Marina Hotel|h|4||Canada Street|||180|32n|o
+Portree House|mh|||Mary Street 10-11|||19j|2x9|o
+Sal's Bed & Breakfast|mh|||Merchants Quay|||19c|2ye|o
+Self-Catering Apartments at The Tower Hotel|x|||37 The Mall|X91 VXE0|||||1
+St. Albans B&B|mh|||Tramore Road|||163|2yg|o
+The Anchorage|mh|||Merchants Quay|||19g|2y6|o
+The Coach House Country Home|mh|||Castle Road|X91 HH58||zl|2fv|o
+The Dyehouse|mh|||Dyehouse Lane|||19g|2xb|o
+The Tower Hotel|h|||The Mall|X91 VXE0||18g|31t|o
+Travelodge|h|||Cork Road|||158|2x5|o
+Treacy's Hotel Spa & Leisure Club|h|||Merchants Quay 1|||19i|2xy|o
+Vee B&B|mh|||Cork Road|||15s|2xu|o
+Viking House|ah|||Coffee House Lane|||18p|312|o
+Waterford Castle|h|4|||X91 Y722||16m|3ee|o
+Waterford Manor Hotel|h||||||14g|2d5|o
+Faithlegg Self Catering|x|||Faithlegg|X91 H008||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||John Street|||17m|301|mo

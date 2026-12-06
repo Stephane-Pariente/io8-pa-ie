@@ -1,0 +1,3 @@
+@ie_kilbride|0|0|ie|Kilbride
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballinclea House|mh|4|3|Ballyclogh South|A67 HE93|||||1

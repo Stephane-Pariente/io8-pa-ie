@@ -1,0 +1,5 @@
+@ie_toryisland|55.1|-8.4|ie|Tory Island
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tory Island Hotel|h|2|12|Oilean Thoraigh|F92 WY64|||||1
+Óstán Radharc na Céibhe|h||||F92 WY64||19y|1c9|o
+Árasaín Cholmcille|ap|3||Derrybeg|F92 F688||||m|1

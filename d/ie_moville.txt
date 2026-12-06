@@ -1,0 +1,6 @@
+@ie_moville|55.0|-7.2|ie|Moville
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Foyle Hotel|h|||Main Street|F93 YX40||1gi|18j|o
+On the Rocks Bed & Breakfast|mh||||||1ms|1l7|o
+Barrons Café and Bed & Breakfast|x|||Lower Main Street|F93 X7FN||||m|1
+The Cosy Cottage|x|||Bath Terrace|F93 CDH6||1gl|18o|m|1

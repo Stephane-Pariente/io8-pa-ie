@@ -1,0 +1,20 @@
+@ie_ballinamore|53.0|-8.0|ie|Ballinamore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Commercial and Tourist Hotel|h|2|19|High Street|N41 AE10|||||1
+The Standing Stone Hotel|h|2|12|High Street|N41 A297|||||1
+Glenview|mh|2|6|Aghoo|N41 N6V4||13i|eg7||1
+The Old Rectory|mh|3|4|Fenagh|N41 AK31|||||1
+Commercial Hotel|h||||||84h|1jg|o
+Kennedys Guesthouse|mh||||||7xa|1k8|o
+Parkview Cottage|mh||||||7f1|24s|o
+Prospect Bay B&B|mh||||||8sr|27o|o
+Riversdale Farm Guesthouse, Ballinamore|mh|||Carrigallen Road|||7y0|1l0|o
+Speakeasy|h||||||84m|1k0|o
+Tara House|mh||||||8jk|2an|o
+The Keeper's Arms|mh|||Bridge Street|||8n9|2ht|o
+Glenview Bungalow|x|3||Aghoo|N41 N6V4||||m|1
+Hamill's Bed and Breakfast|x|||High Street|N41 RT22||||m|1
+Lakeview House|x|||Kiltygerry|N41 YP76||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||7y2|1kw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||7xb|1k6|mo
+Riversdale Farm B&B|x|||Corrachole|N41 AY20||||m|1

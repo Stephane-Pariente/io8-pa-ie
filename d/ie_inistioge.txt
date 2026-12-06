@@ -1,0 +1,13 @@
+@ie_inistioge|52.3|-7.2|ie|Inistioge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cullintra House|mh||6|The Rower|R95 CC03||1c3|1qh||1
+Grove Farmhouse|mh|3|3|Ballycocksoost|R95 RX2A|||||1
+Ballyogan House|mh||||||1m7|205|o
+Brandondale Guest House|mh||||||1ug|1ts|o
+Byrne's B&B|mh||||||229|286|o
+Deerpark Cottage|mh||||||1db|zq|o
+Killvarra|mh||||||1ux|1wf|o
+The Weaver's Cottage|mh||||||1ux|1uq|o
+Waterside|mh|||The Quay|||1us|1wf|o
+Maison d'hôtes (nom non renseigné)|mh||2||||1ni|1xi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gf|11h|mo

@@ -1,0 +1,67 @@
+@ie_westport|52.7|-10.1|ie|Westport
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castlecourt Hotel Spa, Leisure and Conference|h|4|162|Castlebar Street|F28 NX84|||||1
+The Grace Westport Estate|h|4|129|New Road, The Demesne|F28 E438|||||1
+Westport Woods Hotel & Spa|h|4|125|Quay Road|F28 FK23|||||1
+Knockranny House Hotel & Spa|h|4|97|Knockranny|F28 X340||8i4|4kl||1
+Westport Coast Hotel|h|4|95|The Quay|F28 X8H2|||||1
+The Wyatt Hotel|h|3|89|Octagon|F28 TD76||8hd|4fk||1
+Westport Plaza Hotel Spa, Leisure and Conference|h|4|87|Castlebar Street|F28 D297|||||1
+Mulranny Park Hotel|h|4|41|Mulranny|F28 N2H9||9b3|2g2||1
+The Mariner Westport|h|3|34|Mill Street|F28 W942|||||1
+Clew Bay Hotel|h|3|28|James Street|F28 WD66|||||1
+Westport Country Lodge Hotel|h|3|21|Ballinvoy, Aughagower|F28 P642||8d8|4wu||1
+Clooneen Guesthouse|mh|3|18|Castlebar Road|F28 YR82|||||1
+Ardmore Country House Hotel|h|4|13|Ardmore|F28 DD43||32l|idj||1
+Macreddin Rock Bed and Breakfast|mh||6||||1f4|t2w|o
+Bertra House|mh|3|5|Thornhill, Murrisk|F28 T228||8d1|3cc||1
+Carrabaun House|mh|4|5|Carrabaun, Leenane Road|F28 FK59|||||1
+Brooklodge|mh|4|4|32 Deerpark East|F28 YH31||1dz|t2x||1
+Lurgan House|mh|3|4|Carrownalurgan|F28 X971|||||1
+Lurgan House Bed & Breakfast|mh||4|West Road|||8f7|4cu|o
+Moher House|mh|3|4|Liscarney|F28 FX39|||||1
+Rosmo House|mh|3|4|Rosbeg|F28 HV57||8gd|472||1
+Westwood|mh|3|4|Ballinrobe Road|F28 CF85||8g6|4kz||1
+Elderberry|mh|3|3|Deerpark East|F28 H316|||||1
+Old Rectory Retreat|mh||3|Leenaune Road|||873|490|o
+Aillmore Bed & Breakfast|mh||||||8hh|4lk|o
+Altamont B&B|mh||||||8h2|4ik|o
+Boffin Lodge B&B|mh||||||8h4|4at|o
+Carlton Atlantic Coast|h||||||8hg|48v|o
+Castlecourt Hotel|h|4||Castlebar Street|||8hz|4hg|o
+Claddagh Self-Catering|mh||||||8jb|4h0|o
+Cloon River Self Catering|mh||||||7rj|63q|o
+Cloonmonad House B&B|mh|||Quay Road|F28 E0A5||8gx|4dp|o
+Croagh Patrick Hostel|ah|||Bellataleen, Murrisk|F28 PH94|||||1
+Deus Vicit|mh||||||8gz|4f4|o
+Glenderan|mh||||||8fq|48b|o
+Go Explore Hostel|ah||||||8im|15q|o
+High Street House|mh||||||8gt|4gb|o
+Kilsallagh Cottage|mh||||||8al|2yd|o
+Mary's of Mulranny|mh||||||9b8|2hs|o
+Moynish House B&B|mh||||||9b2|2h4|o
+Mulranny House|mh||||||9b4|2hf|o
+Old Mill Holiday Hostel|ah|||Barracks Yard, James Street|F28 VX58||8ho|4fz||1
+Plougastel House B&B|mh||||||8hr|4hq|o
+Roskeen House|mh||||||9ba|3b0|o
+The Garden Gates B&B|mh||||||8pg|5dp|o
+The Grace|h|4|||||8hv|4ev|o
+The Harbour Mill|h|||The Quay|||8hj|49a|o
+The Helm|h|||The Quay|F28RX97||8hm|49h|o
+The Mariner|h|||Mill Street|F28 W942||8h6|4gh|o
+The lighthouse|mh||||||8hg|4a0|o
+Westport Plaza Hotel|h|||Castlebar Street|F28D297||8hv|4h6|o
+Acorn Cottage and Clew Bay Cottage|x|4||14a Hillside, Mulranny|F28 ND62||||m|1
+Asgard Apartments|x|||The Quay|F28 V3Y8||||m|1
+Bellaveeny Lodge|x|||Ballycroy|F28 F3C5||||m|1
+Chalet (nom non renseigné)|ch||||||8od|4p9|mo
+Cheerful Cottage and Sheppard's Hut|x|||Rosbeg|F28 DK57||||m|1
+Elmgrove|x|||Murrisk|F28 D856||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||8d1|3cd|mo
+Nevins Newfield Inn|x|||Newfield, Mulranny|F28 A6K1||||m|1
+O'Grady's Guest Accommodation|x|||The Quay, Clare Island|F28 AT04||||m|1
+The Adventure Islands Lodge|x|||Collanmore Island Lodge, Clew Bay|F28 V2T3||||m|1
+The Glamping Village at Westport Estate|x|||Westport Estate Glamping Village|F28 TY45||||m|1
+Westport Holiday Apartments|ap|4||10 Peter Street|F28 C656||||m|1
+Westport House Caravan & Camping Park|cp|3||The Demesne|F28 TY45||||m|1
+Westport Self Catering Suites|ap|||1 Stone Lodge, Altamount Street|F28 Y891||||m|1

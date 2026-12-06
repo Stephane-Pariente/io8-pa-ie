@@ -1,0 +1,3 @@
+@ie_bruff|52.3|-8.7|ie|Bruff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Old Bank|mh|4|6|Main Street|V35 H744||1cy|16b||1

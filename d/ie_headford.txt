@@ -1,0 +1,8 @@
+@ie_headford|53.3|-9.4|ie|Headford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Anglers Rest Hotel|h|2|15|High Street|H91 PN77||1b5|29j||1
+Greenfield Lodge|h||||||1ag|1dy|o
+Lisdonagh House|mh||||||1hd|2no|o
+Carraigin Castle|x|||Cargin|H91 E9CX||||m|1
+Fishing Lodge|ch||||||11l|1oe|mo
+Lighthouse Lodge|x|4||Ballycurrin, Ower|H91 FKT1||||m|1

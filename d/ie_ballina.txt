@@ -1,0 +1,45 @@
+@ie_ballina|52.6|-9.9|ie|Ballina
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Great National Hotel Ballina|h|4|87|Rathnaconeen|F26 X5P3||bh2|5od||1
+Ballina Manor Hotel|h|4|84|Barrett Street|F26 HY84||bo2|5r7||1
+The Lakeside Hotel|h|4|55|Ballina|V94 E2D6||1mi|b8g||1
+Twin Trees Hotel & Leisure Club|h|3|51|Downhill Road|F26 A3N7|||||1
+Downhill Inn Hotel|h|3|39|Sligo Road|F26 AV65||bq3|5wi||1
+Mount Falcon Estate|h|4|32|Mount Falcon, Foxford Road|F26 H744||b8p|5qc||1
+The Ice House Hotel|h|4|32|The Quay|F26 Y9E8||bs9|5v2||1
+Belleek Castle|h|4|10|Belleek Castle, Garrankeel|F26 KV04||btx|5tq||1
+Sea Rod Inn|mh|2|9|Doohoma|F26 V9V3|||||1
+Bru Chlann Lir|mh|3|5|Tirraun, Clogher|F26 C654|||||1
+Hillcrest House|mh|3|4|Main Street, Bangor Erris|F26 E8P3||bx2|186||1
+Leim Siar|mh|4|4|Faulmore, Blacksod|F26 V2V5|||||1
+Shannon Breeze|mh|4|4|Inchadrinagh|V94 CXN2|||||1
+Quignalegan House|mh|3|3|Sligo Road|F26 DW08|||||1
+The Yellow Rose B&B|mh||3|Belderrig Beg|F26 NY23|||||1
+Whitethorn Lodge|mh|4|3|1 Shannon View|V94 ER26|||||1
+Brigown|mh|4|2|The Quay|F26 AE77|||||1
+Arkans|mh||||||1mx|ba8|o
+Carramore Lodge|mh||||||1jw|bbh|o
+Dolphin Hotel|h||||||bkm|4ht|o
+Fisherman Bed and Breakfast|mh||||||1lg|b99|o
+Heyday Hostel|ah|||Dillon Terrace|F26 K159|||||1
+Kilcommon Lodge|ah|||Kilcommon, Pulathomas|F26 X437|||||1
+Kilmurray House B&B|mh||||||bb7|4ab|o
+Kincora Guest House|mh||||||1lf|b9e|o
+The Melody Residence|mh||||||b6p|6am|o
+Twin Trees Hotel|h||||||bpi|5wa|o
+Weldon's B&B|mh||||||1hf|bte|o
+Whitestream Hotel|h|||Foxford Road|||bl7|5ob|o
+Enniscoe House|x||6|Prospect, Castlehill|F26 EA34||||m|1
+15 Morrison Terrace|x|||15 Morrison Terrace|F26 W2C9||||m|1
+Ballymalone More|x|3||Ballymalone More|V94 V8K5||||m|1
+Belleek Park, Caravan and Camping|cp|4||Faranoo|F26 CP57||btx|5pw|m|1
+Caledonia|x|4||Sligo Road|F26 H9T0||||m|1
+Ceide Glamping|x|||Rynn, Ballycastle|F26 YN92||||m|1
+Chalet (nom non renseigné)|ch||||||bvk|4oz|mo
+Father Patrick Peyton CSC|x|||Attymass|F26 X884||||m|1
+Horse House One|x|3||Prospect, Castlehill|F26 EA34||||m|1
+Lakeland House|x|||Boher Road|V94 D2R4||1ll|bbs|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||bo2|5sd|mo
+Mount Falcon Holiday Cottages|x|4||Foxford Road|F26 H744||||m|1
+Owenmore House Self Catering|x|||Owenmore House, Garranard|F26 Y260||||m|1
+Salmon Quays|x|||33 Riverside Drive, Off Quay Road|F26 F1H2||||m|1

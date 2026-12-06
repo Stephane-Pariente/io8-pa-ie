@@ -1,0 +1,6 @@
+@ie_castleisland|52.1|-9.6|ie|Castleisland
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+River Island Hotel|h|3|52|Main Street|V92 HWN0||10b|11s||1
+Prendiville's Townhouse|mh||||||111|147|o
+Cottage Mary Rose|x|||Cordal West|V92 HR66||||m|1
+Tailors Lodge|x|||Killegane|V92 DC78||xq|132|m|1

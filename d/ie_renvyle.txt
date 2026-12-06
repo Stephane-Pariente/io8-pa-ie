@@ -1,0 +1,13 @@
+@ie_renvyle|53.4|-10.2|ie|Renvyle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Renvyle House Hotel|h|4|67|Rusheenduff|H91 X8Y8||1m6|1j6||1
+Renvyle Lodge|h||12|Tullycross|H91 T271|||||1
+Kylemore Pass Hotel|h||11|Kylemore|H91 TD80||19p|2tm||1
+CastleHouse B&B|h||||||1ia|1ql|o
+Dolphin Watch Holiday House|mh||||||1ip|22e|o
+Killary Harbour Hostel|ah||||H91 C6P5||1p1|2mn|o
+Kylemore House|mh||||||19f|2s2|o
+Maol Reidh Hotel|h||||||1ge|1tl|o
+Hôtel (nom non renseigné)|h||||||xm|3j9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||x5|3m6|mo
+Renvyle Beach Caravan and Camping Park|cp|3||Tully Beg|H91 EP38||||m|1

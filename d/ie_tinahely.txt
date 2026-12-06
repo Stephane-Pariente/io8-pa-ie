@@ -1,0 +1,6 @@
+@ie_tinahely|52.6|-6.6|ie|Tinahely
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Murphy's Hotel|h|3|10|Dwyer Square|Y14 AN81|||||1
+Green Adventure|x|||Knockatomcoyle|Y14 V224||||m|1
+Madelines Accommodation|x|||Dwyer Square|Y14 P732||1jc|11o|m|1
+Old Garda Barracks Apartments|x|||Dwyer Square|Y14 X735||||m|1

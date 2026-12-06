@@ -1,0 +1,4 @@
+@ie_scarriff|0|0|ie|Scarriff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clareville House|mh|4|4|Tuamgraney|V94 A4X5|||||1
+Riverbank Cottages|x|3||Drewsboro|V94 PH4N||||m|1

@@ -1,0 +1,6 @@
+@ie_dunlavin|52.9|-6.9|ie|Dunlavin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rathsallagh House|mh|4|30|Rathsallagh Demesne|W91 XK68||zp|1bq||1
+Tynte House|mh|3|6|Main Street|W91 Y628|||||1
+Blackrath Farmhouse|mh|3|3|Blackrath|W91 D5XH|||||1
+Tynte House Bed & Breakfast|mh||||||17y|1j6|o

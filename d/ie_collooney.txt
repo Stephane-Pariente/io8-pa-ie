@@ -1,0 +1,6 @@
+@ie_collooney|54.0|-8.7|ie|Collooney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Markree Castle|h|4|31|Markree Demesne|F91 AE81||1ce|1ua||1
+Schoolhouse at Annaghmore|mh|1|4||||166|16e|o
+Markree Courtyard|x|||Markree House|F91 Y067||||m|1
+Shramore Lodge|x|3||Union Wood|F91 F2PR||||m|1

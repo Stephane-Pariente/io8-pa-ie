@@ -1,0 +1,4 @@
+@ie_creeslough|55.0|-8.1|ie|Creeslough
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bradleys Cottage Creeslough|x|4||Ballyboes|F92 Y9K1||||m|1
+Wild Atlantic Camp|x|4||Main Street|F92 W9PW||xb|1io|m|1

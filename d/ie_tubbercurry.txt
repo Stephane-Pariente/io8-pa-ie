@@ -1,0 +1,4 @@
+@ie_tubbercurry|0|0|ie|Tubbercurry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Murphy's Hotel|h|3|21|Teeling Street|F91 K29K|||||1
+Cawleys Guesthouse|mh|2|14|Emmet Street|F91 WY10|||||1

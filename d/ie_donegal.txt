@@ -1,0 +1,14 @@
+@ie_donegal|54.5|-8.3|ie|Donegal
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Carrigart Hotel|h||47|Main Street, Carrigart|F92 C440||589|3wt||1
+Atlantic|mh|2|14|Main Street|F94 RKF3|||||1
+Clara's Cots|mh||||||4u1|3rj|o
+Donegal Town Independent Hostel|ah|||Doonan Lodge, Doonan|F94 HH94|||||1
+The Bridges B&B|mh||||||179|1gd|o
+The Central Hotel|h|||The Diamond|||16n|1gj|o
+The Gateway Lodge|h|||Killybegs Road|F94 HN12||17e|1fq|o
+Chalet (nom non renseigné)|ch|||9|||4yx|3kw|mo
+Chalet (nom non renseigné)|ch||||||4z7|3lc|mo
+Lough View House|x|||Greenans, Lough Eske|F94 F382||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||57w|3yx|mo
+Railway Crossing Cottage - Irish Landmark Trust|x|||Gatehouse 9, Drumark|F94 Y9P1||||m|1

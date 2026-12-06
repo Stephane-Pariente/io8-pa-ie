@@ -1,0 +1,3 @@
+@ie_ballyvaugan|0|0|ie|Ballyvaugan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyvaughan|x|4||Ballyvaugan|H91 KND3||||m|1

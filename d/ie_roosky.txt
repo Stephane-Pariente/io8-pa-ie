@@ -1,0 +1,4 @@
+@ie_roosky|0|0|ie|Roosky
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Avondale House|mh||3|Main Street|N41 Y0R2|||||1
+Lynders Holiday Parks - Rooskey|x|||Rooskey Main Street, Rooskey Quay|N41D 8W9||||m|1

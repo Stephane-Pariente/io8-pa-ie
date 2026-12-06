@@ -1,0 +1,11 @@
+@ie_letterfrack|53.4|-10.1|ie|Letterfrack
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rosleague Manor Hotel|h|4|21|Rosleague|H91 CK26||15c|yv||1
+Cloverfox, Bar and Restaurant|ah||||||16o|168|o
+Connemara National Park Lodge - Letterfrack Lodge|ah|||Letterfrack Lodge|H91 WN62|||||1
+Ellis House|ah||||||16w|15q|o
+Letterfrack Lodge - Connemara National Park Hostel|ah||||||16v|15g|o
+Mountainside B&B|mh||||||177|171|o
+Old Monastery Hostel|ah|||Letterfrack|H91 TK50||168|16s||1
+Cloverfox Connemara|x|||Cloverfox|H91 R7R8||||m|1
+Connemara National Park Lodge|x|||Letterfrack Lodge|H91 WN62||||m|1

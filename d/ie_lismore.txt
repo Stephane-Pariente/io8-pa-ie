@@ -1,0 +1,8 @@
+@ie_lismore|52.0|-8.1|ie|Lismore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyrafter House|h||10|Ballyrafter House|P51 Y362|||||1
+Beechcroft B&B|mh||||||11z|1cu|o
+Lismore House Hotel|h||||||127|1aj|o
+Pine Tree House B&B|mh||||||111|18o|o
+Lismore Pods|x|||West Street|P51 KP38||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||111|18s|mo

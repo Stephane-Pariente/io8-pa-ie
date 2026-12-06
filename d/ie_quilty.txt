@@ -1,0 +1,5 @@
+@ie_quilty|0|0|ie|Quilty
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clonmore Lodge|mh|3|4|Kilmurry Ibrickane|V95 YR4K|||||1
+Sea Crest Farmhouse|mh|4|4|Ballymakea|V95 NHC2|||||1
+Quilty Holiday Cottages|x|3||Caherush|V95 HK73||||m|1

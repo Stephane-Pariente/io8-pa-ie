@@ -1,0 +1,3 @@
+@ie_killurin|0|0|ie|Killurin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killurin Lodge|mh|4|4|Cornwall|Y21 YC64|||||1

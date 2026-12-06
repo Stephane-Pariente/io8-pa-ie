@@ -1,0 +1,72 @@
+@ie_dingle|52.0|-10.5|ie|Dingle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Dingle Skellig Hotel|h|4|152|Mail Road|V92 D5X2||117|1s7||1
+Dingle Benners Hotel|h|3|52|Main Street|V92 FTK2|||||1
+Base Dingle|h||30|2-6 Bridge Street|V92 R996||12p|1rm|o
+Dingle Bay Hotel|h|3|24|Strand Street|V92 D9HH||12r|1qt||1
+Heaton's Guesthouse|mh|4|16|The Wood|V92 D430|||||1
+Greenmount House|mh|4|14|Gortonora|V92 DX99|||||1
+Castlewood House|mh|4|12|The Wood|V92 XF61|||||1
+Milltown House|mh|1|12|The Wood|V92 DP93|||||1
+Alpine House|mh|3|11|Mail Road|V92 D920||127|1s6||1
+Russell's B&B|mh||8|The Mall|V92 R221|||||1
+Coastline House|mh|5|6|The Wood|V92 P028||134|1nv||1
+Devanes|mh|3|5|Goat Street|V92 XY03||13v|1r5||1
+Dingle Heights|mh|3|5|High Road, Ballinaboula|V92 A702||145|1p2||1
+An Dooneen|mh|3|4|Kilcooly, Ballydavid|V92 K2D2|||||1
+An Riasc B&B|mh|4|4|Moorestown, Ballydavid|V92 Y562||1od|18d||1
+Airt|mh||||||1mz|14b|o
+An Capall Dubh|mh||||||136|1rg|o
+Ard-na-Mara Country House|mh||||||xy|1ct|o
+Ashe's B&B|mh||||||13g|1t9|o
+Ballygan House B&B|mh||||||12h|1tn|o
+Bambury‘s Guesthouse|mh||||||11y|1s3|o
+Barrna Sraide B&B|mh||||||13r|1rs|o
+Benner's Hotel|h||||||13a|1se|o
+Bolands Guesthouse B&B|mh||||||13x|1r2|o
+Brosnan's Bed & Breakfast|mh||||||127|1rk|o
+Captain's House|mh||||||12z|1s9|o
+Clonmara|mh||||||12s|1mu|o
+Dingle Harbour Lodge|h||||||134|1p4|o
+Eask View|ah||||||112|1tt|o
+Emlagh House|mh||||||11q|1sa|o
+Fáilte Isteach B&B|mh||||||12d|1s0|o
+Gortanora B&B|mh||||||12e|1tx|o
+Heatons|mh|5|||||138|1nl|o
+Hillgrove Hotel|h||||||13t|1tt|o
+Holystone B&B|mh|||An tSráid Mhór|||13r|1rh|o
+Kirrary B&B|mh||||||12q|1rv|o
+Lovett's Accommodation|mh||||||126|1ri|o
+Muiris Dan's B&B|mh||||||131|1sw|o
+O'Connor's Guesthouse|mh|||Goat Street|||13w|1r3|o
+O'Neill's B&B|mh||||||12q|1t7|o
+O'Shea's B&B|mh||||||14f|1w1|o
+Old Town Inn|h|||Barra An Tsean Bhaile 4|||13r|1rf|o
+Pax Guest House|h|||John Street|||117|1vh|o
+Quayside B&B|mh|||The Tracks|||12p|1r5|o
+Rainbow Hostel Dingle|ah|||Co. Kerry|||151|1mq|o
+Seaview Heights B&B|mh||||||12h|1th|o
+Sheehys B&B|mh||||||13z|1mw|o
+The Grapevine Hostel|ah||||||136|1sh|o
+The Half Door Waterfront Guest House|mh||||||110|1tw|o
+The Hideout hostel|ah||||||12z|1s6|o
+The Lantern Townhouse|h||||||13d|1sd|o
+The Lighthouse B&B|mh||||||144|1oy|o
+Tigh an Phóist|ah||||||1jn|146|o
+Tower View Bed & Breakfast|mh||||||13o|1nc|o
+Waters Edge Guesthouse|mh||||||133|1nz|o
+Maison d'hôtes (nom non renseigné)|mh||4||||z3|192|mo
+An Caladh Spainneach|x|4||Strand Street/ The Wood|V92 P3C2||||m|1
+Dingle Harbour Cottages|x|4||The Wood|V92 Y865||||m|1
+Dingle Manor|x|3||Ballintaggart House, Ballintaggart|V92 K654||||m|1
+Dingle Marina Cottages|x|3||The Wood|V92 EV52||||m|1
+Dingle Townhouse|ap||||||12r|1t8|mo
+Foxy View|ap||||||13h|1s6|mo
+Great Blasket Island Accommodation|x|||Great Blasket Island|V92 WN35||||m|1
+Griffin's Cottages|ch|||An Cúilín 1|||12f|1ro|mo
+Hôtel (nom non renseigné)|h||||||151|1mq|mo
+Hôtel (nom non renseigné)|h||||||10j|1yi|mo
+Maison d'hôtes (nom non renseigné)|mh||||||127|1rk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13t|1rc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||12h|1tn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||14f|1w2|mo

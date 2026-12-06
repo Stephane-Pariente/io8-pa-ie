@@ -1,0 +1,10 @@
+@ie_castlemaine|52.0|-9.9|ie|Castlemaine
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Murphy's Farmhouse|mh|4|10|Boolteens West|V93 H2DY|||||1
+Castlemaine House|mh|3|4|Castlemaine|V93 DY24||1ao|1iv||1
+Leabrook House|mh||||||183|1ou|o
+Mountain View B&B|mh|||Whitegate|V93 P9D8||1bq|v7|o
+Murphys Farmhouse|mh||||||1dk|152|o
+Poenix Restaurant B&B|mh||||||1b9|ta|o
+The Anvil Pub|mh||||||1d4|14m|o
+Keel House|x|||Keel House, Keel|V93 A6Y3||||m|1

@@ -1,0 +1,5 @@
+@ie_ballyconnell|53.3|-9.3|ie|Ballyconnell
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Slieve Russell Hotel, Golf and Country Club|h|4|224|Cranaghan|H14 FE03|||||1
+The Anglers Rest|mh|2|8|Main Street|H14 CY24||1b5|1hr||1
+Dungimmon House|mh|4|6|Ballyhugh|H14 AV62|||||1

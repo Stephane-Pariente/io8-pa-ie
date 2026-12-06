@@ -1,0 +1,4 @@
+@ie_grangecon|0|0|ie|Grangecon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Grangecon Getaway|x|||Knockarigg|W91 V00D||||m|1
+Lil's Cottage|x|||Knockarigg Demesne|W91 NY1K||||m|1

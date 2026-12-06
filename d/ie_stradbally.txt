@@ -1,0 +1,6 @@
+@ie_stradbally|52.9|-7.3|ie|Stradbally
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Talltrees B&B|h||||||wo|133|o
+The Court B&B|mh||||||vh|16z|o
+Fitz of Inch|x|||Inch|R32 P382||||m|1
+Monavaud Lodge|x|||Ballyvooney|X42 R772||||m|1

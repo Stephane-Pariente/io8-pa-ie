@@ -1,0 +1,10 @@
+@ie_portlaoise|52.9|-7.5|ie|Portlaoise
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Midlands Park Hotel|h|4|117|Jessop Street, Moneyballytyrrell|R32 KV20||11i|1ix||1
+Maldron Hotel Portlaoise|h|3|89|Midway, Abbeyleix Road|R32 HKN3||vp|1jk||1
+The Killeshin Hotel|h|4|88|Dublin Road|R32 TYW7||12z|1ra||1
+Ivyleigh House|mh|5|||||11q|1jl|o
+Laois County Lodge|mh||||||12h|1pk|o
+The Town Hotel|h|||Main Street 30|R32 XA43||11e|1k3|o
+Glamping Under The Stars|x|4||Cullenagh|R32 WP7V||||m|1
+Making Tracks|x|||Ballybrophy House, Ballybrophy|R32 W9X3||||m|1

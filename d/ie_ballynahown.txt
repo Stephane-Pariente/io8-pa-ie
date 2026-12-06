@@ -1,0 +1,3 @@
+@ie_ballynahown|0|0|ie|Ballynahown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Gleann Treasna|mh|3|3|Rossaveel Middle|H91 XE86|||||1

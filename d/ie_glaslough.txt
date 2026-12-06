@@ -1,0 +1,6 @@
+@ie_glaslough|54.2|-7.0|ie|Glaslough
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Lodge At Castle Leslie Estate|h|4|50|Glaslough|H18 FY04|||||1
+Castle Leslie Estate|mh|4|21|Castle Leslie Estate|H18 FY04|||||1
+Castle Leslie|h|||Castle Leslie Estate|||xf|ui|o
+The Old Stable Mews|x|4||Castle Leslie Estate|H18 RX05||xg|xq|m|1

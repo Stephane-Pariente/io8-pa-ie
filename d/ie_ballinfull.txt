@@ -1,0 +1,8 @@
+@ie_ballinfull|54.2|-8.8|ie|Ballinfull
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ardtarmon Castle|mh||||||12c|1a5|o
+Ardtarmon House|h||||F91 W996||12p|1dd|o
+Lissadell Lodge|mh||||||178|1xi|o
+Hôtel (nom non renseigné)|h||||||12o|1dh|mo
+Ocean Heights|x|4||Cloonagh|F91 H9T2||||m|1
+Tiny Home - Huge Views - Coastal - Surf|ch||||||1ca|1q3|mo

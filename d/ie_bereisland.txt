@@ -1,0 +1,5 @@
+@ie_bereisland|51.5|-10.0|ie|Bere Island
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bere Island Lodge|mh||3|Lawrence Cove, Rerrin|P75 K338||118|1e6||1
+Bere Island Holiday Homes|x|4||Ardagh|P75 HD92||||m|1
+Wild Atlantic Glamping|x|||Ardagh|P75 RF68||12p|1bq|m|1

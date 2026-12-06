@@ -1,0 +1,11 @@
+@ie_dunmoreeast|52.0|-7.1|ie|Dunmore East
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Haven Hotel|h||16|Dock Road|X91 W322||16b|sw||1
+Chalet (nom non renseigné)|ch||||||17m|t6|mo
+Dunmore East Holiday Park|cp|4||Dunmore East Holiday Park|X91 A9PY||||m|1
+Dunmore Holiday Park|ch||||||18h|tj|mo
+Hôtel (nom non renseigné)|h||||||154|tk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||179|rz|mo
+Sun Trap|x|||Pinehill, Coxtown|X91 W9F7||||m|1
+The Nissen Hut|x|||Rathmoylan Cove|X91 YP74||||m|1
+The Strand Inn|x|||Glenville Terrace|X91 E295||174|tc|m|1

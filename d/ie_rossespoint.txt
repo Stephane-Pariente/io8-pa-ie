@@ -1,0 +1,9 @@
+@ie_rossespoint|54.2|-8.7|ie|Rosses Point
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Radisson Blu Hotel & Spa, Sligo|h|4|132|Ballincar|F91 XW7Y|||||1
+Yeats Country Hotel|h|4|98|Rosses Point|F91 WP6N||th|11i||1
+Coral Reef|mh||||||tf|140|o
+Kilvarnet House|mh||||||tw|14w|o
+Sligo Bay Lodge|mh||||||t9|135|o
+Inishmulclohy Lodge|x|3||Coney Island|F91 CPK4||||m|1
+Rosses Point Caravan Park (Greenlands)|cp|4||Rosses Upper|F91 TC64||||m|1

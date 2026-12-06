@@ -1,0 +1,110 @@
+@ie_galway|53.1|-9.3|ie|Galway
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Galmont Hotel & Spa|h|4|276|Lough Atalia Road, Galway city|H91 CYN3||1cd|1zb||1
+Clayton Hotel Galway|h|4|195|Monivea Road|H91 D526|||||1
+Radisson RED|h||177|Monivea Road|||1g4|250|o
+Radisson RED Galway|h|4|177|Crown Square, Joyce's Road|H91 H5PX|||||1
+Maldron Hotel Sandy Road Galway|h|4|165|Headford Point, Headford Road|H91 ET6N||1fl|1yv||1
+Salthill Hotel|h|4|161|Rockbarton West, Salthill|H91 DD4V||180|1mz||1
+Galway Bay Hotel Conference and Leisure Centre|h|4|153|Upper Salthill|H91 W295|||||1
+Flannery's Hotel Galway|h|3|134|Dublin Road|H91 KH64|||||1
+The g Hotel & Spa|h|5|128|Wellpark, Old Dublin Road|H91 V0HR|||||1
+Harbour Hotel|h|4|107|Bóthar Na Long, The Docks|H91 E9PR||1bg|1y5||1
+Glenlo Abbey Hotel & Estate|h|5|102|Bushypark|H91 XD8K||1jk|1jp||1
+The Dean|h||100|Prospect Hill 80-86|H91 T9C4||1d7|1yc|o
+Park House Hotel|h|4|99|18 Forster Street|H91 PCF8||1ch|1ya||1
+Clybaun Hotel|h|4|92|Clybaun Road, Knocknacarra|H91 F62V||1b3|1h7||1
+Menlo Park Hotel|h|4|92|Headford Road, Terryland|H91 E98N||1g7|1yb||1
+Imperial Hotel|h|3|83|35 Eyre Square|H91 X529|||||1
+Eyre Square Hotel|h|3|80|8-10 Forster Street|H91 TCP0||1cf|1y5||1
+Hyde Hotel|h|3|69|Forster Street|H91 PY7E|||||1
+The Dawson Hostel|ah||35|Bóthar na mBan|||1d3|1xb|o
+Skeffington Arms Hotel|h|3|24|27 Eyre Square|H91 CFX5||1cc|1xh||1
+The Huntsman Inn|h|3|14|164 College Road|H91 D5DW||1ee|21x||1
+Ivy House|mh||7|Averard East 4|||1bd|1sd|o
+Inishmore House B&B|mh||5|Father Griffin Road 109|H91 FC67||1af|1sr|o
+Number 53|mh||5||||1c5|1u0|o
+Portarra lodge B&B|mh||5||||24m|1ai|o
+The Nile Lodge|mh||4|Nile Lodge 6|H91 XHV5||1ap|1ss|o
+Villa de Porres|mh|3|4|Truskey West, Barna|H91 RY24|||||1
+The Hawthorn by Galway Bay|h||1|Renville Point, Oranmore|H91YXR7||15m|2ig|o
+Abbey House|mh||||||1g3|1rt|o
+Adare Guest House|mh|||Father Griffin Place 9|||1ar|1ur|o
+Amber Heights B&B|mh|||Cuan Glas 11|||1au|1nb|o
+Anno Santo Hotel|h|||Threadneedle Road|||19d|1mp|o
+Ardawn House|mh|||College Road 31|||1di|20b|o
+Ardilaun Hotel|h|4||Taylor's Hill Road|H91 H29F||1aq|1oy|o
+Ash Grove House B&B|mh||||||1cq|1tz|o
+Bay View House|mh|||College Road|||1em|21t|o
+Bunk Boutique Hostel|ah|||Forster Street|||1ci|1yh|o
+Cappa Veagh Bed and Breakfast|mh||||||19m|1p4|o
+Carraig Bed and Breakfast|mh||||||1nj|26j|o
+Castleview B&B|mh||||||1ow|2h7|o
+Claddagh Hostel|ah|||Queen Street|||1c0|1xw|o
+Clayton Hotel|h|||Monivea Road|||1h8|2eb|o
+Cloonacaueen Castle|h||||||1pw|2em|o
+Connacht Hotel Galway|h||||||1e0|25e|o
+Consilio|mh|||Whitestrand Avenue 4|||1a9|1sp|o
+Coolavalla B&B|mh|||Newcastle Road 22/23|||1ce|1tr|o
+Corrib Haven|mh||||||1fy|1rz|o
+Desota House Bed and Breakfast|mh|||Newcastle Road 54|H91 F5Y3||1c4|1u1|o
+Dun Aoibhinn House B&B|h||||||1bi|1tt|o
+Flannery’s Hotel|h|||Dublin Road|||1di|27a|o
+Frenchville House B&B|mh||||||1a2|1vw|o
+Galway Bay Hotel|h|4||Salthill Promenade|H91 W295||182|1nq|o
+Glencree B&B|mh|||Whitestrand Avenue 20|||19z|1su|o
+Griffin Lodge B&B|mh|||Father Griffin Place 3|||1ar|1uj|o
+Kilcolgan Castle|mh||||||ub|38k|o
+Kiltevna B&B|mh||||||19n|1u2|o
+Kinlay Hostel|ah|||Merchants Road, Eyre Square|H91 F2KT||1c4|1xq||1
+Linderhof B&B|mh|||Munster Avenue 25|||1ax|1uj|o
+Liskea B&B|mh||||||1a2|1ss|o
+O'Donoghues B and B|mh||||||u3|3c4|o
+Petra|mh|||Laurel Park 201|||1eg|1qc|o
+Roncalli House B & B|mh||||||19w|1sw|o
+Rosgal B&B|mh||||||1cn|1tw|o
+Ross House Bed & Breakfast|mh||||||1a2|1sw|o
+Rossa B&B|mh|||Saint Brendan's Avenue 21|||1d9|1x7|o
+Sli Na Mara B&B|mh|||Whitestrand Park 9|||1a0|1tx|o
+St. Judes Lodge B&B Galway|h|||College Road 24|||1d2|1zy|o
+St. Martin's Bed and Breakfast|mh|||Nun's Island 2|||1bq|1vi|o
+Sunrise Lodge|mh|||Ocean Wave 3|||19m|1s6|o
+Temple Lodge B&B|h||||||1iw|2jb|o
+The Abbeygate Townhouse|h|||Newtownsmith 3|||1cf|1we|o
+The Continental Boutique Residence|h|||Lower Salthill Road 76|||1aa|1rm|o
+The Dormers|mh|||Whitestrand Road|||19s|1sx|o
+The Lodge B&B|h|||Headford Road|||1l6|21x|o
+The Nest|ah|||Upper Salthill Road 107-109|||194|1r4|o
+The Rio Guesthouse|mh||||||19m|1r3|o
+The Rise|mh|||Cuan Glas 6|||1an|1na|o
+The Rockbarton Park Hotel|h|||Rockbarton Park 5-7|||18i|1mw|o
+The Savoy Hostel|ah|||Eglinton Street|||1ch|1ww|o
+The Swallow B&B|mh|||Father Griffin Road 98|||1ag|1td|o
+The Urban Nest|h|||College Road 25|||1dg|208|o
+The Victoria Hotel|h|||Victoria Place|H91 KVW0||1c2|1y1|o
+The White House|mh|||Ocean Wave 2|||19n|1s8|o
+Travelodge|h|||Tuam Road|||1et|21b|o
+Villa Maria B&B|mh|||Father Griffin Road 94|||1ag|1th|o
+Ward's Hotel|h|||Lower Salthill Road|||1ae|1sh|o
+Appartement touristique (nom non renseigné)|ap||||||1bs|1j6|mo
+Birchall on Lough Corrib|x|||Birchall, Oughterard|H91 WPC3||||m|1
+BlackCat|x|||179 Upper Salthill|H91 WR8Y||||m|1
+City Hideaway|ap||||||1cg|1yr|mo
+Lakeside Apartments|ap||||||1cd|1z0|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e1|1zk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g4|1yz|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d7|1zx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Woodberry 2|||1g5|1vt|mo
+Maison d'hôtes (nom non renseigné)|mh||||||u7|38q|mo
+Oranmore Castle|x|||Oranmore castle, Oranmore|H91 TFT6||||m|1
+Over Massimo|x|||10 William Street|H91 C2X3||||m|1
+Queen Street Place|x|||Queen Street Place, Queen Street|H91 P8P7||||m|1
+Saint Judes Lodge|x|||Saint Judes Lodge, 24 College Road|H91 N560||||m|1
+Shanes House|ap||||||1hv|2gn|mo
+Silver Crescent Apartments & Coach House|x|||3 Devon Place, The Crescent|H91 C92E||||m|1
+Stay at University of Galway|x|||Upper Newcastle|H91 VE44||||m|1
+Swuite Galway|x|||Bohermore, Swuite, Sandyford Business Centre, Bohermore|H91 FW95||1el|20d|m|1
+The Herons Rest Townhouse B&B|x|||16A The Long Walk|H91 KN67||||m|1
+The Nest Boutique Hostel|x|||107-109 Upper Salthill Road|H91 R868||||m|1
+The Stop|x|||38 Father Griffin Road|H91 FH76||||m|1
+Urban Grind|x|||8 William Street West|H91 YA6X||||m|1

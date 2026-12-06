@@ -1,0 +1,10 @@
+@ie_mitchelstown|52.0|-8.4|ie|Mitchelstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Firgrove Hotel|h|2|16|Cahir Hill|P67 Y206||248|zj||1
+Ballinwillin House|mh|4|3|Ballinwillin|P67 PT10|||||1
+Palm Lodge|mh|4|3|Gurrane|P67 EW29||26l|xw||1
+Moorepark Guest House|mh||||||18r|11l|o
+Barnahown|x|||Kilshanny|P67 TD27||||m|1
+Birdies Townhouse|x|||27 Lower Cork Street|P67 KF22||||m|1
+Clongibbon House|x|||New Square|P67 N726||||m|1
+Killee Cottage - Irish Landmark Trust|x|||Killee|P67 NR70||||m|1

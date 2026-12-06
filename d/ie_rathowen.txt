@@ -1,0 +1,3 @@
+@ie_rathowen|0|0|ie|Rathowen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Feerick's Hotel|h|3|13|Main Street|N91 PT18|||||1

@@ -1,0 +1,12 @@
+@ie_dublin18|53.1|-6.4|ie|Dublin 18
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clayton Hotel Leopardstown|h|4|357|Central Park|D18 K2P1||1bl|1hv||1
+Brides Glen Farm House|mh|4|4|Brides Glen Road, Loughlinstown|D18 NH59|||||1
+Beacon Hotel|h|4||Blackthorn Drive|||1d0|1dv|o
+Gatineau|mh|||Sandyford Road|||1cq|1bj|o
+Pinehill|mh|||Sandyford Road|||1ar|1cx|o
+Quince Cottage|mh|||Kilgobbin Road|||1a0|1fj|o
+Three Rock View|mh|||Kilgobbin Heights 8|||17d|1fd|o
+Fern Cottage|ch||||||140|y5|mo
+Heather Cottage|ch||||||141|y4|mo
+Spruce Lodge|ch||||||13z|y7|mo

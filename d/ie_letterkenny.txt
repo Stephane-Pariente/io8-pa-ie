@@ -1,0 +1,32 @@
+@ie_letterkenny|53.3|-10.2|ie|Letterkenny
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mount Errigal Hotel|h|4|139|Ballyraine|F92 FKX6||cqh|j6l||1
+Clanree Hotel|h|4|121|Derry Road|F92 RV10||cok|jaw||1
+Radisson Blu Hotel Letterkenny|h|4|114|Paddy Harte Road|F92 FK15||cpj|j16||1
+Dillons Hotel|h|4|91|29-43 Upper Main Street, Cathedral Quarter|F92 F9DX|||||1
+McGettigan's Hotel|h|3|82|100 Lower Main Street|F92 E2D9|||||1
+Station House Hotel Letterkenny|h|3|81|Oldtown Road|F92 ERV1|||||1
+Silver Tassie Hotel|h|4|36|Ramelton Road|F92 NFP9||d0e|jil||1
+Rockhill House Estate|h||27|Rockhill House, Rockhill|F92 R523||cln|ips||1
+Castle Grove Country House|h|4|12|Castlegrove, Ballymaleel|F92 A462|||||1
+Ballyraine Guesthouse|mh|3|7|Ballyraine|F92 FY51||csa|j8d||1
+Ardlee|mh|3|6|Gortlee Road|F92 HC56|||||1
+Bridgeburn House|mh|4|4|Carnatreantagh|F92 YX01|||||1
+White Park B&B|mh|3|4|Ballyraine|F92 TO42||cra|j7x||1
+Apple Hostel|ah||||||crt|j20|o
+Artist Hostel|ah||||||cpj|iwx|o
+Castle Grove House Hotel|h||||||d0m|jot|o
+Clifden Bay Lodge B&B|mh||||||1hs|z5|o
+Dolphin Beach House|h||||||1iy|ta|o
+Glencairn House|mh||||||csi|jbm|o
+Killererin House|mh|||Mountain Top|||cyl|j2n|o
+Letterkenny Court Hotel|h|3||Upper Main Street|||cqh|j0b|o
+McGettigans Hotel|h|3|||||cqy|j0d|o
+Pearse Road B&B|mh||||||cq0|j0p|o
+Station House Hotel|h|3|||||cp6|izb|o
+Tower View B&B|mh||||||1hs|zf|o
+Waterfront Rest B&B|mh||||||1k9|12j|o
+Coast Guard Station Apartments|ap||||||1hq|11a|mo
+Hillside Lodge|x|||Terargus, Trentagh|F92 HN4X||1he|16g|m|1
+MR Glamping|x|||Magheraroarty, Gortahork|F92 X9RW||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||cp1|jev|mo

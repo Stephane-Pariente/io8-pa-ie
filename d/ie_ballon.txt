@@ -1,0 +1,4 @@
+@ie_ballon|0|0|ie|Ballon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballykealey House|h||16|Rosslare Road|R93 A9K1|||||1
+Sandbrook House and Garden|x|||Sandbrook House, Castlegrace|R93 YK09||||m|1

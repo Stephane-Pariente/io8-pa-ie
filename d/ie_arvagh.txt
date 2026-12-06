@@ -1,0 +1,6 @@
+@ie_arvagh|53.8|-7.8|ie|Arvagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Breffni Arms Hotel|h|3|12|Main Street|H12 CP38||yj|1o7||1
+Greenville House|mh||||||1d7|17s|o
+Nanny Murphy's Cottage|mh||||||xb|17c|o
+Arvagh Market Square Apartments|ap|||Market Square, Main Street|H12 W1W3||||m|1

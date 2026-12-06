@@ -1,0 +1,13 @@
+@ie_thurles|52.5|-8.1|ie|Thurles
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Anner Hotel|h|4|93|Dublin Road|E41 X789|||||1
+Horse and Jockey Hotel|h|4|67|Horse and Jockey|E41 AP86||w0|2i3||1
+Hayes Hotel|h|3|26|Liberty Square|E41 C9C8|||||1
+Noan Country House B&B|mh|4|4|Noan Estate, Ballinure|E41 ND92|||||1
+Bungalow Farmhouse|mh|3|3|Clomantagh, Barna|E41 Y4D7|||||1
+Fairy Fort Hostel|ah||||||205|15n|o
+Inch House|mh||||||1pe|1dg|o
+The Castle|mh||||||1bu|2yt|o
+Inch House Self catering|x|||Inch House|E41 N2Y5||||m|1
+Noan Estate Self Catering Lodges|x|||Noan, Ballinure|E41 ND92||||m|1
+The Granary|x|||Shanballyduff, Ballyduff|E41 W8X7||||m|1

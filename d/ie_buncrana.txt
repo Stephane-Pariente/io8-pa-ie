@@ -1,0 +1,15 @@
+@ie_buncrana|55.0|-7.6|ie|Buncrana
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Inishowen Gateway Hotel|h|3|80|Railway road|F93 PPH9||yz|13p||1
+Tullyarvan Mill Hostel|ah||51|Mill Lane|||143|14w|o
+Lake of Shadows Hotel|h|3|23|Grianan Park|F93 VY36||114|139||1
+Tullyarvan Mill Project CLG|ah|||Mill Lane|F93 EC9V|||||1
+Westbrook House|mh|||Tullyarvan|||13i|144|o
+Auberge de jeunesse (nom non renseigné)|ah||||||143|14y|mo
+Buncrana Beach House|x|||Cahir O'Doherty Avenue|F93 C6F4||||m|1
+Cecil's Cottage|x|||Ballynary|F93 CY52||||m|1
+Hôtel (nom non renseigné)|h||||||w8|12v|mo
+Millbrae Townhouse|x|||56B Millbrae|F93 NH24||||m|1
+Red Gate Cottage|ch||||F93 D56F||155|17i|mo
+The Harbour Inn|x|||Ludden|F93 V57X||||m|1
+White Strand Beach House|x|||Ballymacarry Lower|F93 XT7R||yb|14j|m|1

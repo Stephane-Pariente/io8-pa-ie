@@ -1,0 +1,5 @@
+@ie_enfield|53.3|-7.0|ie|Enfield
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Johnstown Estate|h|4|128|Johnstown|A83 V070|||||1
+Johnstown House Hotel|h|4|126||||t8|198|o
+Hamlet Court|h|3|30|Johnstown Bridge|A83 WC04||s2|14b||1

@@ -1,0 +1,11 @@
+@ie_tullamore|53.1|-7.6|ie|Tullamore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tullamore Court Hotel|h|4|104|O'Moore Street|R35 D406||1b9|tw||1
+Bridge House Hotel|h|4|70|Distillery Lane|||1cl|tj|o
+Bridge House Hotel Spa and Leisure Club|h|4|70|Distillery Lane|R35 K2T9|||||1
+The Central Hotel Tullamore|h|3|62|Main Street|R35 Y7P1|||||1
+Littlewood|mh|4|3|Culleen, Durrow|R35 V064|||||1
+Central Hotel|h|3|||||1c8|s9|o
+Tudor Lodge B&B|mh||||||1fx|tm|o
+Sea Dew House B&B|x|||Clonminch Road|R35 EP40||1au|uy|m|1
+The Old Coachouse and Gardens|x|||9 Church Street|R35 RC80||||m|1

@@ -1,0 +1,6 @@
+@ie_carrigtwohill|51.8|-8.4|ie|Carrigtwohill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Fota Island Hotel and Spa|h|5|131|Fota Island Resort|T45 HX62||rv|ty||1
+Fota Island Lodges|x|5||Fota Island Resort|T45 HX62||||m|1
+Head Gardeners House - Irish Landmark Trust|x|||Fota House & Gardens, Fota|T45 WK22||||m|1
+Jasmine Villa|cp|||Ballyadam|T45 XW88||||m|1

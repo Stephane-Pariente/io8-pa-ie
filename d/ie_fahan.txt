@@ -1,0 +1,3 @@
+@ie_fahan|0|0|ie|Fahan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Red Door Country House|x|||Carrowmullen|F93 FV4Y||||m|1

@@ -1,0 +1,16 @@
+@ie_adare|52.4|-8.9|ie|Adare
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Adare Manor Hotel & Golf Resort|h|5|103|Adare|V94 W8WR|||||1
+Fitzgeralds Woodlands House Hotel|h|4|93|Adare|V94 F1P9||19b|114||1
+Dunraven Arms Hotel|h|4|89|Main Street|V94 KV2P||19z|vg||1
+Abbey Villa B&B|mh||||||1a4|tz|o
+Adare House B&B|mh||||||1a6|tx|o
+Adare Manor Hotel|h|5|||||19n|xw|o
+Churchview House B&B|mh||||||1a1|tu|o
+Elm House B&B|mh||||||1di|yr|o
+Fort Ann Bed and Breakfast|mh||||||1g9|19v|o
+Villas @ Adare Manor|h||||||16a|xj|o
+Adare Camping & Caravan Site|cp|3||Drehidtarsna|V94 E2C4||12f|u3|m|1
+Adare Farm Cottage|x|4||Graigue|V94 K160||||m|1
+Auberge de jeunesse (nom non renseigné)|ah||||||1a4|vc|mo
+Mill Cottage Adare|x|||Mill Cottage, The Cottages|V94 NP9K||||m|1

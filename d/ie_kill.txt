@@ -1,0 +1,5 @@
+@ie_kill|53.1|-6.7|ie|Kill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+voco The Club|h|4|50|Greenhills|W91 APW9|||||1
+Moate House|mh||||||x8|11b|o
+Woodbine House|mh|||Newtown Manor|||136|u3|o

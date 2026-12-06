@@ -1,0 +1,23 @@
+@ie_swords|53.3|-6.4|ie|Swords
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Maldron Hotel Dublin Airport|h|4|251|Corballis Avenue, Dublin Airport|K67 T6P6||zf|1a2||1
+Clayton Hotel Dublin Airport Central|h|4|232|Corballis Way, Dublin Airport|K67 H5H9|||||1
+Premier Inn Dublin Airport|h|3|213|Lakeshore Drive, Airside Retail Park|K67 E4A6||14b|1cd||1
+Travelodge Dublin Airport|h|3|130|Pinnockhill|K67 K6R2|||||1
+Carlton Hotel Dublin Airport|h|4|100|Swords Road, Cloghran|K67 P5C7|||||1
+Roganstown Hotel and Country Club|h|4|52|Roganstown|K67 P2E4|||||1
+Carnegie Court Hotel|h|3|44|North Street|K67 W4A9||195|1ek||1
+Kettle's Country House Hotel|h|4|25|Lispopple|K67 HC57|||||1
+Forty Four Main Street|h||14|44 Main Street|K67 AH28|||||1
+Evergreen|mh|3|4|Balheary Avenue, Balheary Road|K67 D2V3|||||1
+Collinswood B&B|mh|||Rathbeale Road|||18s|1bz|o
+Glenmore House B&B|mh|||Swords Road|||13c|1c8|o
+Glenshandan Lodge Guesthouse|mh|||Dublin Road Miltonsfields|||16k|1cp|o
+Riversdale B&B|mh||||||1bw|1dc|o
+Seamount House B&B|mh||||||16z|1hv|o
+The Forty Four|h||||||17t|1dm|o
+The Old Borough Hotel|h|4||Main Street|||17h|1de|o
+Tirconaill B&B|mh|||Longlands 2|||17a|1eb|o
+Travelodge Dublin Airport Swords|h|||Pinnockhill|||15h|1d1|o
+Harap Farm|x|3||Magillstown, Balheary|K67 D9N1||||m|1
+Heyward Mews|x|4||Roganstown|K67 AD93||||m|1

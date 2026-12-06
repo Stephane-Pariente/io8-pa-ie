@@ -1,0 +1,20 @@
+@ie_nenagh|52.7|-8.4|ie|Nenagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Abbey Court Hotel|h|3|84|Dublin Road|E45 KA99|||||1
+Ormond Hotel|h|1|10|Kenyon Street|E45 WF53||18x|1k5||1
+Willowbrook B&B|mh|4|6|Belleen Upper|E45 VX08|||||1
+Abbey View B&B|mh|4|4|Lisbunny|E45 DE70|||||1
+Maryville|mh|3|4|Monsea, Ballycommon|E45 HR50|||||1
+Williamsferry House|mh|4|4|Williamsferry, William Street|E45 DX83||190|1if||1
+Oldfarm|mh||2|Lorrha Redwood|E45 VF25||395|2b5|o
+Abbey View Bed & Breakfast|mh||||||19i|1rz|o
+Andy's|mh|||Sarsfield Street 23|||19e|1iv|o
+Avondale Bed & Breakfast|mh||||||17r|1lg|o
+Clare Street House|mh|||William Street|||19c|1i8|o
+Deerpark B&B|mh||||||30e|1ab|o
+Fairy Hill|mh||||||31z|1hk|o
+The Coachman's Cottage|mh||||||1h9|zy|o
+Lorrha Cottages|x|4||Lorrha|E45 Y795||||m|1
+Meadow View Farmhouse|x|||Gortagarry, Toomevara|E45 TV21||||m|1
+River Run House & Cottages|x|||Terryglass|E45 KV07||||m|1
+Solsborough House|x|||Solsborough|E45 DT96||||m|1

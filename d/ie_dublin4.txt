@@ -1,0 +1,30 @@
+@ie_dublin4|53.2|-6.4|ie|Dublin 4
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clayton Hotel Burlington Road|h|4|502|Upper Leeson Street|D04 A318||10b|160||1
+Clayton Hotel Ballsbridge|h|4|334|Merrion Road, Ballsbridge|D04 P3C3|||||1
+Mespil Hotel|h|4|259|50-60 Mespil Road, 50-60 Mespil Road|D04 E7N2||111|16p||1
+InterContinental Dublin|h|5|215|Simmonscourt Road, Ballsbridge|D04 A9K8||z8|1ca||1
+Herbert Park Hotel|h|4|185|Ballsbridge Terrace, Ballsbridge|D04 R2T2||zm|1ai||1
+The Sandymount Hotel|h|4|175|3-17 Herbert Road|D04 VN88||110|1cu||1
+Radisson St Helen's|h||151||||t6|1hy|o
+St. Helen's Hotel|h|5|151|Stillorgan Road, Blackrock|A94 V6W3|||||1
+Grand Canal Hotel|h|4|142|Grand Canal Street Upper|D04 X5X7||12c|192||1
+Maldron Hotel Merrion Road|h|4|140|Merrion Road|D04 A3K1||v9|1ix||1
+Dylan Hotel|h|5|72|Eastmoreland Place|D04 W521|||||1
+Pembroke Townhouse|mh|4|49|88/92 Pembroke Road, Ballsbridge|D04 TF72|||||1
+Park Residence at Herbert Park Hotel|h||43|Ballsbridge|D04 R2T2|||||1
+Lansdowne Hotel|h|3|40|27/29 Pembroke Road, Ballsbridge|D04 X5W9||10q|183||1
+Ariel Guesthouse|mh|4|37|50/52 Lansdowne Road, Ballsbridge|D04 DD27|||||1
+Schoolhouse Hotel|h|4|31|2-8 Northumberland Road, Ballsbridge|D04 P5W8||126|18m||1
+Roxford Lodge Hotel|h|3|22|46 Northumberland Road, Ballsbridge|D04 V303||11m|199||1
+Abbeyleigh House|mh||||||zz|15g|o
+Butlers Town House Hotel|mh|4||Lansdowne Road 44|||119|1am|o
+Dylan Suites|h||||||115|17r|o
+Fitzwilliam point|mh||||||135|1bs|o
+Pembroke Town House|h|||Pembroke Road 90|||10u|192|o
+9 Baggot Rath House|ap|4||Newbridge Avenue, Ballsbridge|D04 FT68||||m|1
+Broc House Suites|ap|4||53 Nutley Lane, Donnybrook|D04 KT99||||m|1
+Brookman Town Homes Donnybrook Manor|x|4||36 Donnybrook Manor, Donnybrook|D04 EW70||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Lansdowne Road 50|||11a|1aw|mo
+Seaview Self Catering|ap|3||21 Strand Road, Sandymount|D04 NP30||||m|1
+Waterloo Townhouse & Suites|x|||8 -10 Waterloo Road, Ballsbridge|D04 T651||||m|1

@@ -1,0 +1,3 @@
+@ie_wellingtonbridge|0|0|ie|Wellingtonbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rosegarland Estate|x|4||Rosegarland|Y35 VX48||||m|1

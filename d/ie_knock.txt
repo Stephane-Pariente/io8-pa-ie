@@ -1,0 +1,5 @@
+@ie_knock|53.3|-6.5|ie|Knock
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Knock House Hotel|h|3|68|Ballyhaunis Road|F12 R6Y5|||||1
+Aisling House|mh|3|6|Ballyhaunis Road|F12 EW62||1is|w2||1
+Cara House|x|||Kiltimagh Road|F12 KT18||||m|1

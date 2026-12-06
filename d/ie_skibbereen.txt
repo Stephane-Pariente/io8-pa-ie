@@ -1,0 +1,18 @@
+@ie_skibbereen|51.3|-9.5|ie|Skibbereen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+West Cork Hotel|h|3|53|Ilen Street|P81 FH63||1xn|1rs||1
+PK Lodge|mh|4|4|Smorane|P81 KX57|||||1
+Sandycove House|mh|3|4|Castletownshend|P81 XN59|||||1
+Marguerites|mh|3|3|Baltimore Road, Coronea|P81 XE22|||||1
+Bridge House|mh|||Bridge Street|||1xc|1rt|o
+Lough Ine House|mh||||P81 VW77||1l4|1k3|o
+Lough Ine Lodge|mh||||P81 EV56||1l8|1jh|o
+Russagh Mills Hostel & Adventure Centre|ah|||Castletownsend Road|||1tr|1xy|o
+The Lodge|mh||||||1pl|175|o
+Abbey Farm Holiday Homes|x|4||The Abbey|P81 TC98||||m|1
+Annie Mays|x|||10/11 Bridge Street|P81 RV07||||m|1
+Chalet (nom non renseigné)|ch||||||1jy|1uh|mo
+Heir Island Self-Catering Cottages|x|||Heir Island|P81 CF34||||m|1
+Hideaway Camping and Caravan Park|cp|4||Castletownsend Road|P81 EV78||1v6|1uq|m|1
+Killeena House|ap||||||1ov|18e|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jh|1eo|mo

@@ -1,0 +1,3 @@
+@ie_collon|0|0|ie|Collon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Collon House|x||3|Ardee Street|A92 YT29||||m|1

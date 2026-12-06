@@ -1,0 +1,7 @@
+@ie_mountshannon|52.7|-8.8|ie|Mountshannon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clareville House Bed & Breakfast|mh||||||1jj|201|o
+Loughnane's|mh||||||1qv|166|o
+Sunrise B&B|mh||||||1ta|2v0|o
+Watersidehomes Office|mh||||||1se|2w8|o
+Lakeside Holiday Park|cp|3||Dooras|V94 V638||1r3|2y0|m|1

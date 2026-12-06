@@ -1,0 +1,15 @@
+@ie_wicklow|52.8|-6.3|ie|Wicklow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glenview Hotel|h|4|73|Glen of the Downs|A63 DC95||2n2|1bz||1
+Glengorse|mh|3|3|Saint Patrick's Valley|A67 YH33|||||1
+Applewood Bed and Breakfast|mh|||Applewood Heights 142|||2o9|1p1|o
+Captain Halpin's Bunkhouse|ah||||||1ee|1zk|o
+Greystones Glamping|h||||||2p1|1st|o
+Slievemore House|mh|||Bayswater Terrace 3|||2p4|1tb|o
+Tinakilly House|h||||||1ik|1sp|o
+Wicklow Head "Rear" Lighthouse|mh||||||19x|2an|o
+Hôtel (nom non renseigné)|h||||||1e7|1y4|mo
+River Valley Caravan Park|cp|4||Redcross|A67 W966||||m|1
+The Bridge Tavern|x|||Bridge Street|A67 C792||1ea|1zp|m|1
+Wicklow Head Lighthouse - Irish Landmark Trust|x|||Dunbur Head|T12 RR6V||||m|1
+Wolohan's Silver Strand Caravanning Park|x|||Dunbur Upper|A67 PK31||||m|1

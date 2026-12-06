@@ -1,0 +1,8 @@
+@ie_athenry|53.1|-9.0|ie|Athenry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Raheen Woods Hotel|h|4|50|Raheen|H65 E443||1jr|1u7||1
+New Park Hotel|h||10|Cross Street|H65 NW50||1iv|1y4||1
+Ard Rí Bed & Breakfast|mh||||||1ih|1wt|o
+Creva Guest House|mh||||||1jv|1ea|o
+Lodge At The Old Barracks|mh||||||1j4|1yc|o
+Ivy House|x|||Cahercrin|H65 VF80||||m|1

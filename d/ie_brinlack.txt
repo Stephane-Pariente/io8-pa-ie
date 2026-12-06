@@ -1,0 +1,4 @@
+@ie_brinlack|55.0|-8.4|ie|Brinlack
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Foreland Heights (Closed)|h||||||11g|uw|o
+Teac Jack|x|||Glassagh|F92 CD71||vz|vd|m|1

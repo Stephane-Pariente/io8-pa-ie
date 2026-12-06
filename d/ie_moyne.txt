@@ -1,0 +1,3 @@
+@ie_moyne|0|0|ie|Moyne
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lisheen Castle|x|||Lisheen Castle, Lisheen|E41 DX47||||m|1

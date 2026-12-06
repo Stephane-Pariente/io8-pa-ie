@@ -1,0 +1,187 @@
+@ie_dublin|53.1|-6.6|ie|Dublin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Holiday Inn|h||421|Clonshaugh Road|K67 E5C9||2ev|2xz|o
+Holiday Inn Dublin Airport|h|4|421|Stockhole Lane, Clonshaugh|K67 E5C9|||||1
+Hotel RIU Plaza The Gresham Dublin|h|4|404|O'Connell Street Upper 23|D01 C3W7||1xw|2md|o
+Marlin Hotel|h|4|300|Bow Lane East 11|D02 AY81||1uo|2l4|o
+Hampton by Hilton Dublin City Centre|h|3|249|Chancery Street 25|D07KX21||1wn|2ix|o
+Maldron Hotel Croke Park|h||200|Clonliffe Road, Drumcondra|D03 EY8||211|2or||1
+NYX Hotel Dublin|h||175|Portobello Harbour|||1s0|2ku|o
+Moxy|h||158|Sackville Place|D01W2C2||1x8|2mx|o
+The Clarence Hotel|h|4|45|Wellington Quay|||1w6|2kk|o
+Wellington Hotel|h||38|23 Wellington Quay, Temple Bar|D02 X867||1w8|2l3||1
+Hidden Acres-Malahide Escapes|mh|4|7|Mabestown, Malahide|K36 X033|||||1
+ABC House B&B|mh|||Drumcondra Road Upper 57|||245|2on|o
+Aaron Court|mh|||Merrion Road 144|||1pt|2y8|o
+Abbott Lodge|mh|||Gardiner Street Lower 88|||1xz|2nu|o
+Aberdeen Lodge|mh|||Park Avenue 53-55|||1qi|2zf|o
+Abigail's Hostel|ah|||Aston Quay 7-9|||1wf|2m5|o
+Acara House B&B|mh||||||21o|2lt|o
+Adare House|mh|||Pembroke Park 20|||1qw|2s8|o
+Adelphi B&B|mh|||Gardiner Street Lower 68|||1xm|2o4|o
+Airbnb|mh|||Usher's Quay 6 app 26|||1w5|2hx|o
+Aishling House|mh|||Saint Lawrence Road 19 & 20|||21d|2yt|o
+Albany House|mh|||Harcourt Street 84-85|D02N522||1tm|2ll|o
+Aldborough House|mh||||||2ba|2r1|o
+Almara Bed & Breakfast|mh|||Collins Avenue 226|||25i|2ub|o
+Aloft Hotel|h|||Mill Street 1|D08 XK58||1tv|2i3|o
+Amberly House B&B|mh|||Gardiner Street Lower 34|||1xt|2ns|o
+Anchor House B&B|mh|||Gardiner Street Lower 49|||1xh|2o0|o
+Annagh House|mh|||Clontarf Road 301|||20a|37d|o
+Aona House|mh|||Merrion Road 48|||1rc|2vu|o
+Apache Hostel|ah|||Eustace Street 29|||1vw|2l6|o
+Applewood B&B|mh|||Drumcondra Road Upper 144|||241|2ov|o
+Ardagh House|mh|||Highfield Road 1|||1n5|2lb|o
+Ardlea House|mh|||Ardlea Road 155|||27r|2z2|o
+Argus House|mh|||Kimmage Road Lower 251|||1o9|2cz|o
+Arlington Hotel|h|||Bachelors Walk 23-25|||1wp|2m8|o
+Arus Mhuire|mh|||Old Bridge Road 8|||1hz|28r|o
+Ashling Hotel|h|||Parkgate Street 8|||1wx|2dv|o
+Ashling House B&B|mh|||Drumcondra Road Upper 168|||24b|2p0|o
+Aspect Hotel Park West|h||||||1sq|1qi|o
+Avalon House|ah|||Aungier Street 55|||1uk|2kp|o
+Avondale Bed & Breakfast|mh||||||1xq|2nv|o
+Azalea Lodge B&B|mh|||Drumcondra Road Upper 67|||248|2op|o
+Backpackers Citi Hostel Dublin|ah|||Gardiner Street Lower 61|||1xi|2o7|o
+Backpackers Ireland|ah||||||1yz|2lb|o
+Baggot Court Townhouse|h|||Baggot Street Lower 92|||1te|2pz|o
+Buswell's Hotel|h|||Molesworth Street 25-26;24;23|||1uu|2nm|o
+Cassidy's Hotel|h|||Cavendish Row 6-8|||1yd|2m2|o
+Caulfield's Hotel|h|||Dorset Street Lower 18-19|||1zr|2lq|o
+Celtic Lodge B&B|mh|||Talbot Street|||1xl|2nt|o
+Charles Stewart Guest House|mh|||Parnell Square East 5/6|||1yh|2lt|o
+Charleville Lodge|h|||North Circular Road 270|||200|2gx|o
+Chester House|ah|||North Circular Road|||20a|2i6|o
+Chez Aude|mh|||Stanaway Avenue|||1oh|28c|o
+Circular House|mh|||South Circular Road 274|||1sh|2fh|o
+Citi Hostel|ah|||Charlemont Street 3-6|||1sk|2li|o
+City Manor Accommodation|ah|||Gardiner Street Lower 80|||1xu|2ny|o
+Clara House|mh|||Leinster Road 23|||1q7|2jt|o
+Clayton Hotel|h|||Merrion Road|||1qp|2w7|o
+Cliff Town House|h|||St. Stephen's Green 22|||1ug|2n8|o
+Clink i Lár|ah|||Clink i Lár, 35/36 Abbey Street Upper|D01 Y3Y7||1wu|2la||1
+Crowne Plaza|h|4||Blanchardstown Centre|D15 T1FD||2a6|1m9|o
+Donnybrook Guests|mh|||Donnybrook Road|||1pl|2te|o
+Donnybrook Lodge B&B|mh|||Stillorgan Road 131|D04 XT65||1n7|2wu|o
+Durban House B&B|mh|||Gardiner Street Lower 69|||1xm|2o3|o
+Egali Hostel|ah|||Parnell Street 146|||1yf|2mi|o
+Egan's Guesthouse|mh|||Iona Park 12|||225|2km|o
+Elva|mh|||Pembroke Park 5|||1r6|2rm|o
+Fatime House B&B|mh|||Gardiner Street Upper 17|||1zk|2me|o
+Fleet Street Hotel|h|||Fleet Street 19-20|||1wb|2mi|o
+Flynn's B&B|mh|||Gardiner Street Upper 15|||1zj|2mf|o
+Four Courts Hostel|ah|||Merchant's Quay|||1w2|2il|o
+Gardiner Lodge|mh||||D01 TW08||1xs|2nz|o
+Generator Hostel Dublin|ah||||||1x0|2hj|o
+Globetrotters Tourist Hotel|h|||Gardiner Street Lower 46|||1xj|2nz|o
+Green Isle Hotel|h||||D22 F9F4||1m8|1in|o
+Hard Rock Hotel Dublin|h|||Exchange Street Upper 18|D08 AV24||1vt|2k5|o
+Harrington House Hostel|ah|||Harrington Street 21|||1sj|2ka|o
+Hartley House|mh|||Merrion Road 44|4||1rd|2vs|o
+Harvey's Guest House|mh|||Gardiner Street Upper 11|||1zh|2mh|o
+Hazelbrook House B&B|mh|||Gardiner Street Lower 85|||1xx|2nw|o
+Hazelhurst|mh|||Stillorgan Road 166|||1mm|2xp|o
+Holiday Inn Express Dublin|h|3||O'Connell Street Upper 32|D01 T2X2||1y2|2m7|o
+Hollybrook Hotel|h||||||221|2y0|o
+Holyhead B&B|mh|||Talbot Street|||1xo|2nx|o
+Hotel St George|h|||Parnell Square East 7|||1yj|2ls|o
+Huband House|mh|||Warrington Place 10|||1tv|2ri|o
+Hyatt Centric The Liberties Dublin|h|4||Dean Street|D08W3X7||1ud|2il|o
+Ibis|h||||||1on|1ra|o
+Inishowen House|mh|||South Circular Road 199|||1s9|2fx|o
+Jacob's Inn|ah|||Talbot Place 21-28|D01 W5P8||1xn|2or|o
+Kellys Hotel & Bar|h|||George's Street Great South 35-37|||1v8|2l6|o
+Kinlay House|ah|||Lord Edward Street 2-12|||1vq|2jr|o
+Larch Hill Scouting Centre|ah||||||16p|2fq|o
+Leeson Bridge Guest House|mh|||Leeson Street Upper 1|||1sd|2oe|o
+Leeson Inn Downtown|h|||Leeson Street Lower 25|||1t1|2nr|o
+Leeson Inn Dublin|mh|||Leeson Street Lower 24|D02 FX08||1t2|2nr|o
+Leevin Hostel|ah|||North Great George's Street 42|||1yr|2ma|o
+Leevin Hostel Mountjoy|ah|||Mountjoy Street 61A|D07 AX51||1z2|2k5|o
+Longfields Hotel|h|||Fitzwilliam Street Lower 10|||1tv|2ph|o
+Maple Hotel|h|||Gardiner Street Lower 75|||1xr|2o0|o
+Marian Guest House|mh|||Gardiner Street Upper 21|||1zm|2mc|o
+Metro Hotel|h|||Ballymun Road|||2bk|2ld|o
+Morehampton Townhouse|h|||Morehampton Road 78|D04 WV96||1qk|2rv|o
+My Place Dublin Hostel|mh|||Gardiner Street Lower 89|||1y0|2nu|o
+My Place Hostel B&B|mh|||Gardiner Street Lower 90|||1y0|2nu|o
+NYX Hotel Dublin Christchurch|h|||Exchange Street Upper 18|D08 AV24||1vv|2k8|o
+No. 31|h|||Fitzwilliam Place 31|||1ss|2oe|o
+No. 9 Rathgar|mh|||Zion Road|D06DD32||1m1|2ik|o
+Othello House B&B|mh|||Gardiner Street Lower 74|||1xr|2o0|o
+O’Neill's Townhouse|mh|||Pearse Street 36|||1w1|2oj|o
+Parnell Corner Apartments|h|||Granby Place 168|||1y1|2l7|o
+Point a Hotel|h||||D08 H10F||1vs|2hp|o
+Portobello Bed and Breakfast|mh|||South Circular Road 77|||1sg|2is|o
+Premier Inn|h|||Gloucester Street South 29|D02 WC98||1we|2p7|o
+Premier Inn|h|||South Great George's Street|D02 E062||1v4|2l3|o
+Premier Inn The Liberties|h|||Newmarket 32|D08 YF89||1u6|2hk|o
+Radisson Blu Royal Hotel|h|4||Golden Lane|D08 VRR7||1uw|2k5|o
+Rathmines Lodge Townhouse|mh|||Rathmines Road Lower|D06 DA38||1qq|2l5|o
+Red Cow Moran Hotel|h|4|||||1or|1tm|o
+Ripley Court Hotel|h|||Talbot Street|||1xt|2os|o
+Riverhouse Hotel|h|||Eustace Street 26|||1vy|2l6|o
+Royal Exchange Hotel|h|||Parliament Street 5-7|||1vx|2kh|o
+Ryan's Bed and Breakfast|mh|||Old Cabra Road 75|||201|2d7|o
+Saint Anne's B&B|mh||||||201|2jo|o
+Sheldon Park Hotel|h||||||1rs|1z6|o
+Silver Eagle|ah|||Churchtown Road Lower|||1ia|2o0|o
+Sky Backpackers|ah|||Litton Lane 2-4|||1wq|2m4|o
+Spire Hostel|ah|||Marlborough Street 92|||1xf|2mx|o
+St. Aiden's Guest House|mh|||Brighton Road 32|||1n3|2hg|o
+StayCity Apartments|h|||St Augustine Street 42-47|||1vv|2ho|o
+StayCity Dublin Castle|h|||Bride Street|||1v3|2jq|o
+Staycity Christchurch Hall|mh|||High Street|||1vj|2io|o
+Tara House|mh|||South Circular Road 234|||1sb|2g3|o
+Taylor's Three Rock|h|||Kellystown Road|||1as|2lw|o
+The Alex Hotel Dublin|h|||Fenian Street 41,47|D02 H678||1v7|2pi|o
+The Bram Stoker|h|||Clontarf Road|||1zv|35a|o
+The Dean Docklands|h|||North Wall Quay 82|||1wq|2u2|o
+The Draper Rooms|h|||Mount Street Lower|||1u8|2r3|o
+The Dublin Central Hostel|ah|||Blessington Street 5|||1z8|2kt|o
+The Ferryman|h|||Sir John Rogerson's Quay 35-36|D02E448||1wc|2rt|o
+The Glen Guesthouse Dublin|mh|||Gardiner Street Lower 84|||1xx|2nw|o
+The Hendrick Smithfield|h|||Hendrick Street 6|D07 A8N1||1ww|2gn|o
+The Leeson Lodge|h|3||Leeson Street Upper 1a|||1se|2od|o
+The Lombard Townhouse|mh|||Lombard Street East 1|||1vu|2pi|o
+The Marker|h|||Grand Canal Square|D02 CK38||1vx|2s9|o
+The Merchant House|mh|||Eustace Street|||1vz|2l1|o
+The Oliver St. John Gogarty Hostel & Penthouse Apartments|ah|||Anglesea Street 22|||1w5|2lz|o
+The Pillar B&B|mh||||||1xj|2n6|o
+The Times|ah|||College Street 8|||1wa|2n4|o
+The Townhouse|mh|||Gardiner Street Lower 47|||1xj|2o0|o
+The Twelfth Lock|h||||||26d|1so|o
+The Westin Dublin|h|||Westmoreland Street 3-5|D02 HR67||1w8|2mw|o
+Times Hostel|ah|||Camden Place 8|||1te|2l6|o
+Tinode House|mh|||Drumcondra Road Upper 170|||24b|2p1|o
+Tipperary House|mh|||Parkgate Street 7|||1ww|2e0|o
+Travelodge|h|||Shangan Road|||2af|2lh|o
+Travelodge Plus|h|||Townsend Street 44|D02 DY01||1wc|2ot|o
+Travelodge Rathmines|h|||Rathmines Road Lower|||1qj|2l4|o
+Trinity Lodge|h|||South Frederick Street 12|||1v9|2nc|o
+Victoria House|mh|||Drumcondra Road Upper 172|||24c|2p1|o
+Walton's Hotel|h|||North Frederick Street 2-5|||1yu|2lg|o
+Wren Hotel|h|||St Andrew Lane|D02 P9K0||1vm|2lr|o
+Yugo Ardcairn House|ah|||Grangegorman Lower 8a|||1xr|2h2|o
+paddyshouse.com|mh|||Clonskeagh Road 5|||1oj|2rs|o
+the Linn|h|4||Morehampton Road 19-29|D04 Y6K4||1qq|2r7|o
+海泽布鲁克旅馆|ah||||||1xx|2nw|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1z0|2l8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1xn|2or|mo
+Cookies Campers|x|||Unit 200 Grants Lane, Rathcoole|D24 NH96||||m|1
+Drury Court Apartments|x|||28-30 Stephen Street Lower|D02 XY61||1v0|2l7|m|1
+Five Lamp Suites|ap|||North Strand Road|||1yw|2q7|mo
+Highfield House|x|||Marne Villas, Grangegorman|D07 PC95||||m|1
+Highlight Thomas Street|ap|||Thomas Street 32, Dublin 8|D08 EP30||1vh|2gr|mo
+Hôtel (nom non renseigné)|h|||Mercer Street|||1uj|2lc|mo
+Inchicore Suites|x|||Tyrconnell Road, Inchicore|D08 EFY9||||m|1
+Lucas’ Appartment|ap||||||1yo|2ne|mo
+Lynders Holiday Parks|x|4||Quay Road, Portrane|K36 V326||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1vr|2iu|mo
+Maison d'hôtes (nom non renseigné)|mh|||South Circular Road 555|||1uc|2am|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cn|2pw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Merrion Road 94|||1qq|2wq|mo
+Rory’s Place|ap|||Castle Street 47|||1vn|2jz|mo
+Stay City Dublin|ap||||||1wq|2kz|mo
+Sutcliffe House|ap|||Eustace Street 3|||1vx|2l2|mo
+home|ap|||Royal Canal Bank 1 Georges wharf|||1zp|2iz|mo

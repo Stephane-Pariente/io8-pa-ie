@@ -1,0 +1,3 @@
+@ie_delganyvillage|0|0|ie|Delgany Village
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Rooms at The Horse & Hound|x|||The Horse & Hound|A63 DY20||||m|1

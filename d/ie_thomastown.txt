@@ -1,0 +1,4 @@
+@ie_thomastown|0|0|ie|Thomastown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mount Juliet Estate|h|5|124|Mount Juliet Estate|R95 HY05|||||1
+Oldtown Farmhouse|mh|3|3|Oldtown, Stoneyford|R95 K535|||||1

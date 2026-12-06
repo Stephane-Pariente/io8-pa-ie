@@ -1,0 +1,10 @@
+@ie_oldcastle|53.5|-7.4|ie|Oldcastle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Highfield B&B|mh||||||14m|1h6|o
+Loughcrew Megalithic Hostel|ah||||||1w4|25e|o
+Oldcastle House Hotel|h||||||22z|1tl|o
+The Fincourt|h||||||22j|1u0|o
+The Naper Arms|h||||||22o|1tq|o
+Chalet (nom non renseigné)|ch||||||1oa|2l7|mo
+Loughcrew House|x|||Loughcrew|A82 EV62||1sc|21e|m|1
+Loughcrew Megalithic Centre|x|||Summerbank|A82 A6N7||||m|1

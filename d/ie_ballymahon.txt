@@ -1,0 +1,6 @@
+@ie_ballymahon|0|0|ie|Ballymahon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Newcastle House Hotel and Country Club|h||24|Newcastle|N39 NP82|||||1
+Cooneys Hotel|h|2|12|Main Street|N39 V6K6|||||1
+Castlecor House|x|||Castlecor House|N39 A023||||m|1
+Center Parcs Longford Forest|cp|||Newcastle Road|N39 RH95||||m|1

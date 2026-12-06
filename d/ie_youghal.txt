@@ -1,0 +1,21 @@
+@ie_youghal|51.7|-8.1|ie|Youghal
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Walter Raleigh Hotel|h|4|39|O'Brien's Place|P36 RX22||1wk|1z8||1
+The Old Imperial Hotel|h|3|18|27 North Main Street|P36 K006||1yy|1xe||1
+Ahernes|mh|4|10|162/163 North Main Street|P36 Y003|||||1
+Evergreen House|ah||7|Mccurtain's Town|||1us|1ya|o
+Avonmore House B&B|mh|4|6|South Abbey|P36 AT18||1x6|1z7||1
+Abbey View Guest House|mh||||||1xe|1zc|o
+Ahearn's Townhouse & Restaurant|h|||North Main Street 162|||1zc|1x0|o
+Ardsallagh Lodge|mh||||||26e|1wd|o
+Devon View House|mh|||Pearse Square|||1xe|1z6|o
+Quality Hotel|h||||||1qk|1r6|o
+Sheridan's|mh||||||2gy|1i4|o
+3 Clifton|ch||||||1vr|1zi|mo
+Chalet (nom non renseigné)|ch||||||1tc|1v1|mo
+Clonvilla|cp|||Clonpriest West|P36 ND83||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1xg|1yq|mo
+Seafield Caravan Park|ch||||||1u7|1uv|mo
+Sonas Caravan and Camping Park|ch||||||1hu|1kh|mo
+Summerfield Lodge B&B|x|||Ballyclamasy, Summerfield|P36 HX96||||m|1
+Summerfield Park|ch||||||1t4|1tz|mo

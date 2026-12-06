@@ -1,0 +1,6 @@
+@ie_kilfinane|0|0|ie|Kilfinane
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyhoura Farm Escape|x|||Houndscourt, Ballyorgan|V35 VX62||||m|1
+Ballyhoura Glamping|x|||Ballyorgan|V35 E436||||m|1
+Ballyhoura Luxury Hostel|x|||Sonas, West End|V35 KX59||||m|1
+Ballyhoura Mountain Lodges|x|||Ballyorgan|V35 DN84||||m|1

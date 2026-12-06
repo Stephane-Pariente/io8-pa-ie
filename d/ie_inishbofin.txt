@@ -1,0 +1,9 @@
+@ie_inishbofin|53.5|-10.4|ie|Inishbofin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Doonmore Hotel|h|2|22|Fawnmore|H91 NV06||vr|1bs||1
+The Dolphin Hotel and Restaurant|h|2|11|Middle Quarter|H91 C9F4|||||1
+Inishbofin House Hotel|h|||Low Road|H91 RK71||vl|1hu|o
+Inishbofin Island Hostel|ah|||Cloonamore|H91 TW97||w6|1k4||1
+The Dolphin Hotel|h||||||w5|1jz|o
+Tranaun House|mh||||||1kc|2do|o
+The Beach|x|||Middlequarter|H91 XK74||||m|1

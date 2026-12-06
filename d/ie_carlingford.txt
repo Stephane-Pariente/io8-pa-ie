@@ -1,0 +1,18 @@
+@ie_carlingford|53.8|-6.4|ie|Carlingford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Four Seasons Hotel|h|4|58|Greenore Road|A91 W685|||||1
+McKevitts Village Hotel|h|2|12|Market Street|A91 N7YD|||||1
+Grove House|mh|4|6|Grove Road|A91 AP6D|||||1
+Mourneview|mh|4|6|Belmont, Crossalaney Road|A91 E7WK||1p3|1ru||1
+Shalom B&B|mh|3|6|Ghan Road|A91 X820|||||1
+Abbey Lodge Bed and Breakfast|mh||||||1tr|1nr|o
+Carlingford Adventure Centre|ah|||Tholsel Street|A91 VW70||1uq|1nb||1
+Grove House Bed & Breakfast|mh|||Grove Road|A91AP6D||1st|1ot|o
+McKevitt's Hotel|h||||||1ur|1n5|o
+Murphy's B&B Harbour-Side|mh||||||1v1|1nd|o
+The Oystercatcher Lodge|h||||||1uq|1n7|o
+Chalet (nom non renseigné)|ch||||||1fs|18z|mo
+Chalet (nom non renseigné)|ch||||||25q|15b|mo
+Ghan House|x|||Old Quay Lane|A91 DXY5||||m|1
+Maguire's Caravan Site|ch||||||27b|14o|mo
+Wood Quay Boat House|x|||Wood Quay|A91 PH68||||m|1

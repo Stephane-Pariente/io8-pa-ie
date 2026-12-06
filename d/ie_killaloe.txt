@@ -1,0 +1,6 @@
+@ie_killaloe|52.7|-8.6|ie|Killaloe
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killaloe Hotel and Spa|h||35|Knockyclovaun, Kincora|V94 W025||v2|14m||1
+Scapaflow|mh|3|3|O'Brien's Bridge|V94 XWV4|||||1
+Ballyheefy Lodge|mh||||||16q|y9|o
+Lakeside Holiday Cottages|x|4||Kincora Harbour|V94 VAK0||||m|1

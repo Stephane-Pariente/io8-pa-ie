@@ -1,0 +1,4 @@
+@ie_dublinairport|53.3|-6.4|ie|Dublin Airport
+Airport BnB|mh||||||yk|1b7|o
+Clayton Hotels|h|||Corballis Way|||z6|1am|o
+Maison d'hôtes (nom non renseigné)|mh||||||ym|1b7|mo

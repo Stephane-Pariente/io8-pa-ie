@@ -1,0 +1,19 @@
+@ie_mallow|52.0|-9.1|ie|Mallow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hibernian Hotel|h|3|52|30/31 Bank Place|P51 HE63|||||1
+Springfort Hall Country House Hotel|h|4|51|Baltydaniel East, Newtwopothouse|P51 YP96|||||1
+Longueville House Hotel|h|4|12|Ballyclough|P51 KC8K||12e|2t3||1
+Annabella Lodge|mh|4|6|Kennel Hill|P51 FP78||12d|3fa||1
+Tower Lodge B&B|mh|3|4|New Twopothouse|P51 AY23||1fo|3b6||1
+Shady Hollow B&B|mh|3|3|Meenskeha, Derrinagree|P51 P227|||||1
+Dromagh Castle Farm B&B|mh||||||104|zx|o
+Grove Wellness Centre B&B|mh|||Shanballymore Grove House|||1o7|4ua|o
+Riverside Glanworth|mh||||||1mz|5r3|o
+Springfort Hall|h|4|||||1fl|3f0|o
+The Dutch Tulip|mh|||Navigation Road|||124|3fm|o
+The Old Train House B&B|mh||||||15y|5g1|o
+Ballyhoura Forest Homes|ch||||||2ge|4u9|mo
+Fernfield Self Catering|x|||Caherduggan, Doneraile|P51 D851||||m|1
+The Courtyard Mallow|x|||The Courtyard, Eden Hill Navigation Road|P51 CYX6||||m|1
+The Courtyard Mews at Longueville House|x|||Longueville House|P51 KC8K||||m|1
+Woodview Short Term Accommodation|x|||WoodView, Curraghphadeen|P51 A997||||m|1

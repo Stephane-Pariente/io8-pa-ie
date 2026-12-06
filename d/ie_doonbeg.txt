@@ -1,0 +1,7 @@
+@ie_doonbeg|52.6|-9.7|ie|Doonbeg
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Trump International Golf Links & Hotel|h|5|||||14p|1in|o
+Doonbeg Holiday Cottages|x|3||Caherlean|V15 NW50||||m|1
+Doonbeg Holiday Cottages|x|4||Caherlean|V15 KH39||||m|1
+Doonbeg The Links|x|4||Doonbeg Golf Club|V15 KH39||||m|1
+Strand Camping|x|||Killard Road|V15 W659||11i|1a3|m|1

@@ -1,0 +1,5 @@
+@ie_athboy|53.5|-7.1|ie|Athboy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Darnley Lodge Hotel|h|3|15|Main Street|C15 YP2K||xs|1dx||1
+The Lawrence|h||11|Main Street|C15 N6YD||y4|1e0||1
+Maison d'hôtes (nom non renseigné)|mh||||||vb|1dt|mo

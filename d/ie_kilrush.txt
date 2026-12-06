@@ -1,0 +1,11 @@
+@ie_kilrush|0|0|ie|Kilrush
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Trump International Golf Links & Hotel, Ireland|h|5|178|Doonbeg|V15 KH39|||||1
+Fortfield Farm|mh|3|5|Donail, Killimer|V15 RR23|||||1
+Atlantic Way Lodge|x|||Moyarta, Carrigaholt|V15 PY69||||m|1
+Beds of Silk|x|||Cullenagh, Labasheeda|V15 DE22||||m|1
+Kilrush Marina|x|||The Marina Centre|V15 AD62||||m|1
+Loop Head Attendant's Cottage|x|||Loop Head Lighthouse, Kilbaha|V15 T292||||m|1
+Loop Head Lightkeepers Cottage - Irish Landmark Trust|x|||Loop Head|V15 T292||||m|1
+Loophead Self Catering Cottage|x|||Kilbaha|V15 P261||||m|1
+Shannon View Farmhouse|x|||Killofin House, Labasheeda|V15 YX67||||m|1

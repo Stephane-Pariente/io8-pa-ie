@@ -1,0 +1,7 @@
+@ie_timoleague|51.5|-9.0|ie|Timoleague
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilcatten Lodge|mh|4|4|Ballycatten|P72 AC64|||||1
+10 Abbey Street|mh||||||13y|1t5|o
+Argideen River Lodges|mh||||||18z|1py|o
+Panorama House|x|||Chapel Hill|P72 EY48||144|1sp|m|1
+Sextons Caravan and Camping Park|cp|3||Carhue|P72 WY61||11b|1j9|m|1

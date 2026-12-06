@@ -1,0 +1,5 @@
+@ie_portarlington|53.0|-7.4|ie|Portarlington
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+East End Hotel|h||||||17g|1nx|o
+The Barrow Lodge|mh||||||18x|1m2|o
+Red Sheds|x|||Red Sheds Villa, Shanderry|R32 YKD0||16w|1e3|m|1

@@ -1,0 +1,15 @@
+@ie_athy|52.8|-7.2|ie|Athy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clanard Court Hotel|h|4|47|Dublin Road|R14 FY90||1j8|1uo||1
+Ballindrum Farm|mh|4|5|Ballindrum|R14 FK58||1m8|2fi||1
+Ardscull Farm B&B|mh||||||1r4|282|o
+Aurora House B&B|mh||||||1jo|1sv|o
+Bowden's B&B|mh|||Ashville 39|||1h7|1rf|o
+Coursetown Country House B&B|mh||||||1k9|1b0|o
+Dexters|mh|||Navan Road 173|||4da|6uv|o
+Forest Farm|mh||||||1ng|24g|o
+Hawthorn Bed and Breakfast|mh||||||1jb|1vn|o
+Lianos hata|mh||||||1qe|1or|o
+Moate Lodge Guest House|mh||||||1qt|23j|o
+The Abbey|h||||||1hw|1oh|o
+Beech Lodge|x|4||Ballindrum Farm, Ballindrum|R14 RX60||4dk|6u0|m|1

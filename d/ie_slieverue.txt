@@ -1,0 +1,6 @@
+@ie_slieverue|52.1|-7.2|ie|Slieverue
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rhu Glenn Hotel|h|3|31|Luffany|X91 E395|||||1
+Rhu Glenn Country Club Hotel|h||||||1iu|14k|o
+Rosewood Bed & Breakfast|mh||||||1fg|11d|o
+Diamond Hill Country House|x|||Milepost|X91 Y076||1d9|xc|m|1

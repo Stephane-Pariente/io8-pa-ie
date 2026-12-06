@@ -1,0 +1,5 @@
+@ie_unionhall|51.4|-9.3|ie|Union Hall
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lis-Ardagh Lodge|mh|4|3|Ardagh|P81 DK54||194|15m||1
+Seascape|mh||||||184|17k|o
+Shearwater Country House Accommodation|x|||Shearwater, Keelbeg|P81 PR58||||m|1

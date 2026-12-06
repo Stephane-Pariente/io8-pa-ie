@@ -1,0 +1,6 @@
+@ie_lusk|53.3|-6.4|ie|Lusk
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hillview House|mh|3|10|Ballastown|K45 RP03||1v8|1y1||1
+Brookfield Lodge|mh|4|2|Blake's Cross|K45 W314||1le|1l5||1
+Ivy Bungalow|mh||||||1uh|1lo|o
+Chalet (nom non renseigné)|ch||||||1h9|1c7|mo

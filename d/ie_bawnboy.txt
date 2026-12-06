@@ -1,0 +1,5 @@
+@ie_bawnboy|0|0|ie|Bawnboy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Keepers Arms|mh|2|9|Bawnboy, Ballyconnell|H14 YE24|||||1
+Lake Avenue House|mh|3|3|Port|H14 YP73|||||1
+Jampa Ling Hostel|x|||Owendoon|H14 E286||||m|1

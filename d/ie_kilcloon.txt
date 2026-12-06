@@ -1,0 +1,5 @@
+@ie_kilcloon|53.3|-6.7|ie|Kilcloon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Chalet (nom non renseigné)|ch||||||xs|10z|mo
+Kilcloon Cottages|ch|||Brownstown|||xv|110|mo
+Kilcloon Self Catering Cottages|x|||Brownstown, Brownstown|A85 F674||||m|1

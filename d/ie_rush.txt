@@ -1,0 +1,4 @@
+@ie_rush|53.4|-6.3|ie|Rush
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Sandy Hills|mh|||South Shore Road|||wq|1if|o
+North Beach Caravan Park|cp|||North Beach|K56 HN63||||m|1

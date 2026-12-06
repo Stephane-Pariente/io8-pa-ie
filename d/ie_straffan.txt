@@ -1,0 +1,10 @@
+@ie_straffan|53.1|-6.9|ie|Straffan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Barberstown Castle|h|4|59|Barberstown|W23 CX40||1pt|28s||1
+Ardrass Lodge|mh||||||1qs|2gv|o
+Ballinagappa House|mh||||||1l3|1g9|o
+Kildare Hotel and Golf Club|h||||||1lm|244|o
+Rathadam B&B|mh|||New Road|||1pa|25m|o
+Westgrove Hotel & Conference Centre|h|||Clane Inner Relief Road|||1gp|1op|o
+Woodside Lodge|mh|||Barberstown Road|||1o2|29m|o
+The Lodges @ Barberstown Castle|x|||Barberstown Castle, Barberstown|W23 CX40||||m|1

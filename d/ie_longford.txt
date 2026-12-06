@@ -1,0 +1,10 @@
+@ie_longford|53.6|-8.0|ie|Longford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Longford Arms Hotel|h|3|55|24 Main Street|N39 FK26||zs|1j4||1
+Annaly Hotel|h|3|32|56-57 Main Street|N39 W6Y5|||||1
+Viewmount House|mh|4|12|Dublin Road|N39 N2X6|||||1
+Melview Lodge|mh|3|5|Clonrollagh|N39 YD25|||||1
+Augherea House|mh||||||z7|1a8|o
+Longford Country House & Self Catering Cottages|x|||Ennybegs, Killoe|N39 X623||||m|1
+Lough Sallagh Lodges|x|||Fardrumman, Ballinamuck|N39 K2H5||||m|1
+The Cathedral View Apartments|x|||4 Keon's Terrace, Dublin Road|N39 H9C1||||m|1

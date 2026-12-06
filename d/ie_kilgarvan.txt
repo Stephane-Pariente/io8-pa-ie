@@ -1,0 +1,5 @@
+@ie_kilgarvan|51.8|-9.6|ie|Kilgarvan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Birchwood|mh|4|5|Churchground|V93 V4KE||tj|1b9||1
+Ardtully Farmhouse B&B|mh||||||s3|wh|o
+Doire Farm Cottages|x|4||Upper Clontoo|V93 NC52||||m|1

@@ -1,0 +1,6 @@
+@ie_muff|0|0|ie|Muff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ardmore Cottage|x|||Ardmore|F93 Y8P4||||m|1
+St Michael's|x|||Aught|F93 P586||||m|1
+The Hideaway Muff|x|||Shore House, Ture|F93 R8N1||||m|1
+The Wee House|x|||Whitehill Road|F93 X6C9||||m|1

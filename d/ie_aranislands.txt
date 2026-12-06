@@ -1,0 +1,28 @@
+@ie_aranislands|52.9|-9.8|ie|Aran Islands
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Aran Islands Hotel|h|3|22|Kilronan, Inis Mór|H91 DH27|||||1
+Óstan Inis Óirr|h||15|An Baile Thiar, Inis Oirr|H91 HT02||19y|24p||1
+Ard Einne House|mh|3|6|Killeany, Inis Mór|H91 P266||1jm|145||1
+Clai Ban|mh|3|6|Kilronan, Inis Mór|H91 D8EC||1px|zm||1
+Seacrest|mh|3|6|Lower Kilronan, Inis Mór|H91 R292||w8|330||1
+Ard Mhuiris|mh|3|5|Kilronan, Inis Mór|H91 A6P2||1pt|111||1
+An Móinéar B & B|mh||||||18t|24d|o
+An creagan rooms|mh||||||1ac|22v|o
+Atlantic View B&B|mh||||||vv|33n|o
+Brú Radharc na Mara Hostel|ah|||West Village, Inisheer|H91 W5CE||1ao|24b||1
+Cois Cuain B&B|mh||||||1f0|1q6|o
+Inis Meáin Thatched Cottage|mh||||||1fe|1jv|o
+Kilronan Hostel|ah||||||1p3|10m|o
+Pier View|mh||||||1p5|110|o
+Tigh Ruairí|mh||||||19x|24e|o
+Óstán Áran|h||||||1om|ye|o
+Aran Islands Camping & Glamping|x|||Kilronan, Inis Mór|H91 N8YX||1qk|129|m|1
+Aran Seaview Chalets|x|||Kilronan, Inis Mór|H91 DH27||||m|1
+Aran Walkers Lodge|x|||Gort Na Gcapall, Inis Mór|H91 T672||||m|1
+Inis Meáin Restaurant & Suites|x|||Inis Meáin|H91 NX86||1ft|1nv|m|1
+Kilmurvey House|x|||Kilmurvy, Inis Mór|H91 CF5X||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1aq|244|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1p4|11c|mo
+Pier House|x|||Lower Kilronan, Inis Mór|H91 Y7RW||||m|1
+South Aran House|x|||An Baile Thiar|H91 WE5Y||||m|1
+Tigh Fitz|x|||Killeany, Inis Mór|H91 N6Y4||1l6|11q|m|1

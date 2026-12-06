@@ -1,0 +1,4 @@
+@ie_mulranny|0|0|ie|Mulranny
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+12 Mulranny Holiday Village|x|4||Murrevagh|F28 NY19||||m|1
+Rosturk Woods|x|4||Rosturk Woods|F28 X934||||m|1

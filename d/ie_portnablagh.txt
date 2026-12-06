@@ -1,0 +1,12 @@
+@ie_portnablagh|55.0|-8.1|ie|Portnablagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Shandon Hotel & Spa|h|4|67|Marble Hill Strand|F92 A895||1dz|1ht||1
+Stoneybrook B&B|mh||||||1ac|1jx|o
+Birchwood Park|ch||||||1b7|1ik|mo
+Chalet (nom non renseigné)|ch||||||1e4|1iv|mo
+Chalet (nom non renseigné)|ch||||||1dh|1bz|mo
+Chalet (nom non renseigné)|ch||||||1bj|1d2|mo
+Chalet (nom non renseigné)|ch||||||1fq|1jm|mo
+Chalet (nom non renseigné)|ch||||||1bk|1iy|mo
+Laffertys Holiday Homes|x|||Faugher|F92 Y0F6||||m|1
+Marble Hill Park|ch||||||1bx|1j5|mo

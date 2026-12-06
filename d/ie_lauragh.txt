@@ -1,0 +1,7 @@
+@ie_lauragh|51.6|-9.9|ie|Lauragh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Josie's|mh||2||||13d|yu|o
+An Síbín|mh||||||19z|zw|o
+Mountain View B&B|h||||||198|12s|o
+The Lovely Cottage|mh||||||17g|1ax|o
+Creveen Lodge Caravan and Camping Park|cp|||Creeveen|V93 YHY9||176|12j|m|1

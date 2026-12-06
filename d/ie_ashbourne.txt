@@ -1,0 +1,11 @@
+@ie_ashbourne|53.3|-9.9|ie|Ashbourne
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Pillo Hotel Ashbourne|h|4|156|Rath|A84 KR91||1qs|qwd||1
+The Ashbourne Court Hotel|h|2|57|Bridge Street|A84 XP86||1md|r13||1
+Ashbourne House Hotel|h|3|45|Frederick Street|A84 XN15||1mn|r18||1
+Aisling Guest House|mh|2|15|Dublin Road, Baltrasna|A84 AP90||1is|r4i||1
+Broadmeadow Country House|mh|4|9|Bullstown, Donaghmore|A84 XK38||1gy|rba||1
+Archerstown B&B|mh|||Archerstown Road|||1lw|r4m|o
+Delphi Cottages|x|||Dublin Road|A84 W621||||m|1
+Delphi Lodge|x|||Donaghmore Road|A84 YK25||2k5|16i|m|1
+Duffys of Ballybin|ap|4||Ballybin, Ballybin|A84 Y159||||m|1

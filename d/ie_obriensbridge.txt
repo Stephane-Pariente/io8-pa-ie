@@ -1,0 +1,3 @@
+@ie_obriensbridge|0|0|ie|O'Briens Bridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Honeysuckle Lodge|x|||Ardnataggle|V94 NHK2||||m|1

@@ -1,0 +1,19 @@
+@ie_rathdrum|52.7|-6.6|ie|Rathdrum
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Jacob's Well Hotel|h||12|Main Street|A67 YP86||1sl|2uk||1
+Birchdale House Bed & Breakfast|mh|4|4|Greenane|A67 TX01||1qx|2dk||1
+Lettermore|mh|4|3|Corballis Upper|A67 YD72||1nf|2rm||1
+Coolalingo Bed & Breakfast|mh||||||1zd|1wm|o
+Jacobs Well|h||||||1sm|2um|o
+Lugnaquilla House Hostel|ah||||||1os|1g5|o
+St Bridget's Bed and Breakfast|mh||||||1nl|2re|o
+Stirabout Lane Bed and Breakfast|mh|||Main Street 36|||1se|2uh|o
+The Old Coach House|mh||||||1ec|2ve|o
+The Wilderness Lodge|mh||||||1zc|1ws|o
+Chalet (nom non renseigné)|ch||||||1uk|2ve|mo
+Clissmann Horse Caravans|x|||Clissmann Horse Caravans, Croneybyrne|A67 YP82||||m|1
+Glenmalure Pines|ch||||||1so|2ch|mo
+Hidden Valley Holiday Park|cp|4||Hidden Valley Resort|A67 XY56||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1sp|2cd|mo
+The Glenmalure Lodge|x|||Glenmalure|A67 WF65||1zk|1wj|m|1
+The Log Company|ch||||||1rt|2bh|mo

@@ -1,0 +1,3 @@
+@ie_ballinadee|51.6|-8.8|ie|Ballinadee
+Ballinadee Bus|mh||||P72 CV67||tg|1a2|o
+Glebe Country House|mh||||||v4|1bj|o

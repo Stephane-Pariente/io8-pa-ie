@@ -1,0 +1,6 @@
+@ie_howth|53.2|-6.2|ie|Howth
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+King Sitric Seafood Bar & Accommodation|mh|4|10|6 East Pier|D13 F5C6|||||1
+Deer Park Hotel|h||||||1e5|y2|o
+King Sitric|h||||||1g9|11y|o
+Maison d'hôtes (nom non renseigné)|mh|||Kilrock Road|||1f9|12r|mo

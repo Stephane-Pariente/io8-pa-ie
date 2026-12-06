@@ -1,0 +1,3 @@
+@ie_inniskeen|0|0|ie|Inniskeen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Gleneven House|mh||3|Lacklom|A91 A065|||||1

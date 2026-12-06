@@ -1,0 +1,26 @@
+@ie_dunlaoghaire|53.1|-6.3|ie|Dún Laoghaire
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Royal Marine Hotel|h|4|228|Marine Road|A96 K063||1he|1a7||1
+Rochestown Lodge Hotel and Leisure Club|h|4|89|164 Rochestown Avenue|A96 ETY8|||||1
+Haddington House|h|4|40|9-12 Haddington Terrace|A96 F2R9||1hc|1b3||1
+Anne's Grove B&B|mh|||Rosmeen Gardens 28|||1gf|1bi|o
+Avondale|mh|||Northumberland Avenue 3|||1h4|19q|o
+Bride's Glen Bed and Breakfast|mh|||Brides Glen Road|||12r|15r|o
+Brookville Guests|mh|||Monkstown Road 91|||1ht|144|o
+Connaught House|mh|||Connaught Place 1|||1ig|18h|o
+Cumberland Lodge|mh|||York Road 54|||1he|17s|o
+Darthogue Guest House|mh|||Corrig Road|||1fu|1al|o
+Ferry House B&B|mh|||Clarinda Park North 15|||1gj|1b7|o
+Fitzpatrick Castle Hotel|h|4||Killiney Hill Road|||1b2|1g0|o
+Koula Rooms|mh||||||1ew|139|o
+Marina House|ah|||Old Dunleary Road 7|A96 HF51||1i5|162|o
+Mulgrave Lodge|ah|||47 Mulgrave Street|A96 FN24||1gp|19b||1
+Ophira|mh|||Corrig Avenue 10|||1gq|1a2|o
+Rochestown Lodge Hotel & Spa|h|||Rochestown Avenue|A96 ETY8||1b2|17w|o
+Saint Ann's Bed & Breakfast|mh||||||1fd|1cs|o
+Santa Cruz Bed & Breakfast|mh|||Mounttown Road Lower 27|||1fd|16u|o
+Seaview House B&B|mh|||Granite Hall 2|||1g2|1b6|o
+Tara Hall|mh|||Sandycove Road 24|||1fn|1ew|o
+Windsor Lodge|mh|||Islington Avenue 3|||1gi|1cf|o
+Dun Laoghaire Marina|x|||Harbour Road|A96 D376||||m|1
+Niche Living Dún Laoghaire|x|||Eblana Avenue|A96 W8XT||||m|1

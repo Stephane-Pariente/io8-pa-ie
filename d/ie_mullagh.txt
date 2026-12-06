@@ -1,0 +1,4 @@
+@ie_mullagh|0|0|ie|Mullagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilians Lodge Hotel|h|2|10|48 Main Street|A82 C9R6|||||1
+Giant's Cottage|x|||Carrownagry North|V95 W2T3||||m|1

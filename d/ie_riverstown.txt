@@ -1,0 +1,7 @@
+@ie_riverstown|54.0|-8.6|ie|Riverstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ross House|mh|3|2|Ross|F52 NF89|||||1
+Coopershill|x|||Cooperhill|F52 EC52||12c|1f7|m|1
+Gyles Quay Caravan and Camping Park|cp|4||Gyles Quay|A91 RH2C||||m|1
+Lough Arrow Touring Park|cp|4||Ballynary|F52 K793||||m|1
+Rock House|x|||Lough Arrow, Ballynary|F52 X720||||m|1

@@ -1,0 +1,13 @@
+@ie_ballybunion|52.3|-10.0|ie|Ballybunion
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cliff House Hotel|h|3|38|Cliff Road|V31 E275|||||1
+Kilcooly's Country House|h||17|Main Street|V31 DR60|||||1
+Teach De Broc|mh|4|14|Ballyeagh|V31 C971|||||1
+The Tides|mh|5|6|Gortnaskeha|V31 X206|||||1
+Harty Costello|mh|||Main Street|||1ms|2jd|o
+Kerry Country House|mh||||||197|32t|o
+Kilcooly's|h||||||1ml|2jl|o
+The Lighthouse Inn|ah||||||239|12l|o
+Ballybunion Golf Holiday Homes|x|4||Ballyeigh|V31 CF95||||m|1
+Chalet (nom non renseigné)|ch||||||1ly|2la|mo
+Chalet (nom non renseigné)|ch||||||1ly|2kn|mo

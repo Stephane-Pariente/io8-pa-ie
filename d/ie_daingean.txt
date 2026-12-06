@@ -1,0 +1,3 @@
+@ie_daingean|0|0|ie|Daingean
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mount Briscoe|x|||Mount Briscoe,|R35 N729||||m|1

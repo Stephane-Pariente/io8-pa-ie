@@ -1,0 +1,8 @@
+@ie_recess|53.3|-10.0|ie|Recess
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballynahinch Castle Hotel|h|4|48|Ballynahinch|H91 F4A7||18h|125||1
+Lough Inagh Lodge Hotel|h|4|13|Finnisglin|H91 E3Y8|||||1
+Anglers Return|mh||||||12a|10j|o
+Ben Lettery Hostel|ah|||Derrynavglaun|H91 Y796||1bf|17q||1
+Connemara Mountain Hostel|ah||||H91 TP63||1go|1zx|o
+Main Gate Lodge|h||||||17u|13l|o

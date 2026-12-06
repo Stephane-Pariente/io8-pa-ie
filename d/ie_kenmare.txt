@@ -1,0 +1,80 @@
+@ie_kenmare|51.7|-9.8|ie|Kenmare
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kenmare Bay Hotel & Resort|h|3|126|Gortamullen|V93 HY28||1ep|1m0||1
+Sheen Falls Lodge|h|5|72|Sheen Falls Lodge|V93 HR27||1c7|1tj||1
+Park Hotel Kenmare|h|5|49|Shelbourne Street|V93 X3XY||1de|1oz||1
+The Lansdowne Kenmare|h|4|28|Main Street|V93 YRC8|||||1
+Brook Lane Hotel|h||22||||1ez|1m1|o
+Brooklane Hotel|h|4|20|Gortamullen|V93 T289|||||1
+O'Donnabhains Guesthouse|mh|3|14|10 Henry Street|V93 X254|||||1
+Coachmans Hotel|h|2|11|8 Henry Street|V93 DT92|||||1
+Davitts|mh|3|11|11 Henry Street|V93 TX40|||||1
+Dromquinna Manor|h||10|Dromquinna, Greenane|V93 PK83|||||1
+Foleys Guesthouse|mh|3|10|Henry Street|V93 R682|||||1
+Birch View B&B|mh||8||||193|1ir|o
+Kenmare House B&B|mh|4|6|Gortamullen|V93 HO22||1et|1km||1
+An Bruachan|mh|4|5|Killarney Road|V93 R2P5||1fy|1kp||1
+Rockcrest House|mh|4|5|Gortamullen|V93 VY57||1e1|1mo||1
+2 Mile Lodge|mh||4|Carhoomeengar West|V93 DR63|||||1
+Ashfield B&B|mh|4|4|Killowen|V93 WV78||cpb|rc1||1
+Lissyclearig Thatched Cottage|mh|3|4|Lissyclearig|V93 CC92|||||1
+O'Sheas Ceol Na hAabhann|mh|4|4|Gortamullen|V93 HK7X|||||1
+River Meadows|mh|3|4|River Meadows, Claddanure East|V93 YP57||1dl|1gq||1
+Tara Farm|mh|4|4|Tubbrid|V93 KVX3|||||1
+White Heather Farm|mh|3|4|Glengarriff Road|V93 VXD0||182|1zb||1
+Abbey Court|mh|4|3|Killowen Road, Abbey Court|V93 PC90|||||1
+Anne's Cottage|mh||||||1ni|vm|o
+Ashgrove B&B|h||||||1ca|1yu|o
+Bridge Street Town House|h||||||1e7|1nq|o
+Cahas Guesthouse|mh||||||1g8|1no|o
+Davitt's|mh|||Henry Street|||1ds|1o4|o
+Driftwood|mh||||V93 WF67||1f1|1rx|o
+Druid Cottage|mh||||||1et|1k3|o
+Foley's Guest House|mh|||Henry Street 16|V93 R682||1du|1o7|o
+Fáilte Hostel Kenmare|ah|||Shelbourne Street|V93 P297||1de|1o6|o
+Golf Course View B&B|mh||||||1f3|1rz|o
+Green Isle Farmhouse|mh||||V93 X920||186|20j|o
+Greenville B&B|mh||||||1dw|1oz|o
+Hawthorn Lodges|mh|||Shelbourne Street|V93 XP30||1df|1oa|o
+House 15|mh|||Main Street 15|V93 YHP6||1dx|1oc|o
+Keal Na Gower|mh||||||1e9|1ny|o
+Lansdowne Arms Hotel|h|||Shelbourne Street|V93 YRC8||1dq|1op|o
+Limestone Cottages|mh||||||1gi|1xt|o
+O'Donnabháin|mh||||||1dt|1o4|o
+Rockvilla B&B|mh||||||1bv|13u|o
+Rookery Lane Food & Lodging|h|||Bridge Street 2|||1e7|1np|o
+Shelburne Lodge|mh||||||1em|1ql|o
+Tarafarm B&B|mh||||||1df|1kg|o
+The Coachman's|h||||||1du|1o4|o
+The Ford|mh||||||y9|27d|o
+The Happy Pig|mh|||Sneem Road|V93P52K||1en|1kp|o
+The Lodge|mh|||Kilgarvan Road|||1ed|1q7|o
+The White House B&B|mh||||||1f1|1rv|o
+Tom Crean|mh||||||1dr|1ou|o
+Virginias|mh||||||1dj|1o5|o
+Waterfall B&B|h||||||17o|266|o
+shaminir Bed & Breakfast|h|||Joyce Hughes|||14f|17u|o
+Muxnaw Lodge|x||5|Castletownbere Road|V93 H327||||m|1
+2 & 9 Mountain View|x|4||Sheen Falls Country Club|V93 CK24||||m|1
+Airbnb Valentina|ap||||||1iz|1ja|mo
+Beara Townhouse|x|||Gortamullen|V93 RWP2||||m|1
+Carrig Beag|ch|||Market Street|||1dx|1nj|mo
+Cedar Lodge|x|||Killaha East|V93 AW71||||m|1
+Dromatouk Cottage|x|3||Droumatouk|V93 AH96||||m|1
+Dromquinna Manor Accommodation|x|||Dromquinna, Greenane|V93 PK83||||m|1
+Dunkerron Holiday Homes|x|4||Sneem Road|V93 NH2T||||m|1
+Fáilte Lodging Kenmare|x|||Shelbourne Street|V93 P297||||m|1
+Kenmare Bay Cottages|x|4||Kenmare Bay Hotel, Gortamullen|V93 HY28||||m|1
+Kenmare Coastal Holiday Cottages|x|4||Tubrid|V93 AH99||||m|1
+Lodgewood Cottage|x|||Lodgewood Cottage, Lodgewood|V93 NW93||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1dx|1oy|mo
+Maybury Cottage|ch|||Gortamullin Road|||1de|1kc|mo
+O'Leary's Cottage|x|||Cappanacush East, Greenane|V93 W8K7||||m|1
+Sea Shore Farm|x|||Sea Shore Farm, Tubrid|V93 R72D||1da|1jk|m|1
+Seascape Lodge|x|||Killaha East|V93 F642||18r|1k2|m|1
+Sheen Falls Lodge - Cottages & Villas|x|||Kenmare|V93 HR27||||m|1
+Sheen Woods|ap||||||1bm|1px|mo
+The Courtyard - Sheen Falls Country Club|x|4||Sheen Falls|V93 HR27||||m|1
+The Estuary|x|||Tubbrid, Kenmare|V93 KVX3||||m|1
+The Old Dressmaker's Cottage|ch|||Market Street 26|||1dz|1np|mo
+Tubbrid Cottage|x|||Tubbrid|V93 P5D4||||m|1

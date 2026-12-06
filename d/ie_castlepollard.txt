@@ -1,0 +1,4 @@
+@ie_castlepollard|0|0|ie|Castlepollard
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castle Varagh Hotel|h|3|18|The Square|N91 KWP4|||||1
+Hounslow House|mh|4|5|Clonnageeragh, Fore|N91 D8CN|||||1

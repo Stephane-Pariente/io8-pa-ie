@@ -1,0 +1,13 @@
+@ie_miltownmalbay|52.7|-9.6|ie|Miltown Malbay
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Armada Hotel|h|4|89|Spanish Point|V95 R883||14b|19f||1
+Bellbridge House Hotel|h|3|58|Spanish Point|V95 V4XK||12a|1ba||1
+Bayview Guesthouse|mh|3|8|Spanish Point|V95 CF50|||||1
+Sea Front|mh||||||ui|zd|o
+South Wind B&B|h||||||15x|18e|o
+Spanish Point House|h|||Breaffa South|||14l|19r|o
+The Quilty Tavern|mh||||||wj|140|o
+The Townhouse|mh||||||17b|1ja|o
+Red Cliff Lodge|x|||Spanish Point Road, Dough|V95 HX22||||m|1
+Skye Atlantic Retreat - 4 Bedroom House|ap|||Ennis Road|||167|1l3|mo
+ewka|ch||||||17v|1av|mo

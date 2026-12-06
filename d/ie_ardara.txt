@@ -1,0 +1,13 @@
+@ie_ardara|54.6|-8.6|ie|Ardara
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Nesbitt Arms Boutique Hotel|h|3|49|Main Street|F94 X0RN|||||1
+Nesbitt Arms|h||20||||191|1fs|o
+Woodhill House|mh|3|13|Woodhill|F94 E102|||||1
+Bay View Country House|mh|4|3|Portnoo Road|F94 VK64|||||1
+Atlantic Lodge|h|||Main Street|||18z|1fe|o
+Bayview Country House|mh||||||1bh|1h3|o
+Brae House B&B|mh||||||19a|1gd|o
+Drumbaron Hostel|ah||||||18w|1fu|o
+Elthorne House|x|4||Derryness|F94 XW59||||m|1
+The Hidden Cottage and Lodge|x|||Glendoan, Old Donegal Road|F94 X3C1||||m|1
+The Lookout|x|||Crannogeboy|F94 K152||||m|1

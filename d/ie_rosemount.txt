@@ -1,0 +1,4 @@
+@ie_rosemount|0|0|ie|Rosemount
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Coolatore House|x|||Coolatore|N37 FN70||||m|1
+Grouse Lodge|x|||Grouse Lodge|N37 N974||||m|1

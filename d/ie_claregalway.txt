@@ -1,0 +1,9 @@
+@ie_claregalway|53.2|-9.1|ie|Claregalway
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Claregalway Hotel|h|4|51|Claregalway Hotel|H91 XR8E||13x|178||1
+The Arches|h|3|21|Cois Chláir|H91 WP38|||||1
+Avondale B&B|mh||||||107|12a|o
+Greg lodge|mh||||||12j|167|o
+Sycamore House B&B|mh||||||126|15n|o
+Claregalway Castle|x|||Tuam Road|H91 E9T3||||m|1
+The Thatched Cottage B&B|x|||Kilgill|H91 DK8W||||m|1

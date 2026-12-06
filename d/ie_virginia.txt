@@ -1,0 +1,19 @@
+@ie_virginia|53.6|-7.3|ie|Virginia
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lakeside Manor Hotel|h|3|15|Dublin Road|A82 YH30||1or|1wh||1
+Bearnagh House|mh||||||21j|sr|o
+Golden Mile Retreats|mh||||||1oq|2hh|o
+Kilian's Lodge|h|||Main Street|||1mo|2qi|o
+Lakeview|mh||||||1nd|2gq|o
+Lisduff House|mh||||||1hc|236|o
+Millview B&B|mh||||||1td|1q1|o
+Saint Kyrans Country House|mh|||Dublin Road|A82 X8P6||1qb|1uh|o
+Skelly's B&B|mh|||New Street|||1t1|1ov|o
+Chalet (nom non renseigné)|ch||||||1q3|1ol|mo
+Chalet (nom non renseigné)|ch||||||1qe|1o2|mo
+Chalet (nom non renseigné)|ch||||||1te|1ki|mo
+Chalet (nom non renseigné)|ch||||||26h|1p9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1od|2i2|mo
+Shepherd's Hut|ch||||||1te|1kj|mo
+Virginia Park Lodge|x|||Ballyjamesduff Road|A82 T2N6||1ta|1la|m|1
+Woodland Cabin|ch||||||1t7|1ku|mo

@@ -1,0 +1,8 @@
+@ie_dublin3|53.2|-6.4|ie|Dublin 3
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Croke Park Hotel|h|4|232|Jones's Road|D03 E5Y8||18n|14i||1
+Moxy Dublin Docklands|h||183|East Wall Road|D03 H7XO||17u|1a8||1
+Clontarf Castle Hotel|h|4|111|Castle Avenue, Clontarf|D03 W5N0||19s|1hn||1
+Bridge Lodge|mh||||||18o|18o|o
+Gracefield|mh|||Gracefield Avenue 64|||1ef|1l7|o
+Maison d'hôtes (nom non renseigné)|mh|||Clontarf Road 95-96|||18j|1hn|mo

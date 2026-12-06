@@ -1,0 +1,13 @@
+@ie_killybegs|54.5|-8.8|ie|Killybegs
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bay View Hotel|h|3|40|Main Street|F94 YFC0||121|2re||1
+Tara Hotel|h|3|31|Main Street|F94 V1WP||120|2rr||1
+Seawinds Bed and Breakfast|mh||5|The Diamond|F94 V103||124|2rj||1
+Dun Ulun House|h||||||zn|1h5|o
+Fuchsia Lodge|mh|||Drumanoo, Firbreagas, Co. Donegal|||wp|2j4|o
+Holly Crest Lodge|mh||||||16b|2wu|o
+Inishduff House|mh||||||zb|23u|o
+Ocean Spray B&B|mh||||||va|1om|o
+Pier View House B&B|mh||||||12r|2wo|o
+Puffin Lodge|mh||||||zz|2i5|o
+Killybegs Holiday Park|x|||Roshine Road, Roshin|F94 X06W||||m|1

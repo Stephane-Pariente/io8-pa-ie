@@ -1,0 +1,7 @@
+@ie_tallaght|53.1|-6.5|ie|Tallaght
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tallaght Cross Hotel|h|4|186|Tallaght Cross West|D24 VX61||1g6|yc||1
+Abberley Court Hotel|h|3||Abberly Square South|||1g3|11a|o
+Stay Planet|mh|||Glenlyon Grove 19|||1d6|1b4|o
+Hunter's green|ap||||||1b9|1aq|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dh|16c|mo

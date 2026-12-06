@@ -1,0 +1,10 @@
+@ie_dublin15|53.2|-6.6|ie|Dublin 15
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castleknock Hotel|h|4|190|Porterstown Road, Castleknock Hotel|D15 WNR7||1a3|1mf||1
+Crowne Plaza Blanchardstown|h|4|188|Blanchardstown Centre|D15 T1FD|||||1
+Carlton Blanchardstown|h|4|155|Church Road, Tyrrellstown|D15 EYX5|||||1
+Travelodge Dublin Phoenix Park|h|3|100|Navan Road, Castleknock|D15 EW29|||||1
+Clayton Hotel|h|4||Fonthill Road North|||175|1j3|o
+Travelodge|h||||||1e3|1w3|o
+Luttrellstown Castle Resort|x|||Castleknock|D15 RH92||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Cherry Drive 1A 1A|||1da|1m5|mo

@@ -1,0 +1,7 @@
+@ie_mullinavat|52.2|-7.3|ie|Mullinavat
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glenraha Farmhouse|mh|3|3|Ballinaraha South|X91 D85H|||||1
+Reades Farmhouse B&B|mh|3|3|Lukeswell|X9I P681|||||1
+Camán Inn|mh||||||1ly|1qp|o
+Reades B&B|mh|||Lukeswell, Mullinavat, Kilkenny, Irland|||1ic|vt|o
+The Garrandarragh|mh|||Main Street|||1bg|zk|o

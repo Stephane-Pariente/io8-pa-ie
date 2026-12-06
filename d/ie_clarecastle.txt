@@ -1,0 +1,3 @@
+@ie_clarecastle|0|0|ie|Clarecastle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Barracks at Clarecastle|x|||Thomond House, Thomond Villas|V95 A3CY||||m|1

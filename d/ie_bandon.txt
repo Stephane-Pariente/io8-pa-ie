@@ -1,0 +1,7 @@
+@ie_bandon|51.6|-9.0|ie|Bandon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Munster Arms Hotel|h|2|27|Oliver Plunkett Street|P72 TP46||14c|21w||1
+Ashgrove Bed & Breakfast|mh|||Castle Road|||13r|1xn|o
+Bandon B&B|mh||||P72 A409||144|1iz|o
+Greenfields B&B|mh||||P72N622||14k|1by|o
+Castle Quay|x|4||Kilgobbin, Ballinadee|P72 F899||||m|1

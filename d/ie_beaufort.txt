@@ -1,0 +1,9 @@
+@ie_beaufort|51.8|-9.8|ie|Beaufort
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Dunloe Hotel & Gardens|h|5|97|Dunloe Lower, Dunloe Lower|V93 E029|||||1
+The Ferris Wheel|mh||5|Dunloe Upper|V93 KP65||1wc|1ar||1
+Beaufort Lodge|mh|4|3|Coolmagort|V93 P935|||||1
+Farmstead Lodge|mh|3|3|Shannera|V93 KC89|||||1
+Wayside|mh|3|3|Dunloe Upper|V93 XK6C||1y7|1ak||1
+Hillcrest farmhouse B&B|mh||||||1ep|1ah|o
+The Purple Heather B&B|mh||||||1y1|19d|o

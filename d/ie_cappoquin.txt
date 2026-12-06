@@ -1,0 +1,7 @@
+@ie_cappoquin|51.9|-8.0|ie|Cappoquin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Pilgrims Rest Hotel|h|2|10|Mount Melleray|P51 A5X5||26m|15z||1
+St Declan's Way Hostel|ah|||Mount Melleray Abbey, Mount Melleray|P51 R8XW|||||1
+Auberge de jeunesse (nom non renseigné)|ah||||||26z|165|mo
+Blackwater Eco Pods|x|4||The Boat House, Villierstown Quay|P51 X6T7||1ge|15k|m|1
+Salterbridge Gatelodge - Irish Landmark Trust|x|||Salterbridge|P51 DY01||||m|1

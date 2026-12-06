@@ -1,0 +1,3 @@
+@ie_portsalon|0|0|ie|Portsalon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Knockalla Caravan & Camping Park|cp|4||Magherawardan|F92 Y338||||m|1

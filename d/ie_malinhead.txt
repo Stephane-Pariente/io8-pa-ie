@@ -1,0 +1,14 @@
+@ie_malinhead|55.1|-7.6|ie|Malin Head
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+White Strand B&B|mh|3|3|Crega|F93 V6XP||1yj|200||1
+Portmor Cottage|mh||2||||23k|21e|o
+Madra Rua|mh|||Rashenny|F93 FY9D||1dy|1xz|o
+Mia's Four Star Failte Holiday Rental Cottage|h||||||1aa|vl|o
+Sandrock Holiday Hostel|ah|||Portronan|F93 FF61||20r|1v5||1
+Serendipity|mh||||||20i|21f|o
+Chalet (nom non renseigné)|ch||||||1dn|183|mo
+Chalet (nom non renseigné)|ch||||||1dt|17h|mo
+Chalet (nom non renseigné)|ch||||||1dd|16s|mo
+Chalet (nom non renseigné)|ch||||||1wr|1x9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1dc|1l2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||229|22n|mo

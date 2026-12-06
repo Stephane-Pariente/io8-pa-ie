@@ -1,0 +1,21 @@
+@ie_downings|55.0|-8.0|ie|Downings
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rosapenna Hotel and Golf Resort|h|4|70|Sheephaven Bay|F92 PN73||1gg|1bk||1
+Downings Bay Hotel|h|3|40|Main Street|F92 V2XT||1i0|19m||1
+Beach Hotel|h|3|27|Larganreagh|F92 H363|||||1
+Cuan na Long|mh||||||1i6|19a|o
+Fanad Lodge|h||||||1vl|2ap|o
+Goose and Gander|mh||||||1i1|1ai|o
+Tra Na Rosann|ah|||Dundooan Lower|F92 VY86||1ro|1ij||1
+An Teach Illanmore|ch||||||1vz|2y7|mo
+Appartement touristique (nom non renseigné)|ap||||||1uj|2y5|mo
+Casey Camping|ch||||||1hx|18r|mo
+Chalet (nom non renseigné)|ch||||||1hg|1f9|mo
+Chalet (nom non renseigné)|ch||||||1ia|19d|mo
+Chalet (nom non renseigné)|ch||||||1v8|1lk|mo
+Chalet (nom non renseigné)|ch||||||1vt|1mf|mo
+Chalet (nom non renseigné)|ch||||||1hs|19x|mo
+Doherty Farm Holiday Homes|x|4||Island Roy, Mulroy Bay|F92 VK84||||m|1
+Downings Coastguard Cottages|x|4||Rosapenna|F92 WP5V||||m|1
+Rosguill Caravan and Camping Park|cp|4||Gortnalughoge, Melmore Road|F92 W965||||m|1
+Suitor Cottage|x|||Clontallagh|F92 Y6P1||||m|1

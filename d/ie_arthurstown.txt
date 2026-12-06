@@ -1,0 +1,5 @@
+@ie_arthurstown|52.1|-7.1|ie|Arthurstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Dunbrody Country House Hotel|h|4|22|Arthurstown|Y34 R597||12u|17x||1
+Marsh Mere Lodge|mh|4|4|Kilhile|Y34 RT93||13r|141||1
+Arthur's Rest|mh|3|3|Arthurstown|Y34 KF38|||||1

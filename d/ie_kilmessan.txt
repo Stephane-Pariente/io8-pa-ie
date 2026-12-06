@@ -1,0 +1,6 @@
+@ie_kilmessan|53.4|-6.9|ie|Kilmessan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Station House Hotel|h|3|19|Ringlestown|C15 N40D||19j|1sq||1
+Bective Mill B&B|mh||||||1e6|1ih|o
+Hôtel (nom non renseigné)|h||||||xz|1ww|mo
+Hôtel (nom non renseigné)|h||||||19k|1sp|mo

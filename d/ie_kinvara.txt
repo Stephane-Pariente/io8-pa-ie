@@ -1,0 +1,11 @@
+@ie_kinvara|53.0|-9.1|ie|Kinvara
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kinvara Guesthouse|mh|4|23|Main Street|H91 EKC2||12j|18y||1
+Conneely's B&B|mh|||Kinvara West|H91 DV||12r|13g|o
+Doorus House Hostel|ah||||H91 H7E2||1ab|wu|o
+Kinvara Inn B&B|mh||||||149|1hb|o
+Tonroe Cottage|mh||||||1ar|25x|o
+Burren Yoga Retreat|x|||Burren Yoga Retreat, Normangrove|H91 KN72||||m|1
+Dunguaire Cottages|ch||||||12t|1bx|mo
+Fallon's B&B|x|||Main Street|H91 CD6C||||m|1
+Wild Cabins Kinvara|x|||Burren Nature Sanctuary, Cloonasee|H91 PTK7||||m|1

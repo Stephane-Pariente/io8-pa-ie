@@ -1,0 +1,5 @@
+@ie_abbeyfeale|52.2|-9.5|ie|Abbeyfeale
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Leens Hotel|h|2|15|The Square|V94 PW84|||||1
+Fitzgeralds Farmhouse & Equestrian Centre|mh||4|Mount Marian, The Hill|V94 YY47|||||1
+Park Lodge|mh|4|4|Killarney Road|V94 Y162||1br|1fy||1

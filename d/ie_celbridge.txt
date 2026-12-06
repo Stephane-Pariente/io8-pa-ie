@@ -1,0 +1,10 @@
+@ie_celbridge|53.2|-6.7|ie|Celbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cliff at Lyons|mh|4|32|Lyon's Estate|W23 F8KP||rw|144||1
+Celbridge Manor Hotel|h|||Clane Road|||11h|13k|o
+Batty Langley Lodge|ch|3|1|Parsonstown|W23 W2K8||14t|1eu|mo
+Batty Langley Lodge - Irish Landmark Trust|x|||Batty Langley Lodge|W23 W2K8||||m|1
+Castletown Gate House|ch||||W23D58V||13a|197|mo
+Castletown Roundhouse & Gatehouse - Irish Landmark Trust|x|||Main Street|W23 D58V||||m|1
+Hôtel (nom non renseigné)|h||||||rw|141|mo
+Maison d'hôtes (nom non renseigné)|mh||||||tb|13d|mo

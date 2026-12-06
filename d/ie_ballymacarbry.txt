@@ -1,0 +1,6 @@
+@ie_ballymacarbry|52.1|-8.0|ie|Ballymacarbry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hanora's Cottage|mh|4|10|Glenanore|E91 NR52||1d9|2tq||1
+Ballymacarbry Hostel|x|||Ballymacarbry|E91 T6X8||1ah|279|m|1
+Kilmaneen Farmhouse|ch||||||1f5|16u|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ei|22w|mo

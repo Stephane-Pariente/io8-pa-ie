@@ -1,0 +1,8 @@
+@ie_kildare|53.0|-7.1|ie|Kildare
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kildare House Hotel|h|2|37|Dublin Street|R51 AX74|||||1
+Castleview Farm|mh|4|3|Castleview, Lackaghmore|R51 N478|||||1
+Firecastle|mh|||Market Square|||17r|1gi|o
+Silken Thomas|h|||Market Square 16|R51 HK54||17j|1gv|o
+Firecastle Lane|x|||Market Square|R51 AD61||||m|1
+Silken Thomas Accommodation|x|||Market Square|R51 HK54||||m|1

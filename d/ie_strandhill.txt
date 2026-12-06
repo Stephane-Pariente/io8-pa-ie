@@ -1,0 +1,9 @@
+@ie_strandhill|54.1|-8.8|ie|Strandhill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Strandhill Lodge and Suites|h||21|Top Road|F91 VX08||1ag|1kn||1
+Cois Re Holiday Apartments|mh|4|||||1ab|1kl|o
+Ocean Wave Lodge|ah||||||1a7|1ks|o
+Cois Farraige Strandhill|ap|4||Carrowbunnanun|F91 YV57||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1b5|1gv|mo
+Strandhill Caravan and Camping Park|cp|3||Airport Road|F91 W540||1br|1hw|m|1
+Strandhill Lodge, House & Surf School|x|||Shore Road|F91 T205||||m|1

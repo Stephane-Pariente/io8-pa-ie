@@ -1,0 +1,3 @@
+@ie_robertstown|0|0|ie|Robertstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Robertstown Holiday Village|x|3||Lowtown Road|W91 N625||||m|1

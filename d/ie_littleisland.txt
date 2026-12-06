@@ -1,0 +1,4 @@
+@ie_littleisland|51.8|-8.5|ie|Little Island
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Radisson Blu Hotel and Spa Cork|h|4|126|Radisson Blu, Ditchley House|T45 WF53|||||1
+Radisson Blu Hotel & Spa|h||||||td|13j|o

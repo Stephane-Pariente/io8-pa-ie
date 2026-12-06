@@ -1,0 +1,4 @@
+@ie_redcastle|54.9|-7.4|ie|Redcastle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Redcastle Oceanfront, Golf and Spa Hotel|h|4|94|Carrickmaquigley|F93 Y660||1zv|24z||1
+Chalet (nom non renseigné)|ch||||||1ib|1ad|mo

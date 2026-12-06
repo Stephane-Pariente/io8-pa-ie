@@ -1,0 +1,82 @@
+@ie_clifden|53.3|-10.2|ie|Clifden
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clifden Station House|h|3|78|Galway Road|H71 AK52|||||1
+Abbeyglen Castle Hotel|h|4|45|Sky Road|H71 NX28||1gb|1ar||1
+Connemara Sands Beach Hotel & Spa|h|4|30|Derrigimlagh, Ballyconneely|H71 TY79|||||1
+Foyles Hotel|h|3|24|Main Street|H71 FP99|||||1
+Alcock and Brown Hotel|h|3|20|Market Square|H71 KN29||1gd|1d3||1
+Ardagh Hotel & Restaurant|h|4|17|Ardagh|H71 X590|||||1
+The Quay House|mh|4|14|Beach Road|H71 XF76|||||1
+Dun Ri|mh|3|11|Hulk Street|H71 EY67|||||1
+The Woodfield Hotel|h|3|10|Market Street|H71 V272||1g5|1dj||1
+Ben View House|mh|2|8|Bridge Street|H71 HH28||1gg|1ds||1
+Dan O'Haras Farmhouse|mh|4|6|Lettershea|H71 EY24|||||1
+Ardmore House|mh|3|4|Sky Road, Fahy|H71 K239||38t|thx||1
+Atlantic View Clifden B&B|mh|3|4|Letternoosh|H71 WN53|||||1
+Cregg House|mh|3|4|Gowlan West|H71 NX96|||||1
+Rockmount House|mh|3|4|Belleek|H71 EH29|||||1
+Sharamore House|mh|4|4|Streamstown|H71 NW61||1ms|17v||1
+All The Twos Guest Rooms|mh||||||1gi|1i8|o
+Ardagh Hotel|h||||||1ax|1eq|o
+Atlantic View B & B|mh||||||1kl|1as|o
+Ave Maria B&B|mh||||||18u|1bs|o
+Benbaun House|mh||||||1h3|1dy|o
+Blue Quay Rooms|mh|||Sky Road|||1ga|1cl|o
+Burkes B & B|mh||||||1gb|1gd|o
+Buttermilk Lodge|mh||||||1hd|1d0|o
+Cannon's B&B|mh||||||1gc|1cz|o
+Clifden Farmhouse B&B|mh||||||1gx|1fp|o
+Connemara Country Lodge|mh||||||1h6|1do|o
+Connemara Sands Hotel|h||||||12b|xx|o
+Creeve House B&B|mh||||||1g3|1e4|o
+Dun Aengus|mh|||Sky Road|H71 E524||1gg|1a9|o
+Errismor|mh||||||1g6|1e9|o
+Faul House Farmhouse B&B|mh||||||1d8|1aa|o
+Heather Lodge B&B|mh||||||1j6|1c3|o
+Joyce's Waterloo House B & B|mh||||||1gd|1kk|o
+Kingstown House B&B|mh||||||1gf|1du|o
+Mal Dua B & B|mh||||||1gf|1jm|o
+Mallmore Country House B&B|mh||||||1ep|1be|o
+Murlach Lodge B&B|mh||||H71Y438||zl|za|o
+Racecourse Lodge B&B|mh||||||1hk|1f4|o
+River View B&B|mh||||||1g1|1h3|o
+Rock Glen Country House Hotel|h||||||1hn|1cp|o
+Sea View|mh||||||1kr|1a1|o
+Seamist House B&B|mh||||||1ga|1cs|o
+Shanakeever Farm|mh||||||1jo|1dt|o
+Teach an Easard|mh||||||yh|u9|o
+The Central B&B|mh||||||1ge|1dg|o
+The Inn to the West|h||||||1hr|1dh|o
+The Lamplight|mh||||||1g5|1dq|o
+The Lodge|mh||||||1ga|1e6|o
+The Station House Hotel|h||||||1gg|1eo|o
+Vaughan's B&B|mh||||||1g3|1e7|o
+Waterfall Lodge B&B|mh||||||1gh|1du|o
+Westside B&B|mh||||||1ni|zz|o
+White Heather House B&B|mh||||||1g9|1d8|o
+Winnowing Hill B&B|mh||||||1e2|1cv|o
+Ballyconneely - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Carna - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Cashel - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Claddaghduff - Love Connemara Cottages|x|||Market Street|H71 VF62||||m|1
+Cleggan - Love Connemara Cottages|x|||Market Street|H71 VF62||||m|1
+Clifden Area - Love Connemara Cottages|x|||Market Street|H71 VF62||||m|1
+Clifden Campsite and Caravan Park|cp|3||Shanakeever|H71 NW52||1k2|1e8|m|1
+Clifden Ecobeach Park|x|||Grallagh, Claddaghduff|H71 W024||||m|1
+Clifden Station House Suites|ap|4||Galway Road|H71 AK52||||m|1
+Clifden Town - Love Connemara Cottages|x|||Market Street|H71 VF62||||m|1
+Doonhill Lodge|x|||Aillebrack, Ballyconneely|H71 DD76||||m|1
+Emlaghmore Lodge|ch||||||u6|1bv|mo
+Fernwood|x|||Killymongaun|H71 XY80||||m|1
+Kylemore - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Leenane - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Letterfrack - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Maam - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1kp|1a7|mo
+Mallmore House|x|||Ardbear|H71 PY98||||m|1
+Moyard - Love Connemara Cottages|x|||Market Street|H71 VF62||||m|1
+Oughterard - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Recess - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Renvyle - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Roundstone - Love Connemara Cottages|x|||Love Connemara Cottages, Market Street|H71 VF62||||m|1
+Sheephouse Country Courtyard|ap||||||364|t8a|mo

@@ -1,0 +1,7 @@
+@ie_rossnowlagh|54.4|-8.4|ie|Rossnowlagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Sandhouse Hotel|h|4|45|Rossnowlagh|F94 X56F||16r|1gr||1
+Creevy Pier Hotel|h||||||100|149|o
+The Gaslight|mh||||||14u|1fn|o
+Chalet (nom non renseigné)|ch||||||1ic|1v3|mo
+Creevy Cottages - The Rock & The Moor|x|||Cloghboile|F94 A371||||m|1

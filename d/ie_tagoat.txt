@@ -1,0 +1,6 @@
+@ie_tagoat|52.1|-6.5|ie|Tagoat
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ashley Lodge B&B|mh||||||13j|sm|o
+Churchtown House|mh||||||167|uk|o
+Coral Gables Guesthouse|mh||||||13z|ts|o
+International Outdoor Adventure Centre|x|4||Six Acre|Y35 RH76||||m|1

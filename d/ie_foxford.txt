@@ -1,0 +1,5 @@
+@ie_foxford|53.8|-9.3|ie|Foxford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Moy Hotel|h||10|Main Street|F26 X2V4|||||1
+Moy Lodge B&B|mh||3|Station Road|F26 A392||1ei|1ew|o
+Pontoon Bridge Hotel|h||||||1gi|t8|o

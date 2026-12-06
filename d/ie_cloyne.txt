@@ -1,0 +1,14 @@
+@ie_cloyne|51.7|-8.3|ie|Cloyne
+Ana's Cottage|mh||||||1aw|1lv|o
+Ballymaloe Country House Hotel|h||||P25 Y070||19w|1qk|o
+Barnabrow Country House|mh||||P25 HH00||1ay|1mn|o
+Barnabrow House|h||||||1b0|1mr|o
+Birdie's Cottage|mh||||||1as|1lw|o
+Daisy's Cottage|mh||||||1aq|1lr|o
+Kate's Cottage|mh||||||1au|1ll|o
+Molly's Cottage|mh||||||1aw|1ln|o
+Rosie's Cottage|mh||||||1aq|1lo|o
+Sadire's Cottage|mh||||||1as|1lm|o
+Sally's Cottage|mh||||||1ax|1ls|o
+Sarah's Cottage|mh||||||1au|1lw|o
+Wisteria House B&B|mh|||Rock Street|P25 DE79||19c|1dx|o

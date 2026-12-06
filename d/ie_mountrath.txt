@@ -1,0 +1,4 @@
+@ie_mountrath|52.8|-7.8|ie|Mountrath
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Leix County Hotel|h||||||12p|1bs|o
+Roundwood House|x||6|Roundwood|R32 TK79||1ri|24s|m|1

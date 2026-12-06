@@ -1,0 +1,3 @@
+@ie_charleville|52.2|-8.8|ie|Charleville
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Charleville Park Hotel & Leisure Club|h|4|91|Limerick Road|P56 V268||19q|wc||1

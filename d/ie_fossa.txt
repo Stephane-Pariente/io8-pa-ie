@@ -1,0 +1,9 @@
+@ie_fossa|51.9|-9.7|ie|Fossa
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Loch Lein Country House Hotel|h|4|25|Fossa|V93 HKF5||1av|vf||1
+Douglasha House|h||7||||1eo|u8|o
+Cois Coill B&B|mh||||V93WD99||1be|uh|o
+Fossa B&B|mh||||||1bm|u7|o
+Fossa Holiday Suites|mh||||||1bg|xy|o
+Killarney International Hostel|ah||||||1bx|y4|o
+Lakeland Haven B&B|mh||||||1bh|xu|o

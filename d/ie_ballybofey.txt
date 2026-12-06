@@ -1,0 +1,4 @@
+@ie_ballybofey|54.7|-7.9|ie|Ballybofey
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Jackson's Hotel|h|4|100|Railway Road|F93 RD40||rt|w5||1
+Villa Rose Hotel|h|4|57|Main Street|F93 C2CF|||||1

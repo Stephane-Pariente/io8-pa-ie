@@ -1,0 +1,4 @@
+@ie_strokestown|0|0|ie|Strokestown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Percy French Hotel|h|3|18|Bridge Street|F42 A996|||||1
+Grange Lodge|x|3||Grange|F42 NX68||||m|1

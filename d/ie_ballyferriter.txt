@@ -1,0 +1,7 @@
+@ie_ballyferriter|52.0|-10.6|ie|Ballyferriter
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Óstán Ceann Sibéal|h|3|26|Ballyferriter Village|V92 Y4EK||1a2|1hp||1
+Ferriter's Cove|mh|3|4|Ballyoughteragh South|V92 YT18|||||1
+Ventry House Bed & Breakfast|mh||||||zf|1or|o
+Maison d'hôtes (nom non renseigné)|mh||||||zf|1or|mo
+Tig Bhric|x|||An Riasc|V92 P681||||m|1

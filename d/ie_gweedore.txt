@@ -1,0 +1,9 @@
+@ie_gweedore|54.9|-8.5|ie|Gweedore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+An Chúirt Hotel|h|4|64|Meenderrygamph|F92 AP60||15a|24z||1
+An Caisleain Oir|h||||||xk|1cj|o
+Bunbeg Lodge|mh|||Magheraclogher|||19r|1jf|o
+Logue's B&B|mh||||||x5|t5|o
+Teach Mhicí|h||||||1d4|1lr|o
+Chalet (nom non renseigné)|ch||||||1ee|1mc|mo
+Crolly Caravan Park|ch||||||yh|1tm|mo

@@ -1,0 +1,10 @@
+@ie_roscommon|53.5|-8.3|ie|Roscommon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Abbey Hotel, Conference and Leisure|h|4|51|Abbeytown, Galway Road|F42 F992|||||1
+Hannons Hotel|h|3|24|Ardsallagh More|F42 PH33||y9|10n||1
+Gleesons Townhouse and Restaurant|mh|3|19|The Square|F42 WA22|||||1
+Ross House|mh|4|4|2 Quarry View|F42 C851|||||1
+Abbey Hotel|h|4|||||yo|tl|o
+Riverside House|mh||||||11l|we|o
+Castlecoote Lodge|x|||New Road, Castlecoote|F42 W440||||m|1
+Galey Bay Caravan and Camping Park|cp|3||Knockcroghery|F42 RP20||||m|1

@@ -1,0 +1,39 @@
+@ie_ennis|52.5|-9.2|ie|Ennis
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Treacy's West County Conference & Leisure Hotel|h|3|151|Limerick Road|V95 C9CT|||||1
+Old Ground Hotel|h|4|105|O'Connell Street|V95 WDX2||2n4|1of||1
+Auburn Lodge Hotel and Leisure Centre|h|3|100|Galway Road, Ballycorey|V95 NDX4|||||1
+Temple Gate Hotel|h|4|70|Arthur's Row|V95 H0XK||2nh|1on||1
+Hotel Woodstock|h||67|Shanaway Road|V95 TR25||2mp|1bo||1
+Queens Hotel|h|3|49|41 Abbey Street|V95 XFX4||2nx|1oo||1
+Ashford Court Hotel|h|3|28|1 Old Mill Road, Cloughleigh|V95 YH42||2nw|1mf||1
+Elmdale|mh|3|3|Chipfield, Barefield|V95 Y9DH|||||1
+Glen Cove|mh|3|3|Knockanimana, Clarecastle|V95 PX43|||||1
+Abbey Lodge Guest House (closed)|mh||||||2hu|1px|o
+Ardilaun Guesthouse Self Catering|mh||||||2ui|1q5|o
+Ashville House|mh||||||2t4|1ow|o
+Auburn Lodge|h||||||2tk|1os|o
+B&b|mh||||||2rb|1xx|o
+Banner Lodge Accommodation|mh||||||2n1|1no|o
+Bridgeview Bed & Breakfast|mh|||Drumquin|V95 EC84||2z0|1zr|o
+Clare Hills Guesthouse|mh||||||2pd|1ii|o
+Clare Manor Guest Accommodation|mh||||||2jm|1pd|o
+Eden Hill House|mh|||Kilrush Road|||2eh|1d0|o
+Glencor House|mh||||||2t7|1ow|o
+Glenomra House B&B|mh||||||2l4|1ok|o
+Grey Gables Bed & Breakfast|mh|||Station Road|||2ml|1pa|o
+Hill View B&B|mh||||||37o|30f|o
+Hillbrook House B&B|mh||||||2q9|1ra|o
+Lakeside Country Lodge|mh||||||2aq|1ic|o
+Magowna House Hotel|h||||||2j6|10i|o
+Parnell House|mh||||||2tz|1pm|o
+Railway View B&B|mh||||||2py|1re|o
+Rose Cottage|mh|||Turnpike Road|||2lq|1nn|o
+Treacys West County Hotel|h|3||Limerick Road|||2k1|1or|o
+Westbrook House|mh|||2|||2rl|1o4|o
+Newpark House|x||4|Roslevan, Tulla Road|V95 RD76||19s|f23|m|1
+Chalet (nom non renseigné)|ch|||An Gleann 22|||2m1|1u3|mo
+Clare Ecolodge|x|||Main Street, Feakle|V94 X94X||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||2q4|1fl|mo
+Strasburgh Manor|x|4||Inch, Kilmaley|V95 WC5R||||m|1
+The Sanctuary|ch|||Gortacurka Dysert|V95 XY92||32i|vh|mo

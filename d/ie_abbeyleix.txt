@@ -1,0 +1,6 @@
+@ie_abbeyleix|52.8|-7.5|ie|Abbeyleix
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Abbeyleix Manor|h|3|44|Old Cork Road|R32 VE24||tm|14y||1
+Preston House|h||6|Main Street|R32 KP78||ux|15g|o
+Fountain House B&B|mh|||Market Square|||vv|161|o
+Hill View House|mh||||||vg|174|o

@@ -1,0 +1,4 @@
+@ie_moate|0|0|ie|Moate
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Grand Hotel|h|2|14|Main Street|N37 W4A3|||||1
+Bishopstown House|x|||Rosemount|N37 X430||||m|1

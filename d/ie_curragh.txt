@@ -1,0 +1,5 @@
+@ie_curragh|0|0|ie|Curragh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Curragh Plains|mh||5|Eyrefield Road, Athgarvan|R56 XT20|||||1
+Eaglehill B&B|mh|3|4|Eaglehill, Suncroft|R56 YH50|||||1
+Martinstown House|x||6|Martinstown, Suncroft|R56 KV78||||m|1

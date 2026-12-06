@@ -1,0 +1,12 @@
+@ie_oranmore|53.1|-9.1|ie|Oranmore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Maldron Hotel Galway|h|4|113|Carrowmoneash|H91 K7FA|||||1
+Maldron Hotel Galway, Oranmore|h|3|113|Carrowmoneash|H91K7FA||1de|1bx|o
+Oranmore Lodge Hotel|h|4|60|Thornpark|H91 NN76||1cv|1b0||1
+Coach House Hotel|h||16|Main Street|H91 PC8A|||||1
+Amalfi Guesthouse|mh||||||1bx|11d|o
+Clareville Bed and Breakfast|mh||||||y9|1p1|o
+Coolibah House|mh||||||1c2|1g6|o
+Oranhill Lodge B&B|mh||||||19a|1cq|o
+Spring Lawn|h|||Stradbally|||yc|1py|o
+Maldon House B&B|x|||Oranbeg|H91 P66F||||m|1

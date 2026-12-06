@@ -1,0 +1,5 @@
+@ie_corofin|0|0|ie|Corofin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Inchiquin View|mh|3|4|Kilnaboy|V95 XE3T|||||1
+Corofin Village Camping and Caravan|cp|3||Main Street|V95 ET35||||m|1
+Inchiquin House - Irish Landmark Trust|x|||Inchiquin|V95 X20N||||m|1

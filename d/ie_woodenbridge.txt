@@ -1,0 +1,4 @@
+@ie_woodenbridge|52.7|-6.4|ie|Woodenbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Woodenbridge Lodge|h||40|Vale of Avoca|Y14 Y326||10m|19g||1
+Woodenbridge Hotel|h|3|29|Vale of Avoca|Y14 XT95|||||1

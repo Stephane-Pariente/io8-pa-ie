@@ -1,0 +1,11 @@
+@ie_tulfarris|52.9|-6.7|ie|Tulfarris
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tulfarris Hotel and Golf Resort|h|4|92|Blessington Lakes, Rathballylong|W91 EE95||1ql|139||1
+Humphrystown House|mh||||||1nc|15f|o
+The Manor House|h||||||1qs|12r|o
+Abhainn Ri Farmhouse B&B|ch||||||1j7|126|mo
+Chalet (nom non renseigné)|ch||||||1oq|ul|mo
+Chalet (nom non renseigné)|ch||||||1yi|sa|mo
+Chalet (nom non renseigné)|ch||||||1y6|ru|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1na|15f|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1qj|12p|mo

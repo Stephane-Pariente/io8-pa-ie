@@ -1,0 +1,4 @@
+@ie_dunsany|0|0|ie|Dunsany
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killeen Castle|x|||Killeen Road|C15 FH39||||m|1
+The Oak|x|5||Kiltale|C16 A62D||||m|1

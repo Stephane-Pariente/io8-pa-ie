@@ -1,0 +1,4 @@
+@ie_mountmellick|0|0|ie|Mountmellick
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Brielle House|x|3||Irishtown|R32 KF97||||m|1
+The Forum - Mountmellick|x|||Coach House, Patrick Street|R32 KN25||||m|1

@@ -1,0 +1,6 @@
+@ie_ballyliffin|0|0|ie|Ballyliffin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyliffin Hotel|h|3|42|Ballyliffin|F93 XT52|||||1
+Ballyliffin Lodge & Spa|h|4|40|Shore Road|F93 XR25|||||1
+Ballyliffin Townhouse Hotel|h|4|17|Ballyliffin|F93 WN93|||||1
+Ballyliffin Beach Houses|x|||Shore Road|F93 E79K||||m|1

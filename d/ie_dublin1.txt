@@ -1,0 +1,53 @@
+@ie_dublin1|52.2|-6.6|ie|Dublin 1
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Riu Plaza The Gresham Hotel|h|4|404|20-23 O'Connell Street Upper|D01 C3W7|||||1
+Hilton Garden Inn Dublin City Centre|h|4|324|Custom House Quay|D01 V9X5||8uy|2q4||1
+Motel One Dublin|h||310|112 Abbey Street Middle, North City|D01 H220||8ux|2lf||1
+Academy Plaza Hotel|h|3|304|10-14 Findlater Place, Cathal Brugha Street|D01 X2X0||8w5|2mg||1
+Home2 Suites Dublin City Centre|h||290|43-46 Marlborough Street|D01 N279|||||1
+The Address Connolly|h|4|278|Amiens Street|D01 X6P6||8w0|2p5||1
+Premier Inn Dublin City Centre (North Docklands)|h|3|262|22 Sheriff Street Upper|D01 P3F4||8vh|2up||1
+Leonardo Hotel Dublin Parnell Street|h|3|253|Parnell Street|D01 E0H3||8vw|2ll||1
+The Gibson Hotel|h|4|252|Point Village|D01 X2P2||8v2|2v9||1
+Beckett Locke|h||241|North Wall Avenue|D01 E5C7|||||1
+The Spencer Hotel|h|4|209|Excise Walk, IFSC|D01 X4C9||8uv|2r4||1
+The Samuel Hotel|h|4|204|Spencer Place, North Wall Quay|D01 R9N4||8v1|2t2||1
+Holiday Inn Express Dublin City Centre|h|3|198|28-32 O'Connell St. Upper|D01 T2X2|||||1
+Maldron Hotel Parnell Square|h|4|182|Parnell Square, Granby Row|D01 HX02||8wo|2ko||1
+Point A Parnell Street|h||174|Point A Hotel, 17-19 Moore Lane|D01 H6K3||8vw|2lq||1
+Dublin One|h||163|493-511 North Circular Road|D01 A2Y5||8y6|2md||1
+Zanzibar Locke|h||160|34–37 Ormond Quay Lower|D01 H3V5||8ui|2lc||1
+Moxy Dublin City|h||157|1-5 Sackville Place, 1-5 Sackville Place|D01 H2Y2|||||1
+The Morrison Dublin, Curio Collection by Hilton|h|5|157|15-19 Ormond Quay Lower|D01 K5X5||8uh|2kr||1
+Castle Hotel|h|4|139|1-4 Gardiner Row, Parnell Square|D01 R640||8wt|2lj||1
+Arlington Hotel O'Connell Bridge|h|3|132|23-25 Bachelors Walk|D01 E8P4|||||1
+Cassidys Hotel|h|3|120|Cavendish Row, Upper O'Connell Street|D01 V3P6|||||1
+The Belvedere Hotel|h|3|109|Great Denmark Street|D01 W1C0||8wv|2lv||1
+Beresford Hotel|h|3|107|21 Store Street|D01 T9R2||8vf|2oh||1
+Wynn's Hotel|h|3|76|35-39 Abbey Street Lower|D01 C9F8||8v0|2ms||1
+Hotel Saint George|h|3|59|7 Parnell Square East|D01 E176||12r|111||1
+Hotel 7|h|3|51|7 Gardiner Row|D01 XN53|||||1
+Barry's Hotel|h|2|38|1/2 Great Denmark Street|D01 PP66||8ww|2lp||1
+O'Shea's Hotel|h||37|19 Talbot Street|D01 W303||8vp|2o1||1
+Gate Hotel|h||27|80/81 Parnell Street|D01 CK74|||||1
+Clifden Guesthouse|mh|3|19|32 Gardiner Place|D01 CX93|||||1
+Dergvale Hotel|h|2|19|4 Gardiner Place|D01 P0K6||8x6|2ma||1
+Harveys Guesthouse|mh|3|16|11/12 Gardiner Street Upper|D01 XA06|||||1
+Beckett Locke, North Docks|h|||North Wall Avenue|||8uw|2uv|o
+Clifton Court Hotel|h||||||8uw|2n0|o
+Dublin City aparthotel by|h|||Fitzgibbon Street|||8xk|2nb|o
+Gardiner House|ah|||76 Gardiner Street Upper|D01 E4E3||8xl|2mj||1
+Hotel|h||||||8v9|2v0|o
+Isaac's|ah||||||8vg|2oc|o
+Latroupe Jacobs Inn|ah|||21-28 Talbot Place|D01 W5P8|||||1
+Lyndon House B&B|ah||||||8x6|2mh|o
+The Abbey Court Hostel|ah|||29 Bachelors Walk, O'Connell Bridge|D01 AX90||8ur|2mc||1
+7 Gardiner Place|ap|||7 Gardiner Place|D01 FT95||||m|1
+Double Bedroom Studios|x|||11 Dorset Street Lower|D01 H0V6||||m|1
+Eccles Townhouse|x|||72/73 Dorset Street Upper|D01 T3F2||8xi|2la|m|1
+Harry Clarke Mews|x|||1 - 4 Gardiner Row, Parnell Square West|D01 R640||||m|1
+KGT House|x|||KGT House, 61 Dorset Street Upper|D01 HP65||||m|1
+Node|ap||||||8wu|2k9|mo
+Spencer Dock CityBreak Apartments|x|||Spencer Dock, North Wall Quay|D01 A9C2||||m|1
+The Mayson|x|||82 North Wall Quay|D01 XR83||||m|1
+Wellington Quay CityBreak Apartments|x|||City Break Apartments, 168 Ivy Exchange|D01 VP96||||m|1

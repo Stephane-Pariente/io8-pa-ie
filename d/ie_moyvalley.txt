@@ -1,0 +1,5 @@
+@ie_moyvalley|53.2|-7.2|ie|Moyvalley
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Moyvalley Hotel|h|4|54|Balyna Estate|W91 Y803||1ou|24y||1
+Maison d'hôtes (nom non renseigné)|mh||||||14a|152|mo
+Moyvalley Self Catering Cottage|x|||Balyna Estate|W91 Y803||||m|1

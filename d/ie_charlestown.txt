@@ -1,0 +1,5 @@
+@ie_charlestown|51.6|-8.7|ie|Charlestown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Riverside Guesthouse|mh|2|7|Chapel Street|F12 W5D3|||||1
+Rockview House|x|3||Carracastle|F45 PN50||tu|1dc|m|1
+Tiernan's Luxury Cottages|x|||Kilgarriff|F12 EH22||||m|1

@@ -1,0 +1,4 @@
+@ie_rathmullan|55.0|-7.7|ie|Rathmullan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rathmullan House Hotel|h|4|33|Rathmullan House|F92 YA0F||ry|1be||1
+Seabreeze & Kinnegar Cottages|x|4||Kinnegar Road|F92 XT80||||m|1

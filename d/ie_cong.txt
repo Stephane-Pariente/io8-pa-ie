@@ -1,0 +1,25 @@
+@ie_cong|52.7|-9.6|ie|Cong
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ashford Castle Hotel|h|5|83|Ashford Castle Estate|F31 CA48||6fs|2fj||1
+The Lodge at Ashford Castle|h|4|64|The Lodge At Ashford Castle|F31 YC85||6fx|2ig||1
+Ryan's Hotel|h|2|13|Main Street|F31 XF75|||||1
+Lydons Lodge Hotel|h|3|12|Circular Road|F31 V624|||||1
+Danaghers Hotel|h|2|10|Abbey Street|F31 Y529|||||1
+Michaeleen's Manor B&B|mh|4|6|Strandhill|F31 X278||6h1|2jm||1
+Ryan's Riverlodge|mh|3|6|Riverview|F31 WK30|||||1
+Nymphsfield House|mh|4|4|Gortaroe|F31 VK58|||||1
+Ashford Haven B&B|mh||||||6hd|2mj|o
+Corrib View Villas|mh||||||6fh|2r1|o
+Fernhill|mh||||||ue|8zs|o
+Hillcrest Farmhouse Bed and Breakfast|mh||||||vh|90i|o
+J.J. Gannon|h||||||74d|2wr|o
+Lakeland House|ah|||Lisloughrey, Quay Road|F31 XD56||tt|90g||1
+Lydon's Lodge|mh||||||6hu|2eq|o
+Maire Lukes|mh||||||71l|1eu|o
+Moytura House|mh||||||6fi|2qb|o
+Ryans River Lodge|mh|||Circular Road|||6ho|2ep|o
+Salmon Weir Lodge|mh|||The Derries|F31 P462||6i8|2e0|o
+Villa Pio B&B and Luxury Apartment|mh|||Gortacurra|F12X4A6||6g0|2rk|o
+Cong Camping, Caravan & Glamping Park|cp|4||Lisloughrey, Quay Road|F31 XD56||6h4|2je|m|1
+Cong Getaway Lodge|x|||Creevagh North|F31 NH04||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||73e|2aq|mo

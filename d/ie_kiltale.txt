@@ -1,0 +1,3 @@
+@ie_kiltale|0|0|ie|Kiltale
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+KHH Hospitality|x|4||Branganstown|C15 HN32||||m|1

@@ -1,0 +1,4 @@
+@ie_hacketstown|52.7|-6.7|ie|Hacketstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+McCall House|mh|||Bridge Street 1|R93 EW26||1a0|131|o
+Bolands Self Catering Holiday Accommodation|ap|4||Main Street|R93 KX80||||m|1

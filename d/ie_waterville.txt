@@ -1,0 +1,14 @@
+@ie_waterville|51.7|-10.4|ie|Waterville
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Butler Arms Hotel|h|4|42|Main Street|V23 F658||zh|1r8||1
+O’Dwyer’s The Villa Waterville|h||12|Main Street|V23 AY05|||||1
+Klondyke House|mh|3|6|New Line Road|V23 PE86||119|1q8||1
+Cliffords Ocean View B&B|mh|3|5|Lower Main Street|V23 TY48|||||1
+Golf Links View|mh|4|5|Murreagh, Murreigh|V23 P766|||||1
+Currane Lodge|mh|4|3|Termons East|V23 EH34|||||1
+Old Cable House|mh||||||10k|1rc|o
+Waterville Inn|mh||||||114|1rd|o
+Old Cable Historic House|x||6|9/10 Iveragh Terrace|V23 X862||||m|1
+1 Carrigeanna Waterville|x|||1 Carrigeanna|V23 WE00||||m|1
+Appartement touristique (nom non renseigné)|ap||||||yd|z9|mo
+Smugglers Inn|x|||Murreagh|V23 CY99||||m|1

@@ -1,0 +1,23 @@
+@ie_newross|52.0|-7.1|ie|New Ross
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Brandon House Hotel and Solas Croi Spa|h|4|78|Southknock|Y34 KR62|||||1
+Fort Conan Hotel|h|2|10|Duncannon|Y34 A522||1ph|1b2||1
+Brandon House Hotel|h|4|||||2zh|179|o
+Glendower House B&B|mh|||New Ross Ring Road|||2ze|1ce|o
+Harrylock Cottage B&B|mh||||||19n|1la|o
+Inish Ross House|mh|||Mary Street|||31s|17r|o
+Kielthy's Cottage|mh||||||36q|1dp|o
+MacMurrough Farm Cottages|mh||||||36r|1do|o
+Sea Shells|mh||||||1p6|1av|o
+The Cracked Teapot|mh|||Quay Street 6|Y34 DK73||31y|174|o
+The Stable Cottage|mh||||||36t|1dn|o
+Aldridge Lodge|x|||Ballystraw, Duncannon|Y34 W650||1o3|1gz|m|1
+Appartement touristique (nom non renseigné)|ap|||Quay Street|||31z|174|mo
+Castleview Mobile Home Park|ch||||||1ic|1zy|mo
+Chalet (nom non renseigné)|ch||||||1hy|210|mo
+Chalet (nom non renseigné)|ch||||||1an|1pa|mo
+Creacon Wellness Retreat|x|||Creakan Lower|Y34 NH61||||m|1
+Fethard-on-Sea Caravan Park|ch||||||1hn|1zh|mo
+Fruit Hill Cottages|x|||Fruit Hill, Campile|Y34 V128||||m|1
+Kilmokea Country Manor|x|||Great Island, Campile|Y34 TH58||||m|1
+Sweet Lamb Farmhouse|x|||Terrerath|Y34 KX65||||m|1

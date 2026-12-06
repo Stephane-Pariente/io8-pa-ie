@@ -1,0 +1,5 @@
+@ie_dunmanway|51.5|-9.4|ie|Dunmanway
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Parkway Hotel|h|2|16|Park Road|P47 NH60||1oc|283||1
+Chalet (nom non renseigné)|ch||||P47 W940||26d|1y6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ai|18o|mo

@@ -1,0 +1,7 @@
+@ie_kilmacthomas|52.0|-7.7|ie|Kilmacthomas
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Comeragh View Lodge|mh||||||1po|1yn|o
+Chalet (nom non renseigné)|ch||||||1c4|2ab|mo
+Comeragh Pods|x|||Gortnalacht, Kilrossanty|X42 TP46||1fq|1al|m|1
+Copper Coast Holiday Park|ch||||||12v|2l1|mo
+Greenway & Copper Coast Hostel|x|||Ballyvaden, Bunmahon|X42 RR88||||m|1

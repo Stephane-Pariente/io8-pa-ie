@@ -1,0 +1,11 @@
+@ie_dublin22|53.1|-6.6|ie|Dublin 22
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clayton Hotel Liffey Valley|h|4|349|Fonthill Road, Clondalkin|D22 X4W6|||||1
+Maldron Hotel Newlands Cross|h|4|297|Newlands Cross, Naas Road|D22 V6Y6||1na|1lm||1
+Green Isle Conference & Leisure Hotel|h|4|273|Naas Road, Clondalkin|D22 F9F4|||||1
+Louis Fitzgerald Hotel|h|4|190|Newland's Cross, Naas Road|D22 X5N7||1ny|1nx||1
+The Address Citywest|h|4|129|Kingswood Village, Naas Road|D22 W580||1jw|1e6||1
+Citywest Hotel|h|||Naas Road|||1fs|16g|o
+Clondalkin Towers|h||||||1qm|1l1|o
+The Forge|mh||||||1e7|172|o
+Maison d'hôtes (nom non renseigné)|mh|||Watery Lane|||1qc|1lq|mo

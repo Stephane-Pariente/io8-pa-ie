@@ -1,0 +1,7 @@
+@ie_ballycotton|51.7|-8.2|ie|Ballycotton
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bay View Hotel|h|4|34|Ballycotton|P25 KP59|||||1
+Sunville|mh|4|5|Sunville|P25 Y183|||||1
+The Schooner Tavern|mh||4||||109|1fr|o
+Inn by the Harbour|mh||||||z8|1iy|o
+The Bayview Hotel|h||||||zj|1ib|o

@@ -1,0 +1,9 @@
+@ie_mohill|53.7|-8.0|ie|Mohill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lough Rynn Castle|h|4|67|Lough Rynn|N41 WE16|||||1
+Glebe House|mh|3|4|Drumkilla|N41 DH05|||||1
+Clarkes|h||||||1pg|10x|o
+Lough Rynn Castle Estate & Gardens|h||||N41 WE16||1hu|16g|o
+Lough Rynn Country House|mh||||||1jt|16t|o
+Travellers Rest|mh||||||1pr|118|o
+Lough Rinn Caravan and Camping Park|cp|3||Lough Rynn|N41 KH22||||m|1

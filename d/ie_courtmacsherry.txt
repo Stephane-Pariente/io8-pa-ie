@@ -1,0 +1,10 @@
+@ie_courtmacsherry|51.5|-8.9|ie|Courtmacsherry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Courtmacsherry Hotel|h|3|10|Courtmacsherry|P72 XD95||111|1jo||1
+Woodpoint|mh|3|5|Woodpoint House|P72 VF84||11f|1m2||1
+Burren Hill Lodge|mh||||||14c|1gt|o
+Peter's Point B&B|mh||||||11j|1ae|o
+Travara Lodge|mh||||||115|1hw|o
+Chalet (nom non renseigné)|ch||||||yr|1jx|mo
+Chalet (nom non renseigné)|ch||||||11d|1kd|mo
+Courtmacsherry Coastal Cottages|x|||Courtmacsherry Coastal Cottages|P72 KW29||||m|1

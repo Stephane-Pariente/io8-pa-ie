@@ -1,0 +1,4 @@
+@ie_louisburgh|0|0|ie|Louisburgh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ponderosa|mh|3|3|Clooncarrabaun|F28 DK84|||||1
+The Cottage at the Crossroads|x|4||Falduff|F28 CF78||||m|1

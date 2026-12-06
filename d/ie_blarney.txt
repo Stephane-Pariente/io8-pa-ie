@@ -1,0 +1,17 @@
+@ie_blarney|51.8|-8.8|ie|Blarney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Blarney Woollen Mills Hotel|h|3|47|Blarney|T23 P8RP||10z|1te||1
+Blarney Castle Hotel|h|3|17|The Square|T23 TCF6|||||1
+Muskerry Arms|mh|3|11|The Square|T23 YR81|||||1
+Maranatha Country House|mh|4|6|Saint Ann's Hill, Tower|T23 AE42||zo|1j1||1
+Beechwood|mh|4|4|Station Road|T23 WF20|||||1
+Killarney House|mh|4|4|Station Road|T23 HX47|||||1
+Birch Hill|mh||||||1g9|1lp|o
+Blarney Vale House B&B|mh|||Shean Lower|||10x|1vd|o
+Davmar Bed & Breakfast|mh||||||130|1se|o
+Emerald House B&B|mh||||||10o|1s6|o
+The White House B&B|mh|||Shean Lower|||10y|1v6|o
+Blarney Caravan and Camping Park|cp|4||Stoneview|T23 R85R||||m|1
+Bungalow in Blarney|x|||12 Sunberry Heights|T23 YF58||||m|1
+Davmar House|x|||Knockacorbally|T23 TR83||||m|1
+Shamrock Stay Blarney|x|||17 Shamrock Terrace|T23 F29T||||m|1

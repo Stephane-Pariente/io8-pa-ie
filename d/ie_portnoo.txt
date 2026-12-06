@@ -1,0 +1,9 @@
+@ie_portnoo|54.6|-8.6|ie|Portnoo
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lackaghmore Cottage(s) Holiday Rental|h||||||1us|vm|o
+Lake House Hotel|h||||||1u1|1bl|o
+Robin's Nest B&B|mh||||||1c0|xs|o
+Boyle Caravans & Campsite|ch||||||1un|182|mo
+Boyles' Caravans and Camping Ground|x|||Narin|F94 K8F5||||m|1
+Chalet (nom non renseigné)|ch||||||1u4|16w|mo
+Tramore Beach Caravan and Camping Park|cp|3||Kiltoorish|F94 RW66||1m6|tf|m|1

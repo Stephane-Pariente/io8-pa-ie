@@ -1,0 +1,16 @@
+@ie_durrus|51.4|-9.8|ie|Durrus
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballycommane House|mh||4||P75 A020||1ti|2h2|o
+Carbery Cottage Guest Lodge|mh|4|4|Brahalish|P75 AK58||1ov|1oq||1
+Gouladoo Seaview B&B|mh||2||||1n7|vy|o
+Ahakista Lodge|mh||||||1k3|1av|o
+Blairscove House|h||||P75 FE44||1lz|20m|o
+Fuschia Cottage|mh||||||1v7|1lk|o
+Hillcrest Farmhouse|mh||||||1ic|16b|o
+Reenmore Farmhouse B&B|mh||||||1fc|13c|o
+Sea Lodge B&B|mh||||||1o3|1wu|o
+Seamount Farm B&B|mh||||||1sw|1ec|o
+The Sheep’s Head|mh|||Main Street|P75 CH52||1pm|257|o
+Old Cow House|ch||||P75 A020||1ti|2h0|mo
+Pinewood Apartment|ch||||||1fv|tk|mo
+Pinewood Cottage|ch||||||1ft|ti|mo

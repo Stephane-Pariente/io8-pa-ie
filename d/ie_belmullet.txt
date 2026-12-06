@@ -1,0 +1,12 @@
+@ie_belmullet|54.0|-10.1|ie|Belmullet
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Broadhaven Bay Hotel|h|3|90|Ballina Road|F26 D8N7||1om|y4||1
+Talbot Hotel|h|4|31|Lower Barrack Street|F26 NP08|||||1
+Drom Caoin|mh|3|4|Church Road|F26 F240|||||1
+'Cois Na Mara' Farmhouse B&B|mh||||||1mh|155|o
+360 House Accommodation|mh||||||1ln|1a5|o
+Chez Nous|mh|||Toorglais Road|||1or|vz|o
+Erris House|h||||||ve|1k2|o
+Kilcommon Lodge Holiday Hostel|ah||||||21y|2b4|o
+Belmullet Glamping|x|4||Corclogh|F26 YR68||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1om|wp|mo

@@ -1,0 +1,4 @@
+@ie_clarinbridge|0|0|ie|Clarinbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Springlawn|mh|3|3|Stradbally North|H91 YR04|||||1
+Stoneywood Haven|x|||Gortard|H91 P02A||||m|1

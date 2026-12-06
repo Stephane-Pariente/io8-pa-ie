@@ -1,0 +1,5 @@
+@ie_leenaun|53.4|-9.8|ie|Leenaun
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Portfinn Lodge B&B|mh||||H91W1W4||1ib|si|o
+Delphi Cottages|x|||Tawnyinlough|H91 R5Y6||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1la|ve|mo

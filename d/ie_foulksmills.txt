@@ -1,0 +1,6 @@
+@ie_foulksmills|52.2|-6.9|ie|Foulksmills
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Horetown House|h||10|Horetown South|Y35 T32A||wb|1dj||1
+Chalet (nom non renseigné)|ch||||||vr|16a|mo
+Horetown House Shepherd's Huts|x|||Horetown|Y35 T32A||||m|1
+Mill Farm Cottages|x|4||Raheenduff|Y35 AY71||vq|168|m|1

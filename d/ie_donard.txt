@@ -1,0 +1,8 @@
+@ie_donard|52.9|-6.8|ie|Donard
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Knockree House|mh||||||18v|1da|o
+The Elbowroom Escape|mh||||||s7|1r2|o
+The Old Rectory|mh||||W91NR28||sb|19z|o
+Chalet (nom non renseigné)|ch||||||sa|19v|mo
+Moat Farm Caravan and Camping Park|cp|3||Moat Farm|W91 T2P3||||m|1
+The Wicklow Escape|x|||Ballinclea|W91 HP94||||m|1

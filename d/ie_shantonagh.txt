@@ -1,0 +1,3 @@
+@ie_shantonagh|0|0|ie|Shantonagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Hare's Lair|x|||Drumcunnion|A75 W281||||m|1

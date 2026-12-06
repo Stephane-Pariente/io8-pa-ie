@@ -1,0 +1,3 @@
+@ie_lobinstown|0|0|ie|Lobinstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Parsonstown Estate|x|||Parsonstown Lodge, Parsonstown|C15 W544||||m|1

@@ -1,0 +1,6 @@
+@ie_newport|53.7|-9.7|ie|Newport
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hotel Newport|h||30|Main Street|F28 YX89||1fo|16m||1
+Anchor House B&B|mh||||||1f9|15c|o
+The Greenway B&B|mh||||||1ev|16q|o
+Rossaree House|x|||Rossaree|V94 CF76||||m|1

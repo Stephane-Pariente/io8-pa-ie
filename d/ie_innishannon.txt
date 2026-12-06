@@ -1,0 +1,5 @@
+@ie_innishannon|51.6|-8.8|ie|Innishannon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Innishannon House Hotel|h|3|12|Coolmoreen|T12 PH96||18b|168||1
+Grey Gables Farmhouse B&B|mh|3|3|Coolcullitha, Killominogue|T12 E778|||||1
+Grey Gables B&B|mh||||T12 E778||1dl|1fu|o

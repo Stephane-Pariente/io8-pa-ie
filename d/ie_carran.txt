@@ -1,0 +1,6 @@
+@ie_carran|52.8|-9.2|ie|Carran
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Burren Rock Farmhouse B&B|mh|3|||||23l|wh|o
+Corofin Village Hostel & Camping|ah||||||14f|11g|o
+Country Retreat|mh||||||19i|xz|o
+Clare's Rock|x|||Castletown|V95 P8W7||1t0|y6|m|1

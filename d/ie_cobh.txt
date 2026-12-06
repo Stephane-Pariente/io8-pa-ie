@@ -1,0 +1,8 @@
+@ie_cobh|51.7|-8.5|ie|Cobh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Commodore Hotel|h||51|Westbourn Place|P24 XT93|||||1
+WatersEdge Hotel|h|3|19|Westbourn Place|P24 HC60|||||1
+Bella Vista Hotel|h|3|16|Bishop's Road|P24 XV24|||||1
+Robin Hill|mh|4|6|Lake Road|P24 RY88||159|1g8||1
+Ard na Laoi Bed & Breakfast|mh|||Westbourne Place 15|P24 F224||15j|1kd|o
+Mountview B&B|mh||||||16l|1lt|o

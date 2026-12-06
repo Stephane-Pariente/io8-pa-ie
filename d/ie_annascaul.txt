@@ -1,0 +1,20 @@
+@ie_annascaul|52.0|-10.2|ie|Annascaul
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Annascaul House Bed and Breakfast|mh|||Main Street|V92 PR23||16c|156|o
+Ardrinane House|mh||||||15w|13v|o
+Brackluin Lodge|mh||||||16k|15i|o
+Dingle Gate Hostel|ah||||||18l|1bo|o
+Inspiration Lodge|mh|||Main Street|V92 R623||16j|15f|o
+Seascapes|mh||||V92 EV1F||13x|1ny|o
+Shamrock House B&B|mh|||Inch|||14u|1s7|o
+Teach Seáin B&B|mh|||Main Street|||162|14f|o
+The Archdeacon's|mh|||Ardrinane|||15c|145|o
+The Glass House|mh|||Brackloon|||138|1d1|o
+The Old Anchor|mh|||Main Street|||163|14h|o
+1 Bullycullane|ch|||1|||152|1u6|mo
+2 Ballycullane|ch|||2|||152|1u7|mo
+3 Ballycullane|ch|||Ballycullane 3|||152|1u8|mo
+Cottage No.1|ch||||||14z|1st|mo
+Cottage No.2|ch||||||150|1sv|mo
+Gleann Dearg|x|4||Inch|V92 X6F6||||m|1
+Inch Beach Holiday Homes|x|||1 Inch Beach Holiday Homes, Inch|V92 EK06||||m|1

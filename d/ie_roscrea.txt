@@ -1,0 +1,4 @@
+@ie_roscrea|52.8|-8.2|ie|Roscrea
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Django's Hostel|x|||1/2 Fearann Geal, Cloughjordan Ecovillage|E53 EY04||140|18l|m|1
+Streamstown Caravan and Camping Park|cp|3||Streamstown, Streamstown|E53 YX67||||m|1

@@ -1,0 +1,5 @@
+@ie_gortahork|54.9|-8.3|ie|Gortahork
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Óstán Loch Altan|h|3|38|Gort a 'Choirce|F92 Y242||1pl|1ac||1
+An Storin|mh||||||1p0|19k|o
+Cashelnagor Railway Station|ch||||||1ev|1ex|mo

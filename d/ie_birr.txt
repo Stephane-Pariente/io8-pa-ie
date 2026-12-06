@@ -1,0 +1,21 @@
+@ie_birr|52.8|-8.1|ie|Birr
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+County Arms Birr|h|4|70|Railway Road|R42 Y568|||||1
+Kinnitty Castle Hotel|h|4|37|Castletown, Kinnitty|R42 CY50||2c0|33u||1
+Dooly's Hotel|h|3|17|Emmet Square|R42 KC56||2a6|1go||1
+Townsend House|mh|3|9|Townsend Street|R42 TK88|||||1
+The Ring Farmhouse|mh|3|4|Ballinree, Fortal|R42 AY95||25e|1om||1
+Ardmore Country House|mh|4|3|The Walk, Kinnitty|R42 K681||2at|2xz||1
+Ballaghmore Castle|mh||||||18c|316|o
+Ballaghmore Country House|mh||||||18k|2w7|o
+Bed & Breakfast|mh||||||16r|2bo|o
+County Arms Hotel|h||||||28r|1hz|o
+Minnock's|mh|||Roscrea Road|||205|1hw|o
+Ormond House|mh|||Emmet Square|||2ac|1gn|o
+Racket Hall Country House Hotel|h|||Dublin Road|||181|2me|o
+Sli Dala B & B|mh||||||17s|2he|o
+Walcot|mh||||||2ap|1fu|o
+Gloster House|x||6|Gloster House, Brosna|R42 CH02||1ka|1qr|m|1
+Hôtel (nom non renseigné)|h||||||172|2bs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17r|2he|mo
+The Harbour Masters House|x|||Shannon Harbour|R42 W089||||m|1

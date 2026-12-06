@@ -1,0 +1,17 @@
+@ie_caherdaniel|51.6|-10.3|ie|Caherdaniel
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Derrynane Coast Hotel|h|3|68|Glanbeg|V93 HC59|||||1
+The Olde Forge|mh|3|4|Rathfield|V93 PK71||18f|1kn||1
+Ciamaenor|mh||||||16t|1gr|o
+Derrynane Bay House|mh||||||1ch|1gl|o
+Derrynane Hotel|h||||||17s|1ma|o
+Derrynane Hotel Oceanfront Cottages|ap||||||17y|1mb|o
+Eureka Lodge|mh||||||1cq|1gb|o
+Thidwick|mh||||||1bx|183|o
+Travellers Rest|ah||||||1b9|1jt|o
+Chalet (nom non renseigné)|ch||||||16j|1gq|mo
+Fuchsia Cottage|ch||||||16l|1hw|mo
+Glenbeg Caravan Park|cp|3||Glenbeg|V93 Y306||||m|1
+Kathleen's Ocean View|ch||||||1ae|137|mo
+Kerry Way Rest|x|||Ballycarnahan|V93 AK60||||m|1
+Wave Crest Caravan and Camping Park|cp|4||Glenbeg|V93 V2YP||||m|1

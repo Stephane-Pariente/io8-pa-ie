@@ -1,0 +1,16 @@
+@ie_naas|53.0|-6.8|ie|Naas
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killashee Hotel|h|4|141|Killashee|W91 DC98|||||1
+Lawlor's of Naas|h|4|138|Poplar Square|W91 Y65N|||||1
+Osprey Hotel & Spa|h|4|108|Devoy Quarter, Newbridge Road|W91 X40K||1na|zy||1
+Town House Hotel|h|2|12|Limerick Road|W91 A9KR||1o3|zk||1
+Harbour View Hotel|h|2|10|Newbridge Road|W91 HAC9|||||1
+Dunn Aonghus B&B|mh||||||1kb|1fc|o
+FBD Hotels & Resorts|h||||W91 DTX0||1hz|yx|o
+Kilashee House Hotel|h|4|||||1h2|yq|o
+Lawlor's Hotel|h||||||1p0|12q|o
+Maudlins House Hotel|h|||Dublin Road|||1se|18c|o
+Naas Court Hotel|h||||||1o6|11f|o
+Norcenni B&B|mh||||||1ql|132|o
+Ashwell Cottage|x|4||Toberton, Johnstown|W91 D9Y4||||m|1
+The Reserve|x|||Bluebell, Killashee|W91 F290||||m|1

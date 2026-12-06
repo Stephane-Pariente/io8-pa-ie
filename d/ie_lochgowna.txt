@@ -1,0 +1,4 @@
+@ie_lochgowna|53.7|-7.7|ie|Loch Gowna
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Piker's Lodge|mh|2|11|Gowna|H12 N2R6||1c1|1a4||1
+Fitzpatrick's|mh|2|9|Main Street|H12 PF96|||||1

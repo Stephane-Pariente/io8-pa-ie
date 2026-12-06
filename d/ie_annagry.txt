@@ -1,0 +1,6 @@
+@ie_annagry|0|0|ie|Annagry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Caisleáin Óir Hotel|h|3|20|Annagry|F94 WY03|||||1
+Cashelnagor Railway Station & Waiting Room|x|||Ranafast|F94 E822||||m|1
+Danny Minnies|x|||Annagry|F94 Y48R||||m|1
+Teac Chondai Thatch cottage|x|4||Loughanure|F94 R2A0||||m|1

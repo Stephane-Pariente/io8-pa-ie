@@ -1,0 +1,3 @@
+@ie_macreddinvillage|0|0|ie|Macreddin Village
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+BrookLodge & Macreddin Village|h|4|86|Macreddin Village|Y14 A362|||||1

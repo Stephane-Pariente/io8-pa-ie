@@ -1,0 +1,8 @@
+@ie_easkey|54.1|-9.1|ie|Easkey
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ocean Sound Bed & Breakfast|mh||4|Coast Road|F26 N623||1gm|13x|o
+Atlantic and Riverside, Bed and Breakfast|mh||||||1fu|12q|o
+Ocean Sound B & B|mh||||||1gr|13y|o
+Maison d'hôtes (nom non renseigné)|mh||||||1fk|12r|mo
+Rest Easkey|x|||Main Street|F26 T1W9||1fq|12c|m|1
+Tír na hÓige|x|||Easkey House, Main Street|F26 PK49||||m|1

@@ -1,0 +1,5 @@
+@ie_leitrim|53.6|-8.9|ie|Leitrim
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Seven Oaks B&B|mh||||||1a1|v4|o
+The Courthouse B&B|x|||Kinlough|F91 DY89||19k|111|m|1
+The Leitrim Inn & Blueway Lodge|x|||Main Street|N41 V1K1||||m|1

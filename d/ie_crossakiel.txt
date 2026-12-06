@@ -1,0 +1,3 @@
+@ie_crossakiel|0|0|ie|Crossakiel
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clonabreany House|x|||Clonabreany|A82 R9C8||||m|1

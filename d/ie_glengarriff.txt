@@ -1,0 +1,20 @@
+@ie_glengarriff|51.6|-9.7|ie|Glengarriff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Eccles Hotel|h|4|59|Reenmeen West|P75 A072||16b|18b||1
+Glengarriff Park Hotel & Spa|h|3|23|The Village|P75 YC84||15r|15r||1
+Casey's Hotel|h|3|14|The Village|P75 E925||15o|15f||1
+Island View House|mh|3|6|Monteensudder|P75 RW10|||||1
+Beehouse|h||||||12g|13k|o
+Blue Pool Hostel|ah|||Main Street|P75 DP90||15p|15o|o
+Humming Bird|ah||||||16j|13e|o
+Island View Bed & Breakfast|mh|||Monteen sudder|||166|17n|o
+Maganagan B&B|h||||||111|10z|o
+Oakfield Bed & Breakfast|mh||||||163|16m|o
+Rockwood|mh||||||159|14j|o
+The Bayview|mh||||P75 ED81||15y|1al|o
+The Perrin Inn|mh|||Main Street|||15s|15x|o
+Glengarriff Caravan and Camping Park|cp|3||Inchintaggart|P75 KD57||11t|129|m|1
+Island View Holiday Home|ch||||||165|17k|mo
+O'Sheas Caravan and Camping Park|cp|||Inchintaggart|P75 PY56||11z|12x|m|1
+The Jewel Lodge and Spa|x|||Dromgarriff|P75 RH93||||m|1
+The Nook & The Nest|x|||Tooreen House, Tooreen|P75 AW26||||m|1

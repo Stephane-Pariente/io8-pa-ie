@@ -1,0 +1,37 @@
+@ie_sligo|54.1|-8.7|ie|Sligo
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clayton Hotel Sligo|h|4|162|Clarion Road|F91 N8EF|||||1
+Sligo Park Hotel|h|4|137|Pearse Road|F91 Y762||16t|1rw|o
+Sligo Park Hotel and Leisure Club|h|4|136|Pearse Road|F91 Y762|||||1
+The Glasshouse|h|4|119|Fish Quay|F91 NCA4||1c0|1qk||1
+Sligo Southern Hotel|h|4|94|Knappagh Road|F91 EW24|||||1
+Riverside Hotel|h|3|66|Riverside, Abbeyquarter North|F91 X92V||1bm|1sn||1
+The Address Sligo|h|4|61|Quay Street, Rathquater|F91 V08N|||||1
+Rowanville Lodge|mh|4|4|Moneygold, Grange|F91 H956||2c4|1gw||1
+Teach Eamainn|mh||4||||1dz|205|o
+Benbulben View F91YN96|mh||1||||191|1oz|o
+An Cruiscin Lan B&B|mh|||Connolly Street 18|F91 P89X||1ao|1r6|o
+Chestnut Lawn B&B|mh|4||Strandhill Road|||1c3|1da|o
+Clayton Hotel|h||||||1ej|1ub|o
+Glach a Mara|mh||||||2ds|1kl|o
+Harbour House Hostel|ah||||||1dj|1nf|o
+Innisfree house|mh||||||19o|1s5|o
+Island View Riding Stables|mh||||||2g1|1o2|o
+Lough Gill House|mh||||||19n|1s5|o
+Saint Anne's|mh||||||19q|1s4|o
+Sligo City Hotel|h|||Quay Street|||1c4|1q7|o
+The Beehive|ah||||||1bd|1om|o
+The White House Hostel|ah|||Markievicz Road|||1c9|1qv|o
+Tree Tops Bed & Breakfast|mh|||Cleveragh Road|||19e|1sx|o
+VeeCeeze|mh|||Pearse Road|||18l|1sf|o
+Ash Lodge|x|3||Flagfield, Geevagh|F52 XP28||||m|1
+Benbulben Suites|ap||||||1el|1tw|mo
+Boathouse AirBnB|ap||||||2fn|1k4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hazelwood Avenue|||1as|232|mo
+Maison d'hôtes (nom non renseigné)|mh|3|||||1i0|1qt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pearse Road|||19v|1s3|mo
+Old Farm Cottage|ch||||||155|1v6|mo
+Pearse Lodge|x|||Pearse Lodge, Pearse Road|F91 F6N2||19e|1si|m|1
+The Railway Hostel|x|||1 Union Place|F91 V297||||m|1
+The Red Cottage & Stables|x|||Shannon Eighter|F91 PY24||1hr|1r0|m|1
+Éalú Lodge|x|||2 Gaol Road|F91 RY28||||m|1

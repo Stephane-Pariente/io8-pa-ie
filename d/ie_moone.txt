@@ -1,0 +1,4 @@
+@ie_moone|0|0|ie|Moone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Greese View House|mh|4|4|Belan Avenue, Belan|R14 X564|||||1
+Eagle View|x|3||Belan Ave|R14 N294||||m|1

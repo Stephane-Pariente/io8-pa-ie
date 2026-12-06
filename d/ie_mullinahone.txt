@@ -1,0 +1,3 @@
+@ie_mullinahone|0|0|ie|Mullinahone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killaghy Castle|x|4||Killaghy|E41 Y5H2||||m|1

@@ -1,0 +1,6 @@
+@ie_ennistymon|0|0|ie|Ennistymon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Falls Hotel|h|4|132|Glencree|V95 D2PC|||||1
+Station House|mh|4|6|Ennis Road|V95 K594|||||1
+Falls Self Catering Accommodation|x|||Glencree|V95 D2PC||||m|1
+Hogans Cottage|x|||Cullenagh|V95 A3NF||||m|1

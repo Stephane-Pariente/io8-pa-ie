@@ -1,0 +1,5 @@
+@ie_monasterevin|51.4|-9.4|ie|Monasterevin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cloncarlin House|mh|4|3|Cloncarlin|W34 W229|||||1
+Liss Ard|mh||||||104|14v|o
+The Stables|x|||Hibernian House, West End|W34 HT28||103|14r|m|1

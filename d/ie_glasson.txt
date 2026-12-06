@@ -1,0 +1,7 @@
+@ie_glasson|53.3|-8.0|ie|Glasson
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Benown House|mh|3|6|Benown|N37 V566||1cn|11f||1
+Caraiosa Centre|mh||||N37KF65||176|2uj|o
+Newcastle House|mh||||||20w|25a|o
+Carnakilla Cottages|x|3||Carnakilla Point, Portlick|N37 VX40||||m|1
+Shannon Princess|x|||Quigleys Marina, Killinure Point|N37 VF76||||m|1

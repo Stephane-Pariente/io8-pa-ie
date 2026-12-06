@@ -1,0 +1,4 @@
+@ie_carrigans|0|0|ie|Carrigans
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mount Royd Country Home|mh|4|3|Dunmore|F93 YX24|||||1
+Dunmore House & Gardens|x|||Dunmore|F93 XA46||||m|1

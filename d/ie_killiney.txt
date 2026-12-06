@@ -1,0 +1,3 @@
+@ie_killiney|0|0|ie|Killiney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Fitzpatrick Castle Dublin Hotel|h|4|113|Killiney Hill Road|A96 N125|||||1

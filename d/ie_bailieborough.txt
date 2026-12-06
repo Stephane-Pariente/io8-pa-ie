@@ -1,0 +1,7 @@
+@ie_bailieborough|53.8|-7.2|ie|Bailieborough
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bailie Hotel|h|2|25|Main Street|A82 T6C6||w7|1rx||1
+The Bridge House Tourist Accommodation B&B|h||||||1e4|16n|o
+Chalet (nom non renseigné)|ch||||||1mk|24v|mo
+Chalet (nom non renseigné)|ch||||||1mp|245|mo
+Chalet (nom non renseigné)|ch||||||1dh|1zu|mo

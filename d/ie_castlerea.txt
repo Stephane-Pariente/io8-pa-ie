@@ -1,0 +1,5 @@
+@ie_castlerea|53.6|-8.7|ie|Castlerea
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tullys Hotel|h||16|The Square|F45 K127|||||1
+Armcashel B&B|mh|3|2|Armcashel|F45 T226||1ax|1g4||1
+Clonalis House and Self-Catering Cottages|x|||Clonalis|F45 H265||||m|1

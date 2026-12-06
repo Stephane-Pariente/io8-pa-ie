@@ -1,0 +1,12 @@
+@ie_castleblayney|53.8|-6.9|ie|Castleblayney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Fairways|mh||3|3 Church Heath|A75 EY61||1am|3yd||1
+Market Square B&B|mh||||||2gv|1aa|o
+The Glencarn Hotel|h|2||Monaghan Road|A75AP92||2h8|18h|o
+Church View Manor|x|||Tullynamalra, Loughmourne|A75 XV40||||m|1
+Drift Farmhouse|x|||Corderrybane|A75 A996||||m|1
+Drumhowan Country House|x|||Drumhawan, Tullynahinnera|A75 E227||||m|1
+Glenmount|x|||Glenmount, Conabury|A75 DF76||||m|1
+Muckno Lodge|x|4||Toome|A75 TK80||||m|1
+The Haggard - Self Catering Accommodation|x|||Drumillard Big|A75 YA99||||m|1
+The Hillcrest Self Catering|x|||Hillcrest, Bree Road|A75 PX08||||m|1

@@ -1,0 +1,9 @@
+@ie_whitegate|51.6|-8.4|ie|Whitegate
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Chalet (nom non renseigné)|ch||||||1j6|199|mo
+Chalet (nom non renseigné)|ch||||||1ir|19a|mo
+Chalet (nom non renseigné)|ch||||||1j6|19x|mo
+Chalet (nom non renseigné)|ch||||||1ix|1af|mo
+Chalet (nom non renseigné)|ch||||||1if|1a7|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1r2|1at|mo
+Trabolgan Holiday Village|cp|||Trabolgan|P25 HY10||||m|1

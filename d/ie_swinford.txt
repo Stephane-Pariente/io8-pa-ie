@@ -1,0 +1,5 @@
+@ie_swinford|52.3|-7.8|ie|Swinford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Gateway Hotel|h|3|22|Main Street|F12 K7F4||1ac|ss||1
+Deerpark Manor B&B|mh|4|4|Kilkelly Road|F12 V262|||||1
+Cozy Corner|mh||||||19x|rw|o

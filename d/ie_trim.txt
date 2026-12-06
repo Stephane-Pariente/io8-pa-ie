@@ -1,0 +1,16 @@
+@ie_trim|53.4|-9.4|ie|Trim
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Knightsbrook Hotel and Golf Resort|h|4|131|Dublin Road|C15 WYF4|||||1
+Trim Castle Hotel|h|4|66|Castle Street|C15 FCY8||16q|k4p||1
+Castle Arch Hotel|h|3|21|Summerhill Road|C15 WD92||15x|k3n||1
+Brogan's Bar & Hotel|h||17|High Street|C15 K2CV||17r|k57||1
+Auberge B&B|ah|||Bridge Street|||17f|k4p|o
+Crannmor|mh|||Dunderry Road|||1bc|k6r|o
+Highfield House|mh|||Castle Street|||168|k5r|o
+Knightsbrook Hotel|h||||||159|kc2|o
+Tigh Cathain B&B|mh||||||148|k1r|o
+Boyne View House|x|||Drinadaly|C15 PRR0||||m|1
+Knightsbrook Holiday Cottages|x|4||Knightsbrook Hotel, Dublin Road|C15 WYF4||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||17t|k79|mo
+Steeple View|x|4||33A Steeple View, High Street|C15 C3KO||17i|k4t|m|1
+Woodview Lodge|x|||Adamstown|C15 H2YD||3gg|17q|m|1

@@ -1,0 +1,3 @@
+@ie_mountcharles|0|0|ie|Mountcharles
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Pine View|x|4||Edrim Glebe|F94 X9X2||||m|1

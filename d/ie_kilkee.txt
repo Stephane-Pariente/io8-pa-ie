@@ -1,0 +1,22 @@
+@ie_kilkee|51.8|-10.0|ie|Kilkee
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilkee Bay Hotel|h|3|40|Kilrush Road|V15 TH61|||||1
+Stella Maris Hotel|h|2|19|O'Connell Street,|V15 EV88||6si|2q6||1
+Bay View Hotel|h||16|O'Connell Street|V15 Y262|||||1
+Myles Creek|mh|3|11|O'Curry Street|V15 W954|||||1
+Kilkee Thalasso Centre|mh|3|5|19 Gratten Street|V15 Y894|||||1
+Black Valley Hostel|ah||||||1fu|2oj|o
+Carrauntoohil B&B|mh||||||1t7|2a4|o
+Kingdom View|mh||||||1xd|20f|o
+Lynch's B&B|mh||||||6sb|2ql|o
+Nolan's|mh||||||6rk|2tw|o
+Shamrock Farmhouse|mh||||||1fp|2ld|o
+Suncatchers bed and breakfast|mh||||||652|1f3|o
+The Central B&B|mh||||||6hc|3z0|o
+Chalet (nom non renseigné)|ch||||||6ep|33l|mo
+Green Acres Caravan and Camping Park|cp|3||Doonaha West, Loop Head Peninsula|V15 YV59||6bn|2s0|m|1
+Hilltop B&B|x|||Knocknagarhoon|V15 XP73||1wn|2mp|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1r0|2cg|mo
+Maison d'hôtes (nom non renseigné)|mh||||||6hc|3z1|mo
+Pure Space|x|||Querrin|V15 F602||6eo|33r|m|1
+The Royal Marine Apartments & Guest Bedrooms|x|||Circular Road|V15 YD92||||m|1

@@ -1,0 +1,4 @@
+@ie_ballinakill|0|0|ie|Ballinakill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Waterford Castle Hotel and Golf Resort|h|4|19|The Island|X91 Y722|||||1
+Waterford Castle Garden Lodges & Golf Resort|x|4||The Island|X91 Y722||||m|1

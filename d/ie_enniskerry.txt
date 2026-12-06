@@ -1,0 +1,11 @@
+@ie_enniskerry|53.0|-6.4|ie|Enniskerry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Powerscourt Hotel Resort Spa|h|5|200|Powerscourt Estate, Powerscourt Estate|A98 DR12||1ff|1ov||1
+Summerhill House Hotel|h|4|52|Cookstown Road|A98 WA40||1gx|1tl||1
+Powerscourt Springs|h|4|30|Coolakay|A98 PR62|||||1
+Brook Cottage|mh|||Shop River Road|||1gm|1j0|o
+Knockree Hostel|ah||||||1c0|1em|o
+Knockree Youth Hostel|ah|||Lackandarragh Upper|A98 R2Y9|||||1
+Woodville B&B|mh||||||1fp|21g|o
+Ferndale House|x|||Church Hill|A98 Y767||1hj|1s0|m|1
+The Arch House|x|||Apartment 1 - 3, Church Hill|A98 V0P8||||m|1

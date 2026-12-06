@@ -1,0 +1,8 @@
+@ie_macroom|51.7|-9.1|ie|Macroom
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castle Hotel|h|4|56|Main Street|P12 X293|||||1
+Coolcower House|mh|2|11|Coolcower|P12 E135||1g3|17r||1
+Fountain House|mh|3|6|Lee View, Toames East|P12 YP20|||||1
+Hillview House B&B|mh||||||1ia|18x|o
+Tig Lammax|mh||||||1b1|zo|o
+The Mills Inn|x|||Ballyvourney|P12 FF86||||m|1

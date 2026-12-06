@@ -1,0 +1,4 @@
+@ie_rossnowlaghupper|0|0|ie|Rossnowlagh Upper
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Beachhaven Rossnowlagh|x|||Beachhaven|F94 C6W8||||m|1
+The Bee Pods|x|||Crockahany|F94 EW25||||m|1

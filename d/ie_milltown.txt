@@ -1,0 +1,9 @@
+@ie_milltown|52.0|-9.9|ie|Milltown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hawthorn Lodge|mh|4|4|Monea|H14 DX00||fx0|iqe||1
+Lynster House|mh|4|4|Lynster House, Drumbenagh|H18 RK33|||||1
+St. Annes|mh|3|3|Quarrymount|H54 F759|||||1
+Dromin Farm House|mh||||||wo|177|o
+Hillview Farm B&B|mh||||||114|142|o
+Slieve Russell Hotel|h||||||g6c|i2o|o
+Fern Rock|x|||Tinnahalla|V93 YE38||zu|13c|m|1

@@ -1,0 +1,7 @@
+@ie_tahilla|51.7|-10.0|ie|Tahilla
+Merlin Cottage|mh||3|Doon|V93 F752||13y|1pn|o
+Doon Cottage|mh||2|Doon|V93 H7K3||13v|1p6|o
+Greenwood Hostel|ah||||||198|28t|o
+Hillside Haven|mh||||||12n|1n7|o
+Tahilla Cove Country House|mh||||V93 F340||10b|1i2|o
+Valhalla B&B|mh||||V93 T266||182|23r|o

@@ -1,0 +1,3 @@
+@ie_ballinacarrow|0|0|ie|Ballinacarrow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Schoolhouse at Annaghmore - Irish Landmark Trust|x|||Ardcree|F56 XK60||||m|1

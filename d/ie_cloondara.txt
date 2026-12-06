@@ -1,0 +1,6 @@
+@ie_cloondara|53.6|-8.1|ie|Cloondara
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+THe Lodge|mh||8||||13n|1du|o
+Richmond Inn|mh|3|5|Glebe|N39 KD45||10i|1i9||1
+Keenans|h||||||13i|1ed|o
+Shannonside|mh||||||13i|1e4|o

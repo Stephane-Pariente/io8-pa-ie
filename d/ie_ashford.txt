@@ -1,0 +1,14 @@
+@ie_ashford|52.9|-6.3|ie|Ashford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bel Air Hotel|h||10|Cronroe|A67 W088||sd|1db||1
+Mount Usher View|mh|4|4|Ashford|A67 T289||ud|1hh||1
+Carriglen B&N|mh||||||w4|1dy|o
+Devils Glen Holiday Village|mh||||||wp|17w|o
+Hunter's Hotel|h||||||tn|1o0|o
+Pallas Lodge|mh||||||v5|1g5|o
+Rathmore Country House and Holiday Village|h||||||113|1mi|o
+Ashford Cottages|x|4||Rossana Upper|A67 FN73||||m|1
+Ashford Self Catering Holiday Homes|ch|||Rossana Upper|||s7|1ip|mo
+Chalet (nom non renseigné)|ch||||||s5|1in|mo
+Chester Beatty Inn|x|||Main Street|A67 VK09||||m|1
+Rossana Farm|ch|||Rossana Upper|||s6|1iz|mo

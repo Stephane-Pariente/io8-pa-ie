@@ -1,0 +1,100 @@
+@ie_cork|51.7|-8.7|ie|Cork
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clayton Hotel Cork City|h|4|201|10 Lapp's Quay|T12 RD6E|||||1
+Premier Inn Cork City Centre|h|3|187|14 Morrison's Quay|T12 C862||1ij|1s1||1
+The River Lee Hotel|h|4|181|Western Road|T12 X2AH||1ie|1nr||1
+Maldron Hotel South Mall Cork City|h|4|163|93-95 South Mall|T12 R26F||1j0|1sj||1
+Moxy Cork City|h||153|Camden Place|T23 C2RR|||||1
+Rochestown Park Hotel|h|4|149|Rochestown Road, Douglas|T12 AKC8||1du|24h||1
+Cork International Hotel|h|4|145|Avenue 6000, Cork Airport Business Park|T12 H516||169|1n5||1
+Leonardo Hotel Cork|h|3|133|Anderson's Quay|T12 DCR9|||||1
+Leonardo Hotels|h||133|Anderson's Quay|T12 DCR9||1je|1th|o
+The Kingsley|h|4|132|Carrigrohane Road, Carrigrohane Road|T12 P680||1hr|1h6||1
+Imperial Hotel|h|4|125|South Mall 76|T12 A2YT||1iu|1rs|o
+Imperial Hotel with Escape Spa|h|4|124|76 South Mall|T12 A2YT|||||1
+Clayton Hotel Silver Springs|h|4|109|Tivoli|T23 E244|||||1
+Clayton Hotel Silversprings|h|4|109||T23 E244||1kp|24w|o
+The Metropole Hotel|h|4|108|MacCurtain Street, Victorian Quater|T23 EEC3||1jv|1si||1
+The Montenotte Hotel|h|4|107|Middle Glanmire Road, Montenotte|T23 E9DX||1ks|1x0||1
+Maldron Hotel Shandon Cork City|h|4|101|John Redmond Street, Shandon|T23 A9TF||1kc|1ql||1
+Maryborough Hotel & Spa|h|4|93|Maryborough Hill, Douglas|T12 XR12||1c8|25m||1
+Hayfield Manor Hotel|h|5|87|Perrott Avenue|T12 HT97||1h2|1mc||1
+Cork Airport Hotel|h|4|81|Cork Airport, Kinsale Road|T12 RPP9||156|1nc||1
+The Address Cork|h|4|70|Military Hill, Saint Luke's Cross|T23 T292|||||1
+Cork's Vienna Woods Hotel|h|4|68|Glanmire|T45 V065|||||1
+Travelodge Cork Airport|h|3|60|Kinsale Road Roundabout, Airport Road|T12 E2XY|||||1
+Residence Inn Cork|h||53|Camden Place|T23 H2FX|||||1
+Lancaster Lodge|mh|4|48|Lancaster Quay, Western Road|T12 EF10||1im|1og||1
+Hotel Isaacs|h|3|47|48 MacCurtain Street|T23 F6EK|||||1
+Commons Inn|h|3|40|Commons Road|T23 PY53|||||1
+Ashley Hotel|h|2|28|10 Coburg Street|T23 X9AK||1k3|1rn||1
+Hazelton House|mh||16|Western Road|T12 WX01||1ib|1lv|o
+Rose Lodge Guesthouse|mh|3|15|1/2 Mardyke Walk|T12 PY06||1ii|1mp||1
+Shandon Bells Guest House|mh||12|Western Road 5/6|T12RC63||1i9|1mr|o
+The Village|h|3|10|Douglas|T12 Y688|||||1
+Oscar’s Hostel|ah||9|Lower Glanmire Road 111|||1kb|1w5|o
+Coach Hill House|mh||8|Rochestown Road|||1cz|2be|o
+Audley House|mh|4|5|3 Carriglee, Western Road|T12 X596||1ig|1mx||1
+Achill House|mh|||Western Road 2 Carriglee|T12 Y009||1ig|1mw|o
+Airport Lodge Guest House Bed and Breakfast|mh||||||15n|1ql|o
+Anam Cara|mh|||Western Road 31-32 Palace View Place|||1il|1nm|o
+Aras Tara|mh||||||1iv|281|o
+Ardara House|mh||||||1kg|1ub|o
+Auburn B&B|mh|||Wellington Road 3|T23FD27||1k6|1sy|o
+B&B Hotel|h||||||1ik|1nl|o
+Ballygarvan House|mh||||||yv|1oi|o
+Belvedere Lodge|mh|||Tivoli|||1ki|241|o
+Bijoux by the Lee|mh|||North Main Street 20|||1jl|1ph|o
+Bilberry House B&B|mh|||Lower Glanmire Road|||1k7|1tr|o
+Blackmore Court|ah|||Blackmore Lane|||1i9|1ql|o
+Blue Dolphin|mh|||Western Road 3 College View Terrace|||1i9|1ln|o
+Brú Bar & Hostel|ah|||MacCurtain Street 57|||1jy|1t0|o
+Brú Hostel|ah|||57 MacCurtain Street|T23 CD00|||||1
+Carole Ville|mh|||Beaumont Drive 36|||1hu|22x|o
+Clayton Hotel|h|4||Lapp's Quay|T12 RD6E||1j8|1t9|o
+Commons Express Inn|h|||New Mallow Road|T23 PY53||1po|1n1|o
+Creedon’s|mh|||Parnell Place 24|||1j5|1sj|o
+Doughcloyne Hotel|h||||||1c0|1kb|o
+Eagle Lodge|mh|||Western Road 1 Willowbrook|||1ig|1mt|o
+Ennismore House|h||||||1ll|22k|o
+Fernroyd House|mh|||O' Donovan Rossa Road 4|||1i4|1mt|o
+Fernroyd House B&B|mh||||||1i3|1k1|o
+Garnish House|mh|||Western Road|T12 XH90||1ig|1ms|o
+Glenvera Hotel|h|||Wellington Road|||1k8|1st|o
+HandelBars Bed and Breakfast|mh|||Lower Glanmire Road|||1k9|1vb|o
+Issac's|h|||MacCurtain Street 48|T23 F6EK||1k0|1sf|o
+Killarney Guest House|mh||||T12 PW60||1ib|1lu|o
+Kinlay House|ah|||Bob and Joan's Walk|||1kf|1qh|o
+La Cita B&B|mh||||||1r3|1fa|o
+Lough Mahon House|mh||||||1kh|23v|o
+Moxy/Residence Inn, Cork City Centre|h|||Camden Place|||1jy|1rf|o
+Redclyffe House|mh|||Western Road 4 Redclyffe|T12 X070||1i8|1l5|o
+Rochestown Rise Bed and Breakfast|mh||||||1c9|27h|o
+Sheila's Tourist Hostel|ah|||3/4 Belgrave Place, Wellington Road|T23 XF95|||||1
+Sheilas Hostel|ah|||Belgrave Place 3-4|T23 XF95||1ka|1t0|o
+Sunlodge B&B|mh||||||1im|23n|o
+The Address|h|||Military Hill|T23 T292||1l1|1uv|o
+The Blarney Stone|mh|||Western Road 1 Carriglee|||1ig|1mv|o
+The Townhouses|h|||Rochestown Road|||1dv|247|o
+Tuckey St.|mh|||Tuckey Street|||1in|1q1|o
+Westbourne Villas|mh|||Western Road 1-3 Westbourne Villas|||1id|1ma|o
+Willow Lodge|mh|||Western Road 2 Willowbrook|||1ig|1mu|o
+Woodview House|mh||||||1c6|27n|o
+York House|mh||||||1k4|1sw|o
+Appartement touristique (nom non renseigné)|ap||||||1ih|1tp|mo
+Ashlin House|ap||||||1h0|1mz|mo
+Coleman Court|x|||Coleman’s Lane, North Main Street|T12 PC9T||||m|1
+Crawford House|x|||59 Western Road, Mardyke|T12 XV10||1ia|1ls|m|1
+Elizabeth Fort - Irish Landmark Trust|x|||Barrack Street|T12 C8A0||||m|1
+Gabriel House|x|||Summerhill North, St. Luke's|T23 X963||1kf|1v0|m|1
+Hôtel (nom non renseigné)|h||||||1hc|1j5|mo
+Hôtel (nom non renseigné)|h||||||1kl|1q0|mo
+Isaacs Apartments|ap|3||48 Maccurtain Street|T23 F6EK||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1iv|281|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ij|1mv|mo
+Montenotte Holiday Apartments|ap|4||Middle Glanmire Road, Montenotte|T23 E9DX||||m|1
+School House Hostel|x|||Tranaha, Whiddy Island Bantry|P75 E291||||m|1
+The Dean Cork|x|||Railway Street, Horgans Quay|T23 KOHD||||m|1
+The Residences|ap|||Carrigrohane Road|||1hs|1gw|mo
+UCC Summer Beds|x|||University Hall, Victoria Cross|T12 V8FW||||m|1
+Woodland Suite Experience|ap|5||The Montenotte Hotel, Middle Glanmire Road|T23 E9DX||||m|1

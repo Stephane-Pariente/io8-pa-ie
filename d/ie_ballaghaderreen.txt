@@ -1,0 +1,7 @@
+@ie_ballaghaderreen|53.8|-8.7|ie|Ballaghaderreen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Church View|mh||||||1hv|1es|o
+Hill Hotel|h|||Rathmadder|||1i6|1cy|o
+Edmondstown House|x|||Tallaghanmore|F45 NX04||xh|179|m|1
+Ireland West Farm Stay|x|||Lissymulgee, Carracastle|F45 XF75||||m|1
+Willowbrook Glamping and Hideaways|x|||Kiltybranks|F45 YE27||||m|1

@@ -1,0 +1,26 @@
+@ie_dublin8|53.2|-6.5|ie|Dublin 8
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Staycity Aparthotels Dublin Tivoli|h||246|135 Francis Street|D08 P5N2|||||1
+citizenM Dublin St. Patrick's Hotel|h||245|67-69 Bride Street|D08 C8CN||12r|1s6||1
+Hyatt Centric Hotel Dublin|h|4|234|127 The Coombe, The Liberties|D08 W3X7|||||1
+Radisson Blu Royal Hotel & Dublin Royal Convention Centre|h|4|234|Golden Lane|D08 VRR7|||||1
+Ashling Hotel Dublin|h|4|220|10-13 Parkgate Street, Stoneybatter|D08 P38N|||||1
+Aloft Dublin City|h|4|202|1 Mill Street, The Liberties|D08 N726|||||1
+Leonardo Hotel Dublin Christchurch|h|3|182|Christchurch Place|D08 REK7||13o|1rq||1
+NYX Hotel Dublin Portobello|h||175|Portobello|D08 E1V7|||||1
+Premier Inn Dublin City Centre (The Liberties)|h|3|151|32 Newmarket, The Liberties|DO8 YF89|||||1
+The Chancery Hotel|h|4|150|21 Ship Street Great, 21 Ship Street Great|D08 AFY9||13d|1sh||1
+Maldron Hotel Kevin Street|h|4|137|Kevin Street Upper|D08 AX57||12e|1re||1
+Hilton Dublin Kilmainham|h|4|130|South Circular Rd, Kilmainham|D08 XAK3||13l|1h8||1
+The NYX Hotel Christchurch Dublin|h|4|120|18 Exchange Street Upper|D08 AV24|||||1
+Point A Hotel - The Liberties|h||95|Oliver Bond Street|D08 H10F|||||1
+Harding Hotel|h|3|52|Fishamble Street, Christchurch|D08 PD8W||13z|1rx||1
+Staycity Aparthotels Dublin Castle|h||50|8 Bride Street|D08 Y2AY|||||1
+Handel's Hotel|h|3|45|16-18 Fishamble Street|D08 E7R0||141|1rz||1
+Phoenix Park Hotel|h|3|16|38/39 Parkgate Street|D08 E6KF||157|1l1||1
+Garden Lane Backpackers|ah||11|Garden Lane|D08 VY00||136|1pz|o
+Portobello B&B|mh|3|3|77 South Circular Road, Portobello|D08 HE24||107|1tm||1
+The Gate Lodge B&B|mh||||||154|1ku|o
+Apartment 40 Bertram Court|ap|||Lamb Alley, The Liberties|D08 KC03||||m|1
+Griffith Halls of Residence|x|||Griffith College|D08 HY60||||m|1
+River Inn|x|||18/19 Merchant's Quay|D08 CC90||14a|1qp|m|1

@@ -1,0 +1,3 @@
+@ie_ballyfarnon|0|0|ie|Ballyfarnon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilronan Castle Cottages|x|4||Kilronan|F52 R867||||m|1

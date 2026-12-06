@@ -1,0 +1,5 @@
+@ie_stillorgan|53.1|-6.4|ie|Stillorgan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Talbot Hotel Stillorgan|h|4|150|Stillorgan Road|A94 V6K5||1i6|1iv||1
+Woodview House Missionaries of the Sacred Heart|mh|||Woodview|||1ja|1mz|o
+University College Dublin|x|||Belfield|D04 C1P1||||m|1

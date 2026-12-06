@@ -1,0 +1,8 @@
+@ie_newtownmountkennedy|52.9|-6.3|ie|Newtownmountkennedy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Druids Glen Hotel & Golf Resort|h||154|Druids Glen|A63 DW08|||||1
+Parkview Hotel|h|3|60|Main Street|A63 FX72|||||1
+Butterfly Hill Farm|mh||||||1f2|1m4|o
+Druids Glen Marriott Hotel|h||||||1h9|1pc|o
+Thornvale|mh|||Sunnybank|||1lh|1i1|o
+K2 Cottages|x|||Callowhill|A63 DX08||||m|1

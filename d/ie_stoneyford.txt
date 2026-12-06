@@ -1,0 +1,4 @@
+@ie_stoneyford|52.4|-7.3|ie|Stoneyford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tower House B&B|mh||||||ys|191|o
+Nore Valley Park|cp|3||Annamult|R95 RXR4||199|tc|m|1

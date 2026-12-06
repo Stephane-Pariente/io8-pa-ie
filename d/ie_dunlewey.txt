@@ -1,0 +1,4 @@
+@ie_dunlewey|54.9|-8.3|ie|Dunlewey
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Errigal Youth Hostel|ah|||Moneymore|F92 YR12||103|18c||1
+Poisoned Glen House|mh||||||zl|15e|o

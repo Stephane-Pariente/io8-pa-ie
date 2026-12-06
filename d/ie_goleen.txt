@@ -1,0 +1,6 @@
+@ie_goleen|51.3|-9.9|ie|Goleen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Barleycove Beach Hotel|h||11|Barleycove|P81 X579|||||1
+Bridge View House|mh||||||26b|1iv|o
+Goleen Harbour|x|||Goleen Harbour Farm, Ballydivlin|P81 CX98||1im|1i4|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||25p|1jd|mo

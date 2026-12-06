@@ -1,0 +1,9 @@
+@ie_monaghan|54.1|-7.1|ie|Monaghan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hillgrove Hotel Leisure and Spa|h|4|87|Old Armagh Road|H18 RK15|||||1
+Four Seasons Hotel & Leisure Club|h|4|59|Coolshannagh, Monaghan|H18 Y220||185|12j||1
+Westenra Arms Hotel|h|3|22|The Diamond|H18 XA97||15d|10d||1
+Hillside B&B|mh||6|5 Hill Street|H18 AX74|||||1
+Hillgrove Hotel|h|||Old Armagh Road|H18RK15||14p|149|o
+The Meadows B & B|mh|||Dublin Road 5|||14d|12t|o
+Windmill House B&B|mh||||||1af|1by|o

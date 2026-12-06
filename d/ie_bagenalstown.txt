@@ -1,0 +1,4 @@
+@ie_bagenalstown|0|0|ie|Bagenalstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Matty's Pub|x|||Royal Oak Village|R21 K883||||m|1
+The Stables at Lorum Old Rectory|x|||Lorum Old Rectory, Kilgreaney|R21 RD45||||m|1

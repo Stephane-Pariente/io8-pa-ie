@@ -1,0 +1,8 @@
+@ie_belturbet|53.9|-7.6|ie|Belturbet
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Seven Horseshoes Hotel|h|2|10|Main Street|H14 WN22||1jv|178||1
+Saint John's|mh||||||1d0|1rf|o
+Cassidy Holiday Homes|x|3||Cullighan|H14 KX28||||m|1
+Chalet (nom non renseigné)|ch||||||1gr|12c|mo
+Chalet (nom non renseigné)|ch||||||1gn|12z|mo
+International Fishing Centre|x|||Loughdooly|H14 FP40||||m|1

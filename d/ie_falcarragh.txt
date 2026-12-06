@@ -1,0 +1,6 @@
+@ie_falcarragh|0|0|ie|Falcarragh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Arasain Bhalor|ap|4||Main Street|F92 WR9F||||m|1
+Suaimhneas|x|||Suaimhneas, Station Road|F92 E4C9||||m|1
+Teach Bhalor|x|4||Main Street|F92 NXY9||||m|1
+The Song House|x|||Clonbara|F92 D4EX||||m|1

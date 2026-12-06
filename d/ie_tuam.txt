@@ -1,0 +1,5 @@
+@ie_tuam|53.3|-9.0|ie|Tuam
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ard Ri House Hotel|h|3|51|Milltown Road|H54 V267||1r4|157||1
+The Corralea Court Hotel|h|3|28|The Square|H54 YE00||1nl|15d||1
+Casagastone|mh||3||||1f4|32a|o

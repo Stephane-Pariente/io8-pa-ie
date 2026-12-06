@@ -1,0 +1,3 @@
+@ie_lisvarrinane|0|0|ie|Lisvarrinane
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Corderry Farm|x|||Glen of Aherlow|E34 DH42||||m|1

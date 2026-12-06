@@ -1,0 +1,3 @@
+@ie_ballyduff|0|0|ie|Ballyduff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cliff River Lodge|x|||Cliff River Lodge, Ballyduff Lower|P51 FX26||||m|1

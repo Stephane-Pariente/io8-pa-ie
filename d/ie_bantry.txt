@@ -1,0 +1,20 @@
+@ie_bantry|51.5|-9.6|ie|Bantry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Maritime Hotel|h|4|112|The Quay|P75 XW35||1e1|13o||1
+Westlodge Hotel|h|4|77|Seafield|P75 N978||1bw|yt||1
+Dromcloc House|mh|3|6|Dromclogh|P75 YV66||1as|rx||1
+Doire Liath|mh|3|4|Newtown|P75 C934||1fg|16k||1
+Donemark Rise|mh|3|4|Dromacappul|P75 PR20||1jo|1bo||1
+Edencrest|mh|4|3|Newtown|P75 VP28|||||1
+La Mirage|mh|3|3|Droumdaniel|P75 TD90||1nr|1bb||1
+Bantry Bay Hotel|h||||||1e3|14l|o
+Dromforde B&B|mh||||||13m|1is|o
+Bantry House and Garden B&B|x|||Bantry House, Seafield|P75 T293||||m|1
+Droumkeal Cottage|x|3||Dromduff West, Coomhola|P75 RK50||||m|1
+Eagle Point Camping|cp|4||Reendesert, Ballylickey|P75 WP58||1op|14q|m|1
+Goats Path Farm & Pods|x|||Glenlough West|P75dy95||||m|1
+Haggart House|x|||Clooneygorman|P75 HD98||||m|1
+Niblick|x|||Caher|P75 XN79||||m|1
+Seafort Luxury Hideaway|x|||Seafort, Donemark|P75 FX40||||m|1
+Tig Micheál Bán|x|||Cloonygorman|P75 XW70||||m|1
+Wild Hideaways|x|||Laharanshermeen|P75 P599||||m|1

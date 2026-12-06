@@ -1,0 +1,9 @@
+@ie_dunfanaghy|55.0|-8.2|ie|Dunfanaghy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Arnold's Hotel|h|3|30|Main Street|F92 N6TF||1ex|1s0||1
+Corcreggan Mill|ah||||||1ad|1i6|o
+The Carriage Hotel|h||||||1ad|1ie|o
+Breac House|x|||Lurgabrack, Horn Head|F92 YC56||||m|1
+Chalet (nom non renseigné)|ch||||||1dj|1uh|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1d4|1p8|mo
+The Mill|x|||Figart|F92 RK79||||m|1

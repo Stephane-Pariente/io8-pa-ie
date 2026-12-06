@@ -1,0 +1,9 @@
+@ie_glencolmcille|54.5|-8.9|ie|Glencolmcille
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Derrylahan Independent Hostel|ah||||||11l|247|o
+Ionad Siúl|ah||||||1m0|1au|o
+Malin Beg Hostel|ah||||||1as|w5|o
+Teelin Bay House|mh||||||148|1yv|o
+Óstán Sliabh Liag|h||||||17u|220|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ld|1dm|mo
+Áras Ghleann Cholm Cille|x|||Malin More|F94 HH31||1ia|zx|m|1

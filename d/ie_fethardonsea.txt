@@ -1,0 +1,5 @@
+@ie_fethardonsea|0|0|ie|Fethard-On-Sea
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hookless Holiday Homes|x|4||102 Hookless Village|Y34 F773||||m|1
+Ocean Island Caravan and Camping Park|cp|4||John's Hill|Y34 VP79||||m|1
+Seascape, Fethard-on-Sea|x|4||Slade|Y34 PW14||||m|1

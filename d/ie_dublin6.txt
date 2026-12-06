@@ -1,0 +1,7 @@
+@ie_dublin6|53.2|-6.4|ie|Dublin 6
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Uppercross House Hotel|h|3|49|26-30 Rathmines Road Upper, Rathmines|D06 H5Y4||xl|11g||1
+Niche Living Rathmines|x|||3 Ardee Road, Rathmines|D06 P8C4||||m|1
+Rathmines (Dublin 6)|ap|3||Apartment 5, 12A Grosvenor Square|D06 YW93||||m|1
+Self Catering Dublin - Rathmines|ap|||163-165 Rathmines Road Upper|D06 E2N8||||m|1
+The Devlin|x|||117-119 Ranelagh|D06 WY50||yb|15f|m|1

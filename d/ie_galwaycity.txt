@@ -1,0 +1,39 @@
+@ie_galwaycity|52.9|-9.7|ie|Galway city
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Connacht Hotel|h|3|348|Dublin Road|H91 K5DD|||||1
+Leonardo Hotel Galway|h|3|130|Quay Street|H91 E8D7||2uz|4z7||1
+Ardilaun Hotel and Leisure Club|h|4|123|Taylor's Hill, Salthill|H91 H29F|||||1
+Nox Hotel|h|3|102|Headford Road|H91 KX65|||||1
+The Hardiman|h|4|99|14/15 Eyre Square|H91 NFD2||2vv|514||1
+Travelodge Galway Central|h|3|76|Tuam Road|H91 HX8Y|||||1
+Victoria Towers Hotel|h|3|75|Victoria Place, Eyre Square|H91 KVW0|||||1
+The House Hotel|h|4|48|Merchants Road Lower|H91 X309|||||1
+The Western Hotel|h|4|43|33 Prospect Hill|H91 Y3FA||2wk|516||1
+The Snug Townhouse|h||35|The Snug Townhouse, 10 Quay Street|H91 FXY4||2v4|4zf|o
+The Residence Hotel|h||20|14 Quay Street|H91 P628|||||1
+7 Boutique|h||10|Cross Street Upper 7|||2v8|4zd|o
+The Holiday Hotel|h||10|181 Upper Salthill|H91 DYT3||2s0|4tf||1
+Wards Hotel|h||10|17 Salthill Road Lower|H91 NY13|||||1
+Dun Roamin|mh||4|30 Beach Court, Grattan Road|H91 C9N1|||||1
+Winacre Lodge|mh|3|4|Barnacranny, Bushypark|H91 P2D6|||||1
+Woodhaven Lodge|mh|4|4|20 Woodhaven, Merlin Park|H91 R793|||||1
+Abbey View|mh|3|3|Ballagh, Bushypark|H91 W998|||||1
+St. Judes|mh|4|3|110 Salthill Road Lower|H91 NX00|||||1
+Annaree House Bed and Breakfast|mh||||||2si|4sv|o
+Galway City Hostel|ah|||Frenchville Lane, Eyre Square|H91 TF62||2vx|519||1
+Ontario House|mh||||||2sr|4sb|o
+Salmon Weir Hostel|ah|||Saint Vincent's Avenue 3|||2wi|4zl|o
+Snoozles|ah|||Forster Street|H91 D378||2w8|51y||1
+The Dawson Galway|ah|||Bóthar Na mBan, Woodquay|H91 TD66|||||1
+Arus Grattan|ap|4||Grattan Road, Upper Salthill|H91 EN82||||m|1
+Claremount House|x|||Knocknacarra|H91 DT99||||m|1
+Corrib House|x|||3 Waterside, Woodquay|H91 NXV1||||m|1
+Crescent Close|x|||21 Sea Road|H91 E09H||||m|1
+Glendoo House|x|||15 Sea Road|H91 K577||||m|1
+Granary Suites|ap|4||58 Lower Dominick Street|H91 PK83||||m|1
+Grattan House|ap|3||103 Upper Salthill, Salthill|H91 E76Y||||m|1
+Salthill Caravan Park|cp|4||30 Salthill Caravan Park, Knocknacarra|H91 K941||||m|1
+Seacrest|x|||Roshill|H91 R9D2||w8|2b8|m|1
+The Dean Galway|x|||80 Prospect Hill|H91 T9C4||||m|1
+The Westwood|x|||Upper Newcastle|H91 R7XN||6wm|1hv|m|1
+The Woodquay Hostel|x|||23/24 Woodquay|H91 YX71||2wh|4zv|m|1

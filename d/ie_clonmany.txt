@@ -1,0 +1,5 @@
+@ie_clonmany|0|0|ie|Clonmany
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Binion Bay Caravan Park|x|||Bunacrick|F93 F381||||m|1
+Mia's Cottage|x|4||Letter|F93 HDW9||||m|1
+Wild Atlantic Way Adventures|x|||Tullagh Bay, Tullagh|F93 W0C8||||m|1

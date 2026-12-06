@@ -1,0 +1,8 @@
+@ie_kilmeaden|0|0|ie|Kilmeaden
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Acorn Gate Lodge at Mount Congreve Gardens & Country Estate|x|||Mount Congreve Gardens|X91 PX05||||m|1
+Courtyard Suite at Mount Congreve Gardens & Country Estate|x|||Kilmeaden, Mountcongreve|X91 PX05||||m|1
+Damson Gate Lodge at Mount Congreve Gardens & Country Estate|x|||Mount Congreve|X91 PX05||||m|1
+Eco Cabins & Bell Tents at Mount Congreve Gardens|x|||Mount Congreve House, Mountcongreve|X91 PX05||||m|1
+Oak Gate Lodge at Mount Congreve Gardens & Country Estate|x|||Mount Congreve House, Mountcongreve|X91 PX05||||m|1
+Rowan Gate Lodge at Mount Congreve Gardens & Country Estate|x|||Mount Congreve House, Mountcongreve|X91 PX05||||m|1

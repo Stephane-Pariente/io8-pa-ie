@@ -1,0 +1,8 @@
+@ie_banagher|53.0|-8.2|ie|Banagher
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Shannon Lodge Hotel|h|2|14|Main Street|R42 YV07|||||1
+Dun Cromain Bed and Breakfast|mh|3|3|Crank Road, Banagher|R42 X576||1gr|1kc||1
+Laurel Lodge|mh||||||22e|1gr|o
+The Harbour Master's House|mh|3|||||1pi|1wp|o
+The Old Forge B&B|mh|||Main Street|||1h6|1mq|o
+Silver Line Cruisers|x|||The Marina|R42 TW99||||m|1

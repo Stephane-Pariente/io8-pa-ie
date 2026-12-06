@@ -1,0 +1,8 @@
+@ie_manorhamilton|54.1|-8.3|ie|Manorhamilton
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clancys of Glenfarne|mh||||||1f8|2fv|o
+Five Glens Inn|mh||||||1l0|yb|o
+Kennys B&B|mh||||||1fm|2a5|o
+Lurganboyhaven|x|||Sruth ÁRd, Lurganboy|F91 FW6W||||m|1
+Tawnylust Lodge|ch||||F91 F8Y8||1lg|1kq|mo
+W8 Village|x|4||W8 Centre, Church Lane|F91 W5FE||||m|1

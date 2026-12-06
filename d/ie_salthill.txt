@@ -1,0 +1,3 @@
+@ie_salthill|0|0|ie|Salthill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Jameson Court|ap|4||Quincentennial Drive|H91 VKP0||||m|1

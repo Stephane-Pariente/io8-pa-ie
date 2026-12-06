@@ -1,0 +1,14 @@
+@ie_leitrimvillage|53.8|-8.3|ie|Leitrim Village
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Leitrim Marina Hotel|h|3|16|Leitrim Marina|N41 AE86||1gh|1sx||1
+Ballinaboy Lodge|mh||||||1ju|1uk|o
+Lough Allen Hotel|h||||||1yk|1yj|o
+Beirnes of Battlebridge|cp|3||Battlebridge|N41 XV90||||m|1
+Chalet (nom non renseigné)|ch||||||1tw|13j|mo
+Chalet (nom non renseigné)|ch||||||1ja|1r4|mo
+Chalet (nom non renseigné)|ch||||||1iu|1rg|mo
+Chalet (nom non renseigné)|ch||||||1iu|1qr|mo
+Chalet (nom non renseigné)|ch||||||1ii|1r0|mo
+Drumhierny Woodland Hideaway|x|||Drumhierny|N41 T6P6||1j0|1rj|m|1
+Hôtel (nom non renseigné)|h||||||1gi|1sx|mo
+Leitrim Quay|x|||Leitrim Quay|N41 W225||||m|1

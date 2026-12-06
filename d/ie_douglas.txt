@@ -1,0 +1,4 @@
+@ie_douglas|51.7|-8.6|ie|Douglas
+East Village|h|||East Village|||1dd|1a1|o
+River View B&B|mh|||East Douglas Street|||1d3|19q|o
+Travelodge|h||||||1bx|102|o

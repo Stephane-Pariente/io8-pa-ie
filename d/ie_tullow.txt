@@ -1,0 +1,6 @@
+@ie_tullow|0|0|ie|Tullow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mount Wolseley Hotel Spa & Golf Resort|h|4|143|Mountwolseley|R93 C9H0|||||1
+Grove Cottage at The Lodge|x|4||The Lodge, Dublin Road|R93 VW92||||m|1
+The Old Forge Glamping|x|||Munny House, Munny Lower|R93 WF50||||m|1
+Wolseley Manor|x|4||Mount Wolseley Golf & Country Club|R93 N2T4||||m|1

@@ -1,0 +1,4 @@
+@ie_kilmallock|52.3|-8.7|ie|Kilmallock
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Deebert House Hotel|h|3|19|Deebert|V35 KV62||rz|100||1
+Deebert House|mh|3|4|Deebert|V35 PY10||rz|100||1

@@ -1,0 +1,3 @@
+@ie_dromod|0|0|ie|Dromod
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Harbour View Lodge|x|||16 The Waterfront|N41 F752||||m|1

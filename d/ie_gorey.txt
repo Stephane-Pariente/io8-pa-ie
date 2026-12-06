@@ -1,0 +1,16 @@
+@ie_gorey|52.4|-9.1|ie|Gorey
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Amber Springs Hotel & Health Spa|h|4|126|Wexford Road|Y25 FY07|||||1
+Seafield Hotel & Spa Resort|h|4|102|Ballymoney, Seafield|Y25 X2V0||ejb|17m||1
+Ashdown Park Hotel|h|4|79|The Coach Road|Y25 V1D6||25h|lpy||1
+Marlfield House Hotel|h|4|18|Courtown Road|Y25 DK23||22m|lss||1
+The Upton Court Hotel|h|3|17|Kilmuckridge|Y25 F9X7||wm|lr8||1
+Taravie Hotel|h|2|10|Courtown|Y25 DH68||1w5|m5s||1
+Carraig View|mh|4|3|Ballycale|Y25 N2Y6|||||1
+Amber Springs Hotel|h|||Ballycanew Road|||22i|loi|o
+Atlantic and Riverside, Bed and Breakfast|mh||||||ebu|1dg|o
+Carraig View Bed and Breakfast|mh||||||1wc|lo6|o
+Kiltennel House|mh||||||21w|m6r|o
+Seafield Golf & Spa Hotel|h||||||24i|m98|o
+Marlfield House|x|||Courtown Road|Y25 DK23||22m|lss|m|1
+Wells House and Gardens Self Catering|x|||Wells, Ballyedmond|Y25 CF96||||m|1

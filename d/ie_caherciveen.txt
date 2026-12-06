@@ -1,0 +1,11 @@
+@ie_caherciveen|51.5|-10.4|ie|Caherciveen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Ring of Kerry Hotel|h|3|23|Valentia Road, Garranebane|V23 AK85||3ec|19b||1
+Sea Breeze|mh|3|6|Garranearagh|V23 WD62||16a|3x7||1
+Cul Draiochta|mh|4|4|Valentia Road, Garranearagh|V23 D540|||||1
+Iveragh Heights|mh|3|4|Carhan Road|V23 WN47|||||1
+Goldwater Cottages|ch||||||17f|3xq|mo
+Hôtel (nom non renseigné)|h|||Caherciveen, Count Kerry, V23 RR66|||30i|1jn|mo
+Mannix Point Camping and Caravan Park|cp|3||Garranebane|V23 PA07||3ez|179|m|1
+Quinlan & Cooke Boutique Townhouse|x|||3 Main Street|V23 WA46||||m|1
+Sive Budget Accommodation|x|||15 New Market St.|V23 HY91||||m|1

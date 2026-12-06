@@ -1,0 +1,9 @@
+@ie_claremorris|53.6|-9.1|ie|Claremorris
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The McWilliam Park Hotel|h|4|103|Kilcolman Road|F12 D1W3||yt|uk||1
+Dalton Inn Hotel|h|2|16|Dalton Street|F12 V582||xg|s9||1
+The Western Hotel|h|3|12|Dalton Street|F12 C579|||||1
+Valley Lodge|mh|3|5|Facefield|F12 DX74|||||1
+Valley Lodge Farm Hostel|ah|||Facefield|F12 DX74|||||1
+Green Acres|x|3||Ballinlough|F12 XF82||||m|1
+Tigh Mhic|x|4||Bracklagh, Brickens|F12 P5C2||||m|1

@@ -1,0 +1,8 @@
+@ie_bettystown|53.5|-6.4|ie|Bettystown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Village Hotel|h|3|16|Eastham Road|A92 XY19|||||1
+Rannoch|mh|2|5|Coast Road|A92 KW59|||||1
+Neptune Beach Hotel and Leisure Club|h||||||1iw|17i|o
+Reddans of Bettystown|mh||||||1j1|17a|o
+Reddans Bar and B&B|x|||Bettystown|A92 PY6N||||m|1
+The Cottages Ireland|x|5||Seabank, Coast Road|A92 TXE9||||m|1

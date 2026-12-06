@@ -1,0 +1,5 @@
+@ie_clones|54.0|-7.4|ie|Clones
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Creighton Hotel|h|3|14|Fermanagh Street|H23 HH60||1ec|19v||1
+Hilton Park|x||6|Hilton Demesne, Scotshouse|H23 C582||||m|1
+The Olde Inn at Adamsons Bar|x|||Adamson's Bar, Analore Street|H23 TY32||||m|1

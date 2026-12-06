@@ -1,0 +1,17 @@
+@ie_glenbeigh|51.9|-10.1|ie|Glenbeigh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Towers Hotel|h||28|Kilnabrack Upper|V93 K72C||17d|18e||1
+The Glenbeigh Hotel|h||11|Curraheen|V93 K0W9|||||1
+The Falcon Hotel|h||10|Gowlane|V93 CY9A|||||1
+Mountain View Bed & Breakfast|mh|3|3|Drom West|V93 Y298|||||1
+Emir View House|mh||||||170|17g|o
+Liosderrig House B&B|mh||||||17i|18n|o
+Rossbeigh Beach House|mh||||||16i|yl|o
+Sleepy Camel|mh||||||17k|18v|o
+The Lane B&B|mh||||||18x|16z|o
+The Olde Glenbeigh Hotel|h||||||17z|1af|o
+Village House|mh||||||17j|18r|o
+White Stone Cottage (An Cloch Bán)|mh||||||1hk|1gd|o
+Castle View House|x|4||Kilnabrack Upper|V93 H5W9||||m|1
+Glen Ross Caravan and Camping Park|cp|4||Kilnabrack Lower|V93 HF64||||m|1
+Seabreak|x|4||Dooks Strand|V93 EF96||||m|1

@@ -1,0 +1,3 @@
+@ie_doonnagore|0|0|ie|Doonnagore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Russells Cottage|x|||Russells Cottage|V95 PD00||||m|1

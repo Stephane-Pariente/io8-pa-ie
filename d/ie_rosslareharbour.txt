@@ -1,0 +1,8 @@
+@ie_rosslareharbour|52.1|-6.5|ie|Rosslare Harbour
+Clifford House|mh|||Saint Martin's Road|||156|1aq|o
+Ferryport House B&B|mh||||||15f|17i|o
+Hotel Rosslare|h|||Saint Martin's Road|||15n|19e|o
+Rosslare Port Lodge|mh||||||154|17e|o
+Saint Martin's Guest Accomodation|mh|||Saint Martin's Road|||15l|182|o
+The Dock Boutique Hotel|h||||||15w|17v|o
+Tuscar House by the Sea|mh|||Saint Martin's Road|||15o|18y|o

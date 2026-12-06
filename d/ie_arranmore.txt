@@ -1,0 +1,7 @@
+@ie_arranmore|0|0|ie|Arranmore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glen Hotel|h||10|Leabgarrow|F92 HD99|||||1
+Muldowney's B&B|mh|4|4|Baile Ard|F92 X207|||||1
+Arranmore Campervan Site|x|||An Chultúrlann, Fallagowan|F92 X757||||m|1
+Arranmore Glamping|x|4||Upper Illion|F92 X207||||m|1
+Arranmore Holiday Village|x|3||Arainn Mhor|F92 TR24||||m|1

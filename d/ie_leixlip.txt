@@ -1,0 +1,9 @@
+@ie_leixlip|53.2|-6.6|ie|Leixlip
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Springfield Hotel|h|4|58|Dublin Road|W23 W280||18j|xf||1
+Court Yard Hotel|h|4|40|Main Street|W23 E9T1|||||1
+Leixlip Manor and Gardens|h|3|27|Saint Catherine's Park|W23 ADF4||1a3|xe||1
+River Forest Hotel|h|2|10|River Forest|W23 EP82||1bj|ve||1
+Ryeview|mh||6|Captain's Hill 29|||1ap|v4|o
+Beckett's|h||||||188|wp|o
+Alensgrove Cottages|x|||Allensgrove, Celbridge Road|W23 DD83||||m|1

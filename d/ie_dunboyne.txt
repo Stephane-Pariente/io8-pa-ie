@@ -1,0 +1,5 @@
+@ie_dunboyne|53.3|-6.6|ie|Dunboyne
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Dunboyne Castle Hotel and Spa|h|4|145|Maynooth Road|A86 PW63||wg|y1||1
+Marian House|mh||||||x3|y2|o
+Appartement touristique (nom non renseigné)|ap|||Woodview Heights 42|||vk|100|mo

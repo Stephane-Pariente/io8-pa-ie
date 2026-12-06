@@ -1,0 +1,16 @@
+@ie_bray|52.9|-6.4|ie|Bray
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Royal Hotel and Merrill Leisure Centre|h|3|134|Main Street|A98 F8D3|||||1
+The Wilton Hotel|h|3|103|Southern Cross Road|A98 F224||27n|2bd||1
+Esplanade Hotel|h|3|95|Strand Road|A98 A2T3|||||1
+The Martello Hotel|h|2|30|47 Strand Road|A98 P7X4||2bw|2bt||1
+The Strand Hotel|h|2|10|73 Strand Road|A98 PD00||2ay|2cj||1
+Hillview|mh|3|4|Windgates, Rathdown Upper|A98 W291|||||1
+Oakville Lodge|mh|3|4|Vevay Road|A98 K184|||||1
+Lough Dan House B&B|mh||||A98 CX45||1ad|ut|o
+Lus Mór B&B|ah||||||1ga|1aq|o
+Pat's B&B|mh|||Sidmonton Gardens 45|||2b3|2aj|o
+Maison d'hôtes (nom non renseigné)|mh|||Herbert Road|||29k|239|mo
+Roundwood Caravan and Camping Park|cp|4||Ashtown, Roundwood|A98 W3R8||1aw|1dj|m|1
+The Martello Apartments|x|||Strand Road|A98 P7X4||2bw|2bt|m|1
+Wicklow Way Camping|x|||Oldbridge, Roundwood|A98 K702||165|xy|m|1

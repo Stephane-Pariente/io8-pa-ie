@@ -1,0 +1,7 @@
+@ie_curry|53.9|-9.0|ie|Curry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Yeats County Inn Hotel|h|2|10|Yeats County Inn|F91 VY45||sp|1rj||1
+Cawley's Hotel|h||||||16s|23l|o
+Eden Villa|mh||||||16c|1yp|o
+Pine Grove|mh||||||16c|1yl|o
+Bed in Barn|ch||||||1kc|12k|mo

@@ -1,0 +1,16 @@
+@ie_dublin9|53.2|-6.4|ie|Dublin 9
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Holiday Inn Express Dublin Airport|h|3|214|Northwood, Santry|D09 RY17|||||1
+Crowne Plaza Dublin Airport|h|4|209|Northwood Avenue|D09 X9X2|||||1
+Bonnington Hotel|h|4|202|Swords Road, Drumcondra|D09 C7F8||1db|16s||1
+Dublin Skylon Hotel|h|4|126|27 Upper Drumcondra Road, Drumcondra|D09 V1Y2||1bz|14p||1
+Travelodge Dublin Airport Ballymun|h|3|125|Shangan Road, Ballymun|D09 W8H7|||||1
+Metro Hotel Dublin Airport|h|4|92|Ballymun Road|D09 H5C9|||||1
+Egans House|mh|3|23|7/9 Iona Park, Glasnevin|D09 E5XH|||||1
+Maples House Hotel|h|3|22|79-81 Iona Road, Glasnevin|D09 ND70||1a7|11f||1
+Annandale House|mh|3|4|84 Grace Park Road, Drumcondra|D09 T2P6||1cr|17v||1
+Almanii B&B|mh|3|3|217 Swords Road, Whitehall|D09 V6W4|||||1
+Cashel Lodge|mh|3|3|262 Collins Avenue, Whitehall|D09 K1C5||1ds|1ai||1
+Baldara|mh|||Drumcondra Road Upper 126|||1c1|155|o
+Flyover B&B|mh|||Swords Road 223|||1g5|172|o
+Willow House B&B|mh|||Drumcondra Road Upper 130|||1c3|157|o

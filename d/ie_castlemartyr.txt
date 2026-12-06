@@ -1,0 +1,6 @@
+@ie_castlemartyr|51.8|-8.2|ie|Castlemartyr
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castlemartyr Resort|h|5|110|Castlemartyr Resort|P25 X300||uq|11u||1
+Sundown House|mh|3|6|Kilmountain|P25 H283|||||1
+Castlemartyr Holiday Lodges & Mews|x|4||Castlemartyr Resort|P25 X300||||m|1
+The Orchard Residences At Castlemartyr Resort|x|4||Castlemartyr Resort|P25 X300||||m|1

@@ -1,0 +1,6 @@
+@ie_lucan|53.2|-6.6|ie|Lucan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lucan Spa Hotel|h|3|71|Leixlip Road|K78 X3H3|||||1
+Finnstown Castle Hotel|h||||||12u|12i|o
+Lucan Country Hotel|h||||||17d|11h|o
+Willo's B&B|mh|||Leixlip Road 6|K78 X527||17c|156|o

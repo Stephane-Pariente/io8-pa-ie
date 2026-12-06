@@ -1,0 +1,6 @@
+@ie_clareisland|53.6|-10.1|ie|Clare Island
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cois Abhainn|mh|3|4|Toremore|F28 PP93|||||1
+Granuaile House|mh|3|4|The Quay|F28 TV24||1jj|151||1
+Bay View House|x|||Capnagower|F28 XY60||||m|1
+Clare Island Lighthouse|x|||Ballytoohy More|F28 X073||||m|1

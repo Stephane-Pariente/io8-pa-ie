@@ -1,0 +1,12 @@
+@ie_ardmore|51.8|-7.9|ie|Ardmore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cliff House Hotel|h|5|39|Cliff Road|P36 DK38||15a|1fh||1
+Round Tower Hotel|h|3|10|College Road|P36 PD61||15t|1c1||1
+Newtown Farm Country House|mh|4|6|Newtown, Grange|P36 AW95|||||1
+Ardmore Glamping|ch||||||1ax|11w|mo
+Ardmore Glamping Pods|x|||Ballykilmurry|P36 RH66||||m|1
+Beach Caravan Park|ch||||||18l|1eh|mo
+Beachfront Rental|ch||||P36 PD71||168|1d1|mo
+Brownes Holiday Park|ch||||||16z|1d8|mo
+Curragh Caravan Park|ch||||||190|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15v|1cq|mo

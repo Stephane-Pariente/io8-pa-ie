@@ -1,0 +1,3 @@
+@ie_moycullen|0|0|ie|Moycullen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Wildlands|x|||Wildlands, Ballyquirke|H91 WYV2||||m|1

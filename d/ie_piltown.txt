@@ -1,0 +1,3 @@
+@ie_piltown|0|0|ie|Piltown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tybroughney Castle|x|||Tybroughney|E32 NV32||||m|1

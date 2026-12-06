@@ -1,0 +1,3 @@
+@ie_mastergeehy|0|0|ie|Mastergeehy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Brú na Dromoda|ah|||Ionad Pobail Na Dromoda, Killeenleagh|V23 RK10|||||1

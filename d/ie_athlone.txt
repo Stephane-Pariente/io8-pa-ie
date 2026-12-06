@@ -1,0 +1,34 @@
+@ie_athlone|53.2|-8.2|ie|Athlone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hodson Bay Hotel|h|4|176|Hodson Bay Hotel, Hodson Bay|N37 XR82||22i|1mq||1
+Sheraton Athlone Hotel|h|4|167|Gleeson Street|N37 D953||1q5|21j||1
+Radisson Blu Hotel Athlone|h|4|128|Northgate Street|N37 A8X9|||||1
+Creggan Court Hotel|h|3|71|Dublin Road|N37 YW25||1mg|2d0||1
+Glasson Lakehouse|h|4|69|Glasson, Killinure|N37 HX45|||||1
+Athlone Springs Hotel|h|4|68|Monksland|N37 F9T3||1pm|1kf||1
+The Prince Rooms|h||46|Church Street|N37 T2P0|||||1
+Shamrock Lodge Hotel|h|3|40|Clonown Road|N37 CK73||1pe|1xe||1
+Wineport Lodge|h|4|34|Glasson|N37 R2D7||21j|2fe||1
+Shelmalier House|mh|4|7|Cartrontroy|N37 Y1X9||1pv|29z|o
+Riverview House|mh|4|4|Summerhill, Old Galway Road|N37 Y076|||||1
+Bastion B&B|mh|||Bastion Street 2|||1ps|1z8|o
+Castledaly Manor|mh||||N37 TR68||1dj|32o|o
+Clonmacnoise B&B|mh||||||y1|1r7|o
+Grand Hotel|h||||||1i9|3pl|o
+Mahon House|mh||||||v7|1ja|o
+Prince Of Wales|h||||||1q7|20n|o
+Radisson Blu|h||||||1qf|1zu|o
+Roncalli B&B|mh||||N37 V6W9||1qy|20v|o
+Shannonside House Bed & Breakfast|mh|||St. Paul's Terrace|N37 HF67||1po|1wv|o
+Shines Guest Accommodation|mh||||||1q1|1rr|o
+Villa St. John B&B|mh||||||1qx|1uo|o
+Village B&B|mh||||||1q6|3ci|o
+White Hill B&B|mh||||||1nf|3bs|o
+Appartement touristique (nom non renseigné)|ap||||||1da|33b|mo
+Arch House B&B and Apartments|x|||Sean Costello Street|N37 H348||||m|1
+Ballycumber House|x|||Doon, Ballinahown|N37 XN97||||m|1
+Full Circle|x|||Wineport, Ballykeeran|N37 R2D7||||m|1
+Home Inn|x|||The Crescent|N37 WV50||1qr|21n|m|1
+Hôtel (nom non renseigné)|h||||||24l|2b8|mo
+Lough Ree (East) Caravan & Camping|x|||Ballykeeran|N37 TX45||1x2|2dq|m|1
+The Grove House|x|||Old Galway Road, Baylough|N37 X3E7||||m|1

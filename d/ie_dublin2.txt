@@ -1,0 +1,74 @@
+@ie_dublin2|53.2|-6.4|ie|Dublin 2
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Travelodge Plus Dublin City Centre|h||393|44 Townsend Street|D02 DY01|||||1
+Clayton Hotel Cardiff Lane|h|4|304|Sir John Rogerson's Quay, 10-12 Cardiff Lane|D02 YT21||14e|184||1
+Hilton Dublin|h|4|300|Charlemont Place|D02 A893||10g|132||1
+Marlin Hotel Dublin|h||300|11 Bow Lane East, Stephen's Green|D02 YE24|||||1
+The Shelbourne|h|5|265|27 Saint Stephen's Green|D02 H529||12n|143||1
+The Trinity City Hotel|h|4|262|Pearse Street|D02 FW96||14d|14g||1
+Camden Court Hotel|h|4|251|25-32 Camden Street Upper|D02 W086||111|11k||1
+Staycity Aparthotels Dublin City Quay|h||202|33/34 Moss Street|D02 F638||14p|155||1
+The Westbury Hotel|h|5|201|Balfe Street|D02 CH66||13a|12h||1
+Clayton Hotel Charlemont|h|4|192|Charlemont Street, Saint Kevin's|D02 H9C1||10a|12h||1
+Conrad Dublin|h|5|192|Earlsfort Terrace|D02 V562||11i|13o||1
+The College Green Hotel Dublin, Autograph Collection|h|5|191|35-39 Westmoreland Street, Westmoreland Street|D02 HR67|||||1
+Anantara The Marker Dublin Hotel|h|5|187|Grand Canal Square, Docklands|D02 CK38|||||1
+Iveagh Garden Hotel|h|4|175|72/74 Harcourt St|D02 Y282|||||1
+The Morgan Hotel|h|4|168|10 Fleet Street, Temple Bar|D02 AT86||14i|12n||1
+Staycity Aparthotels Dublin Mark Street|h||142|12-17 Mark Street|D02 EP98||14b|157||1
+The Merrion|h|5|142|21-24 Merrion Street Upper|D02 KF79||12h|14w||1
+Fitzwilliam Hotel|h|5|139|127/128 Saint Stephen's Green|D02 HE18||12q|12h||1
+Temple Bar Hotel|h|4|136|13-17 Fleet Street|D02 WD51||14j|12t||1
+The Hoxton|h||129|1-5 Exchequer Street|D02 E044|||||1
+The Grafton Hotel|h|4|128|31/32 Stephens Street Lower|D02 WV05||13i|11n||1
+Maldron Hotel Pearse Street|h|4|123|99-107 Pearse Street|D02 RK37||13u|17h||1
+The Davenport|h|4|115|Merrion Street Lower|D02 DX57||13c|15q||1
+Premier Inn Dublin City Centre (Gloucester Street)|h|3|113|29 Gloucester Street South, Dublin Docklands|D02 WC98|||||1
+The Mercantile Hotel|h|3|105|28 Dame Street, 28 Dame Street|D02 ND77||141|11t||1
+The Alex|h|4|103|41-47 Fenian Street|D02 H678|||||1
+Brooks Hotel|h|4|101|59-62 Drury Street|D02 TV06||13b|11w||1
+Temple Bar Inn|h|3|101|40-47 Fleet Street|D02 NX25||14h|12z||1
+Blooms Hotel|h|3|100|3-6 Anglesea Street|D02 FK84||147|12a||1
+The Fleet|h|4|100|19/20 Fleet Street|D02 WP97|||||1
+The Green|h|4|99|1-5 Harcourt Street|D02 WR80|||||1
+Premier Inn Dublin City Centre (Temple Bar)|h|3|97|51 Stephen Street Lower|DO2 N7Y3|||||1
+The Mont|h|4|96|1-4 Merrion Street Lower|D02 H525||13c|15h||1
+Keavan's Port|h||89|1 Camden Street Upper|D02 TC61|||||1
+Paramount Hotel|h|3|70|27-30 Parliament Street|D02 DP90||147|10q||1
+Harcourt Hotel|h|3|68|60 Harcourt Street|D02 P902||11d|124||1
+Buswells Hotel|h|3|67|23/27 Molesworth Street|D02 CT80|||||1
+Stauntons on the Green|h|3|53|82-84 Saint Stephen's Green|D02 HD86||11y|12y||1
+Garner Hotel Dublin Temple Bar|h||51|Dame Lane|D02 CK27|||||1
+Drury Court Hotel|h|3|42|28-30 Stephen Street Lower|D02 XY61||138|11n||1
+Arthaus Hotel|h|4|41|Mercer Street Lower|D02 TW61|||||1
+Russell Court Hotel|h|3|39|21-25 Harcourt Street|D02 YF24||11s|11w||1
+Camden Street Hotel|h||38|84-87 Camden Street Lower|D02 DH36||11t|11d||1
+Jackson Court Hotel|h|2|36|29/30 Harcourt Street|D02 XV58||11m|11v||1
+Harrington Hall|mh|4|29|69/70 Harcourt Street|D02 HP46||11i|123||1
+Temple Bar Townhouse|h||29|23-24 Eustace Street, Temple Bar|D02 YP77|||||1
+Dublin Citi Hotel|h|2|27|46-49 Dame Street|D02 X466||144|11x||1
+Portobello Hotel|h|2|26|33 Richmond Street South|D02 CF40||107|11u||1
+Fitzsimons Hotel|h|3|22|21/22 Wellington Quay, Temple Bar|D02 YK79||14g|11f||1
+Number 31|mh|4|22|31 Leeson Close|D02 CP70|||||1
+Trinity Townhouse Hotel|h||20|29 South Frederick Street|D02 XD71||13h|13v||1
+House Dublin|h|2|16|26/27 Leeson Street Lower|D02 V306|||||1
+Kellys Hotel|h|3|16|36 South Great George's Street|D02 T328|||||1
+Kilronan Guesthouse|mh|3|15|70 Adelaide Road|D02 H316||10x|130||1
+Fitzwilliam Townhouse|mh|3|13|41 Fitzwilliam Street Upper|D02 PW71||11y|15y||1
+Abigails Hostel|ah|||7-9 Aston Quay|D02 DX56|||||1
+Oliver St John Gogartys|ah|||18-21 Anglesea Street, Temple Bar|D02 RX38|||||1
+The Dawson Hostel|ah|||35 Dawson Street|D02 CR29|||||1
+Grafton Street Studios|ap|||70 Grafton Street, Dublin|D02 XN23||||m|1
+Harcourt 65|x|||65 Harcourt Street|D02 P902||||m|1
+Maldron Pearse Street Apartments|x|||98 -107 Pearse Street|D02 RK37||13u|17h|m|1
+Merrion Mews - Irish Landmark Trust|x|||63 Fitzwilliam Lane|D02 RY67||||m|1
+Molesworth Court Suites|ap|4||School House Lane East|D02 HY39||||m|1
+O'Neills Victorian Pub and Townhouse|x|||36/37 Pearse Street|D02 VX62||||m|1
+O'Regan's|x|||26 South Great George's Street|D02 A395||||m|1
+Temple Bar Lane|x|||19 Temple Lane South, Temple Bar|D02 Y223||14b|11q|m|1
+The Dean|x|||33 Harcourt Street|D02 WC81||11k|11w|m|1
+The Leinster|x|||7/8 Mount Street Lower|D02 WK33||||m|1
+The Wilder|x|||22 Adelaide Road|D02 ET61||||m|1
+Trinity College Dublin Campus Accommodation|x|||Trinity College Dublin, College Green|D02 K202||||m|1
+Trinity Townhouse|x|||12 Frederick Street South|D02 DX82||13h|13v|m|1
+Wren Urban Nest|x|||St. Andrews Lane|D02 P9K0||||m|1

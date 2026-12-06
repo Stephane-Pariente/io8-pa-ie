@@ -1,0 +1,89 @@
+@ie_kinsale|51.5|-9.3|ie|Kinsale
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Trident Hotel Kinsale|h|4|76|World's End|P17 NT38|||||1
+Actons Hotel|h|4|72|Pier Road|P17 PX80||1kh|60i||1
+Kinsale Hotel & Spa|h|4|70|Rathmore Road|P17 F542|||||1
+Perryville House|mh|4|35|Long Quay|P17 RK16||1l6|60g||1
+Tierney's Guesthouse|mh||31|Main Street 70|P17 PN28||1l3|5zl|o
+Friar's Lodge|mh|4|18|5 Friars Street|P17 VP77||1lj|5yt||1
+The Old Bank Townhouse|mh|4|17|11 Pearse Street|P17 K722|||||1
+Blue Haven Hotel|h|3|16|3/4 Pearse Street|P17 NA72||1lb|5zw||1
+Blindgate House|mh|4|11|Blind Gate|P17 PX61||1kk|5z6||1
+Lemon Leaf|mh||10|Main Street 70|P17 PN28||1l3|5zl|o
+The White House|mh|3|10|2 Pearse Street|P17 Y504||1le|5zr||1
+The White Lady Hotel|h|2|10|Lower O'Connell Street|P17 X665||1jy|60r||1
+Long Quay House|mh||8|Long Quay|||1l6|60d|o
+The Olde Bakery|mh||6|Lower O'Connell Street 56|||1k6|60j|o
+Rivermount House|mh|5|5|Barrell's Cross, Knocknabinny|P17 W728||1gc|5oo||1
+Desmond House|mh|4|4|42 Cork Street|P17 PW22||1lh|5zb||1
+Leona’s on Market Street|mh||4|Market Street 9|||1l8|5zl|o
+Seafield Farmhouse|mh|3|4|Glanavaud, Kilbrittain|P72 XR76||17s|4wv||1
+Waterside Bed & Breakfast|mh||4||||1i8|5y4|o
+Amarach Bed & Breakfast|mh||||||1ll|601|o
+Ashgrove|mh|||Bandon Road|||1lo|5y5|o
+Atlantic Sunset|mh||||||dkn|1hf|o
+Belfry Kinsale Holiday Homes|mh|||Carmel Avenue|||1lq|5ze|o
+Captain's Quarters|mh|||Denis Quay 5|||1k7|60o|o
+Cashelmara Lodge Bed and Breakfast|mh||||||dl3|1hj|o
+Cloisters Bed & Breakfast|mh|||Friars Street|||1lh|5z4|o
+Danabel B&B|mh|||Featherbed Lane|||1lk|60p|o
+Garda House|mh|||Cork Street 6|P17 X954||1lf|5z9|o
+Golden Gate House B&B|mh|||Barrack Street|||1m7|605|o
+Greenmount House|mh|||Kilcaw|||1lx|66q|o
+Harbour Hill Farm B&B|mh|||Knockduff|||1ki|6bq|o
+Harbour View B&B|mh||||||1lm|67q|o
+Insiara Bed and Breakfast|mh||||||2bq|68u|o
+Jim Edwards|mh|||Market Quay|P17 H590||1l6|5zv|o
+Jo's Cafe & Rooms|mh|||Main Street 55|||1ky|5zv|o
+Kilcaw House|mh||||P17 F850||1mb|663|o
+Landfall House Bed & Breakfast|mh|||Cappagh|||1ld|5va|o
+Marian Lodge|mh||||||dkp|1iv|o
+Pier House B&B|mh|||Pier Road|P17 E797||1kx|602|o
+Rose Villa Bed and Breakfast|mh||||||dks|1hk|o
+Rusheen Bay House Bed and Breakfast|mh||||||dkv|1hk|o
+San Antonio B&B|mh|||Friars Street 1|||1li|5z8|o
+Sea Breeze Lodge Bed and Breakfast|mh||||||dkt|1hk|o
+Sea Gull House B&B|mh|||Cork Street|||1lj|5zc|o
+Seashore Lodge Bed and Breakfast|mh||||||dl2|1hi|o
+Sunrise B&B|mh|||Kilcawha|||1me|66w|o
+The Anchorage Bed & Breakfast|mh|||The Glen|||1lp|5zw|o
+The Dockhouse|mh|||Worlds End|||1jb|616|o
+The Gallery B&B|mh|||The Glen|||1ll|5zy|o
+The K Kinsale|mh|||The Rock|||1lu|5yo|o
+The Loft|mh|||Hayden's Lane|||1l5|5zp|o
+The Old Bank House|mh|||Pearse Street 10|||1l7|606|o
+The Old Dispensary|mh|||Lower O'Connell Street|P17 XK81||1kh|608|o
+The Old Presbytery|mh|||Cork Street 43|||1lh|5zb|o
+Trident Hotel|h|||Pier Road|P17 NT38||1js|616|o
+Walton Court|mh||||||1jr|6nb|o
+Walyunga Bed & Breakfast|mh||||||1e2|5vv|o
+Woodlands B&B|mh|||Bandon Road|||1m9|5wr|o
+Zunera Lodge|mh|||Pier Road|||1kl|60d|o
+1 Ardkilly Ridge|x|||1 Ardkilly Ridge, Sandy Cove|P17 CK20||||m|1
+Ballywilliam House|x|||Tisaxon, Ballywilliam|P17 NH50||||m|1
+Bluefield Houseboat|ap|||Castlepark Marina|P17 NT41||||m|1
+Chalet (nom non renseigné)|ch||||||13o|5lm|mo
+Chalet (nom non renseigné)|ch||||||132|5rr|mo
+Chalet (nom non renseigné)|ch||||||1jx|6nw|mo
+Clover Cottage|x|||Clover Cottage, Cappagh|P17 YY94||||m|1
+Copper Beech Farm Holiday Cottages|ch||||||24i|5wd|mo
+Four Winds|x|||Knocknabinny, Barrels Cross|P17 XF20||dko|1hw|m|1
+Garrettstown House Holiday Park|cp|4||Garrettstown House, Garrettstown|P17 NP66||16o|5g6|m|1
+Kinsale Holiday Village|x|3||Glanbeg|P17 EX02||||m|1
+Lemon Leaf Townhouse|x|||70 Main Street|P17 PN28||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1vl|68d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ln|67r|mo
+Marina View|x|||Ringrone|P17 FY94||||m|1
+Ocean View House|x|||Crohane, Old Court Cross|P17 T990||||m|1
+Old Presbytery Luxury Accommodation|x|||The Old Presbytery, 43 Cork Street|P17 AE80||||m|1
+Oysterhaven Holiday Cottages|ch||||||1jx|6nu|mo
+River View|x|||Knocknabinny|P17 XF20||||m|1
+The Dockhouse Kinsale|x|||The Dockhouse, Pier Road|P17 Y920||||m|1
+The Giles Norman Townhouse|x|||45 Main St|P17 K651||||m|1
+The Glen House|x|||The Glen House, The Glen|P17 X078||||m|1
+The Glen Quarter|x|||The Glen Quarter, The Glen|P17 RF83||1lk|5zx|m|1
+The Glen Quarter Coach House|x|||The Glen|P17 DE00||||m|1
+The Old Bakery Apartments|ap|||Cork Street|||1lf|5za|mo
+The Secret Garden|ap|||Long Quay|P17 RK16||1l7|60j|mo
+The Town House|x|||62 Shearwater, Lower O Connell Street|P17 TY79||||m|1
+Valley-View|x|||Coolvallanane Beg|P17 TF43||1pm|5vh|m|1

@@ -1,0 +1,4 @@
+@ie_cloughjordan|52.8|-8.2|ie|Cloughjordan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cloughjordan House & Cookery School|mh|||Step Road|E53 VX97||14b|19i|o
+Cloughjordan House|x|||Step Road|E53 VX97||||m|1

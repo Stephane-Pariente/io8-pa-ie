@@ -1,0 +1,3 @@
+@ie_ovens|0|0|ie|Ovens
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Farren Lee Holiday Cottages|x|4||Lee Valley Golf and Country Club, Clashanure|P31 W082||||m|1

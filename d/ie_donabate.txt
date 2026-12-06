@@ -1,0 +1,6 @@
+@ie_donabate|53.3|-6.3|ie|Donabate
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Shoreline Hotel|h|3|35|Donabate On The Beach, Balcarrick|K36 V064||1dq|1fc||1
+Castle Lodge B&B|mh||||||143|14m|o
+Grand Hotel|h||||||15w|16e|o
+White Sands Hotel|h||||||11j|1cu|o

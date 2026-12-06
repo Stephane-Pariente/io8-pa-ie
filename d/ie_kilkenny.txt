@@ -1,0 +1,72 @@
+@ie_kilkenny|52.5|-7.5|ie|Kilkenny
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lyrath Estate|h|5|141|Paulstown Road|R95 F685||158|2cc||1
+Hotel Kilkenny|h|4|138|Callan Road|R95 XD74|||||1
+Kilkenny River Court Hotel|h|4|133|The Bridge, John Street|R95 Y104||165|1xo||1
+Newpark Hotel|h|4|132|Castlecomer Road|R95 KP63||19s|1xv||1
+Springhill Hotel Kilkenny|h|3|132|Waterford Road|R95 NX32|||||1
+Kilkenny Ormonde Hotel|h|4|118|Ormonde Street|R95 Y5CX||15k|1wk||1
+Pembroke Hotel|h|4|84|11 Patrick Street|R95 E40W||15j|1x5||1
+The Hoban Hotel Kilkenny|h|4|80|Ring Road, Springhill|R95 XV2D|||||1
+Kilford Arms Hotel|h|3|66|John Street|R95 YND8||16w|1y0||1
+Kilkenny Hibernian Hotel|h|4|46|1 Ormonde Street|R95 WTK3|||||1
+Club House Hotel|h|3|40|Patrick Street|R95 DX76|||||1
+Langton House|h|4|34|68/69 John Street Lower|R95 A597||16j|1xy||1
+Kilkenny House Hotel|h|3|32|Freshford Road|R95 EC89|||||1
+Butler House & Garden|mh|4|17|16 Patrick Street|R95 YY43|||||1
+Zuni Restaurant and Boutique Hotel|h|3|13|26 Patrick Street|R95 A897|||||1
+Fanad House|mh|3|12|Castle Road|R95 YF98|||||1
+Glendine Inn|mh|2|10|Castlecomer Road|R95 VY92||1af|1wo||1
+Laragh House|mh|4|7|Smithsland North, Waterford Road|R95 XH99|||||1
+Avila|mh|3|4|Freshford Road|R95 HW70|||||1
+Carraig Rua|mh|3|4|Dublin Road|R95 EPD1|||||1
+Celtic House|mh|3|4|18 Michael Street|R95 TK85||16z|1xh||1
+Mena House|mh|3|4|Castlecomer Road|R95 DD35|||||1
+Newlands Lodge|mh|4|4|Newlands|R95 TD8C|||||1
+Abbey Lodge|mh|||Water Barrack|||16z|1u8|o
+Ard Alainn B&B|mh||||||1hc|1l8|o
+Berkeley House|mh|||Patrick Street 5|||15o|1x0|o
+Breagagh View B&B|mh||||||12n|1vc|o
+Bregagh House|mh||||||176|1vl|o
+Butler Court|h|||Patrick Street|||15g|1x7|o
+Butler House|h|||Patrick Street|||15d|1x7|o
+Carriglea B&B|mh|||Archers Avenue 1|||152|1yt|o
+Castle Inn|mh||||||166|1x8|o
+Castle Lodge|mh||||||144|20m|o
+Chaplin's|mh||||||1aa|1ww|o
+Daly's B&B|mh|||John Street Lower|||16c|1xo|o
+Egan's B&B|mh||||||16y|1yc|o
+Imperial|mh|||Rose Inn Street 10|||161|1x2|o
+J.B. Burke's|mh|||John Street Upper 42-43|R95 C2WK||16z|1yf|o
+John St. House|mh|||John Street Upper 49|||16w|1ya|o
+Kenmur House|mh|||45|||15p|1tr|o
+Kilkenny City Hostel|mh||||||16q|1y3|o
+Killarney House B&B|mh||||||18y|1uk|o
+Lanigan's|ah|||Saint Mary's Lane|||165|1x2|o
+Launard House B&B|mh||||||12q|1v6|o
+Leggetsrath B&B|mh||||||15v|23z|o
+Moate Farm B&B|mh||||||1ry|vh|o
+No. 5|mh||||R95 P77E||163|1x4|o
+O'Keeffe's|mh|||John Street Lower 13|||16g|1xq|o
+Rock Bar B&B|mh||||||1k0|1ip|o
+Rodini B&B|mh|||Waterford Road|||12i|1xo|o
+San Antonio|mh||||||19e|1x4|o
+Springhill Court Conference Leisure & Spa Hotel|h|||Waterford Road|||10s|1x4|o
+The Clubhouse Hotel|h|||Patrick Street 22-23|R95 DX76||15i|1wy|o
+The Hoban Hotel|h|||Kilkenny Ring Road|R95 XV2D||11i|1xu|o
+The Laurels B&B|mh||||||147|1ug|o
+The Loft on John Street|mh|||John Street Lower|||16j|1xq|o
+The Nore River House|mh||||||18z|1x9|o
+The Parliament Inn|mh|||Parliament Street 13|||16t|1w7|o
+The Rafter's|mh||||||15y|1wi|o
+The Rise B&B|mh||||||1f5|1vy|o
+Troysgate House|mh||||||17x|1vl|o
+Zuni|h|||Patrick Street 26|R95 A897||15k|1ww|o
+Longbowe|x|4||Archersgrove, Bennettsbridge Road|R95 E8P6||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||16p|1xc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Noremount 1|||13r|20k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15x|1wr|mo
+Maison d'hôtes (nom non renseigné)|mh||||||17t|1w3|mo
+The Tholsel Bar & Townhouse|x|||8 High Street|R95 TC67||||m|1
+Tree Grove Caravan and Camping Park|cp|3||Danville House, New Ross Road|R95 K642||12x|22u|m|1
+Wallslough Village|ch||||||vx|28t|mo

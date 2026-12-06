@@ -1,0 +1,5 @@
+@ie_dublin24|53.1|-6.5|ie|Dublin 24
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Plaza Hotel|h|4|122|Belgard Road, Tallaght|D24 X2FC|||||1
+Maldron Hotel Tallaght|h|3|119|Whitestown Way, Tallaght|D24 XC9W||1f4|yi||1
+Glashaus Hotel|h|3|48|Belgard Square West, Tallaght|D24 AT84||1g7|yy||1

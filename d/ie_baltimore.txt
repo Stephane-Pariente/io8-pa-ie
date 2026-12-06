@@ -1,0 +1,15 @@
+@ie_baltimore|51.3|-9.5|ie|Baltimore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Casey's of Baltimore Hotel|h|3|14|Church Strand|P81 YW66||1fb|128||1
+The Waterfront Hotel|h|3|13|The Square|P81 WR15|||||1
+Channel View|mh|3|5|Ballylinchy|P81 YN12||1fb|13p||1
+Rathmore House|mh|3|5|Rathmore|P81 TD34|||||1
+Beacon Shore Guesthouse|mh||||||1ex|za|o
+Casey's Townhouses|mh||||||1em|101|o
+The Stone House|mh|||Lifeboat Road|P81 VP77||1fb|10d|o
+Caseys of Baltimore Lodge|x|||Church Strand|P81 YW66||||m|1
+Inish Beg Estate|x|4||Inish Beg Estate|P81 CX60||||m|1
+Number 4 Castle End|x|4||4 Castle End|P81 FF90||||m|1
+Otterly's Retreat|ap||||||1vc|vw|mo
+Rolfs Holiday Cottages|x|3||Rolfs Country House, Baltimore Hilll|P81 NW27||||m|1
+Sherkin Northshore|x|||Sherkin Island|P81 XY47||||m|1

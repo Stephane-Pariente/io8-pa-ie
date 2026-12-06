@@ -1,0 +1,5 @@
+@ie_lissarda|51.7|-9.0|ie|Lissarda
+Cannaway House|mh||||||1e1|107|o
+Lissarda Manor|mh||||||1a5|u2|o
+O'Callaghan Bed and Breakfast|mh||||||1m8|1mt|o
+Warrensgrove Estate|ap||||P14 RH74||18s|18t|mo

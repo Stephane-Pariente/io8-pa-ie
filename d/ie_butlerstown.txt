@@ -1,0 +1,4 @@
+@ie_butlerstown|54.1|-7.1|ie|Butlerstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Coach House|mh|3|7|Butlerstown Castle, Castle Road|X91 HH58|||||1
+Ashleigh|mh|4|6|Holy Cross|X91 H319||14z|115||1

@@ -1,0 +1,3 @@
+@ie_newbawn|0|0|ie|Newbawn
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Horse and Hound Inn Hotel|h|3|24|Ballinaboola|Y35 TW08|||||1

@@ -1,0 +1,4 @@
+@ie_tarmonbarry|0|0|ie|Tarmonbarry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Keenan's of Tarmonbarry|h|4|13|Main Street, Ballytoohey|N39 W968|||||1
+The Apartment|x|||Ballytoohey|N39 CP28||||m|1

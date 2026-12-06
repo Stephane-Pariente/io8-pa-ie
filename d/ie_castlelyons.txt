@@ -1,0 +1,6 @@
+@ie_castlelyons|51.9|-8.4|ie|Castlelyons
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bluebell B&B|mh||||||181|12a|o
+Grand Hotel|h||||||1u7|yg|o
+Ballyvolane House|x||6|Ballyvolane|P61 FP70||17c|1n6|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1ux|yl|mo

@@ -1,0 +1,10 @@
+@ie_tipperary|52.3|-8.4|ie|Tipperary
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Great National Ballykisteen Golf Hotel|h|4|40|Ballykisteen|E34 VK12|||||1
+Ballyglass Country House|h|2|10|Ballyglass Lower|E34 NP59||13h|1t4||1
+Ach na Sheen|mh|2|7|Clonmel Road|E34 Y880||1c3|1w4||1
+Ballykisteen Hotel and Golf Resort|h|4|||||1k8|1f0|o
+Central House B&B|mh||||||1c6|1tq|o
+Kilshane House|h||||||16x|2b6|o
+Kilshane House|h|||Kilshane|E34C674||19b|2bc|o
+Times Hotel|h||||||1cc|1va|o

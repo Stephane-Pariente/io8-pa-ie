@@ -1,0 +1,7 @@
+@ie_corrandulla|53.1|-9.2|ie|Corrandulla
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Corrib View|mh|3|3|Barranny|H91 F9V9||1db|1ig||1
+Almara House|mh|||Geata Na Mara 2|||1cx|1i8|o
+Avoca House|mh|||Geata Na Mara 3|||1cw|1i8|o
+Kingsvalley Hotel|h|3|||||1cc|1jn|o
+Woodhaven|mh||||||1d4|1ia|o

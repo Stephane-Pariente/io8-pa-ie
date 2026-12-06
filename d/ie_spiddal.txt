@@ -1,0 +1,7 @@
+@ie_spiddal|0|0|ie|Spiddal
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Teach Óstan na Pairce Hotel|h|3|26|Park Lodge Hotel|H91 ETW1|||||1
+An Crúiscín Lán|h|2|14|Spiddal West|H91 F853|||||1
+Ardmor Country House|mh|4|5|Cnoc An Glas|H91 A218|||||1
+Briseadh na Carraige|mh|3|3|Park|H91 R2D6|||||1
+Páirc Saoire an Spidéal|cp|||River Road|H91 A271||||m|1

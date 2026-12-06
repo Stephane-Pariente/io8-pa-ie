@@ -1,0 +1,55 @@
+@ie_tralee|52.1|-10.5|ie|Tralee
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Brandon Hotel Conference & Leisure Centre|h|3|187|Prince's Street|V92 PVK6|||||1
+The Rose Hotel|h|4|161|Dan Spring Road|V92 HKA4||19f|661||1
+Earl of Desmond Hotel|h|3|155|Ballyseedy|V92 FC79||177|6o6||1
+The Ashe Hotel|h|4|96|Maine Street|V92 W56F|||||1
+Manor West Hotel|h|4|77|Manor West|V92 YC59||19l|6cr||1
+Ballyroe Lodge|h|3|69|Ballyroe|V92 HT91|||||1
+Ballygarry Estate Hotel and Spa|h|4|64|Leebrook|V92 W279||180|6gm||1
+Meadowlands Hotel|h|4|58|Oakpark Road|V92 DC83||1cv|68s||1
+Grand Hotel|h|3|47|31 Denny Street|V92 NDT8|||||1
+Ballyseede Castle Hotel|h|4|45|Ballyseedy|V92 VW30||17j|6l0||1
+Benners Hotel Tralee|h|3|44|Castle Street Upper|V92 H361|||||1
+Imperial Hotel|h|2|27|27 Denny Street|V92 PK76|||||1
+The James Hotel|h|4|26|44 Bridge Street, Tralee|V92 YT98|||||1
+Brook Manor Lodge|mh|4|6|Knockanish East, Spa|V92 YX21||1ez|5te||1
+Ashville House|mh|4|5|Clahane, Ballyard|V92 EV74|||||1
+Coill An Rois|mh|3|4|Ballyganneen Mór, Ballydavid|V92 PK85||wi|1bh||1
+Bayview House|mh|3|3|The Kerries|V92 K257|||||1
+Gurrane|mh|3|3|50 Derrylea, Oakpark|V92 K235|||||1
+Killarney House|mh|4|3|Clogherbrien|V92 NN2K|||||1
+Mount Brandon Lodge|mh|3|2|Cloghane|V92 YC93||11u|2gf||1
+An Bothar Pub & Guesthouse|mh||||||z5|1hl|o
+Atlas House|ah|||McCowen's Lane|||1b2|65q|o
+Ballyroe Heights Hotel|h||||||1in|5rx|o
+Benners Hotel|h|||Castle Street Upper 1-3|V92 H361||1aw|65k|o
+Bibi's Hostel|ah|||Boherbee 40/41|V92 KP8V||1aw|66x|o
+Brandon Hotel|h|||Prince's Street|V92PVK6||1af|63c|o
+Castle Hostel|ah|||27 Castle Street Upper|V92 FP80||1az|65t||1
+Cois Li|mh|3|||||18e|6ig|o
+Denton B&B|mh||||||1d3|68o|o
+Farmhouse Knockanish B & B|mh||||||1g5|5ri|o
+Glenduff Manor|mh||||||1hj|6w9|o
+Glenfort House|mh|4|||||1e6|5zb|o
+Green Gables|mh||||||1a2|66u|o
+Griffins Palm Beach B&B|mh||||||134|35x|o
+Keanes of Curraheen|h|||N86|||13v|5hq|o
+Manor Lodge B&B|mh||||||19y|6bn|o
+O'Connor's Guesthouse|mh||||||11e|2ga|o
+Shangri-La|mh||||||1cl|5gx|o
+Sion Lodge|mh|||Quill Street 8|V92 TF76||1at|6a1|o
+St Josephs|mh||||||1av|63w|o
+The Cé Hideout|ah|||Lower Teer, Brandon, Tralee Co.Kerry V92 Y27Y|||19p|2kx|o
+The Green Cottage|mh|||Denny Street|||1al|64l|o
+The Park Georgian Guesthouse|mh|||Denny Street 15|V92 YT59||1aq|64n|o
+The Station House|h||||||17h|5wi|o
+The Willows|mh||||||1a4|66u|o
+Tralee Townhouse|h|||High Street 1|||1az|63q|o
+Tralee apartment|h||||||1bh|64l|o
+Ballyheigue House|x|||Caherulla, Ballyheigue|V92 V291||||m|1
+Courtyard Cottages|x|4||Greenlawn, Blennerville|V92 KT28||||m|1
+Imperial Annex Rooms|x|||27 Denny Street|V92 PK76||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||z4|1hk|mo
+Maison d'hôtes (nom non renseigné)|mh||||||145|5ks|mo
+Woodlands Park|cp|4||Dan Spring Road|V92 RW89||18v|64v|m|1

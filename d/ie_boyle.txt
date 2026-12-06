@@ -1,0 +1,13 @@
+@ie_boyle|53.8|-8.5|ie|Boyle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilronan Castle Estate and Spa|h|4|85|Ballyfarnon|F52 R867|||||1
+Forest Park House|mh|4|6|Carrick Road, Carrick Road|F52 VE84||1b8|1yt||1
+Rosdarrig|mh|4|5|Carrick Road|F52 W086||1bj|1nr||1
+Canal View Bed & Breakfast|mh|3|3|3 Canal View, Deerpark|F52 K253|||||1
+Doon Lodge farm|ah||||||1ch|1p3|o
+Lough Key House|mh||||||1bg|1y6|o
+Rushfield Farmhouse|mh||||||12k|1vr|o
+The Royal Hotel|h|||Bridge Street|||1br|1ip|o
+Lough Key Caravan and Camping Park|cp|||Rockingham|F52 HE06||||m|1
+Riverhaven Log Cabins|x|4||Knockvicar|F52 V291||||m|1
+The Hideaway|ch||||||1dr|1ay|mo

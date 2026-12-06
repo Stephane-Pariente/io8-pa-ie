@@ -1,0 +1,11 @@
+@ie_roundstone|53.2|-10.1|ie|Roundstone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Roundstone House Hotel|h|3|10|High Street|H91 X0K5||1i8|1ea||1
+Errisbeg Lodge|mh|3|3|Errisbeg|H91 FDW2|||||1
+Barbara Burke 's cottage|ah||||||10v|1n7|o
+Earls View Pod|mh||||||122|1mz|o
+Eldon’s Hotel|h|||Old Monastry Road|H91 RP8C||1ie|1e9|o
+Island View Bed and Breakfast|mh||||||1i1|1ea|o
+Wits End|mh||||H91 H596||1i5|1ea|o
+Roundstone Retreats|x|||Main street|H91 N275||||m|1
+Within the Village|x|||Roundstone Village, Connemara|H91 DD27||1if|1ed|m|1

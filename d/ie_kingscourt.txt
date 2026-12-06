@@ -1,0 +1,9 @@
+@ie_kingscourt|53.7|-7.0|ie|Kingscourt
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cabra Castle Hotel|h|4|78|Cormey, Carrickmacross Road|A82 EC64||1ne|1qm||1
+Dún A Rí House Hotel|h|||Station Road|||1kz|1ie|o
+Hollow Stream B&B|mh||||||1hu|1io|o
+Kingscourt Accommodation Self Catering|mh||||||1hp|1io|o
+Plantation Lodge B&B|mh||||||1ka|1ph|o
+Cabra Cottages|x|||Carrickmacross Road|A82 EC64||||m|1
+Chalet (nom non renseigné)|ch||||||1mu|1r4|mo

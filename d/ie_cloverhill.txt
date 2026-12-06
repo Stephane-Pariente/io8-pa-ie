@@ -1,0 +1,3 @@
+@ie_cloverhill|0|0|ie|Cloverhill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Olde Post Inn|mh|3|6|Knockateery|H14 W577|||||1

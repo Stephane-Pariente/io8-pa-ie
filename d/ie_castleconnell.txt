@@ -1,0 +1,7 @@
+@ie_castleconnell|52.5|-8.7|ie|Castleconnell
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castle Oaks House Hotel|h|3|62|Stradbally|V94 EH94||1m5|1h8||1
+Glenstal Abbey Guest House|mh||12||||194|2et|o
+Beechfield House|mh||||||1p5|1nu|o
+Rivergrove Guests|mh||||||1p6|1ix|o
+Maison d'hôtes (nom non renseigné)|mh||||||1p6|1ix|mo

@@ -1,0 +1,8 @@
+@ie_newcastlewest|52.2|-9.2|ie|Newcastle West
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Longcourt House Hotel|h|4|39|Saint Mary's Road, Rathnaneane|V42 TD72||1x4|15i||1
+The Orchard|mh|3|5|Limerick Road|V42 A032|||||1
+Ballingowan House|mh|3|4|Ballingowan|V42 XE29|||||1
+Ballintemple Inn B&B|mh||||||1zj|118|o
+Oriel House B&B|mh||||||12t|297|o
+Shanagarry B&B|mh|||Killarney Road|||1vk|xu|o

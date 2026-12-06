@@ -1,0 +1,30 @@
+@ie_castlebar|53.6|-9.5|ie|Castlebar
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Breaffy House Hotel|h|4|107|Breaghwy|F23 R253||1vp|20f||1
+The Ellison|h|4|85|Lannagh Road|F23 V279||1ye|1i2||1
+Park Hotel Kiltimagh|h|4|46||||1zm|3wr|o
+Ivy Tower Hotel|h|2|32|New Antrim Street|F23 DT35|||||1
+TF Royal Hotel and Theatre|h|3|24|Westport Road|F23 R288|||||1
+Rose Garden|mh|4|6|The Mall|F23 VY19||1ye|1jx||1
+Dún Mhuire|mh|3|4||||1x9|1gu|o
+Rocksberry B&B|mh|4|4|Ballymacrath|F23 E377|||||1
+Doogarry House|mh|3|3|Kilkenny Cross|F23 E527||1y6|1tu||1
+Nephin House|mh|3|3||||1x5|1gz|o
+Travellers Friend Hotel|h||2||||1ye|1if|o
+Barranna|mh||||||tg|26s|o
+Carragh House|mh||||||20i|1k5|o
+Devard|mh|3|||||1vv|1e0|o
+Green Bay|mh||||||1yf|1jz|o
+Lough Lannagh Lodge|ah|||Lough Lannagh Village|F23 VW73|||||1
+Millhouse Bed & Breakfast|mh||||||1p8|15l|o
+Rocksberry Bed and Breakfast|mh|4|||||1te|18i|o
+Rocksberry Bed and Breakfast|mh|4|||||1p7|15m|o
+Aidan's Island|x|||Kilfea, Islandeady|F23 RY86||||m|1
+Annie's Cottage|ch||||||1cq|28v|mo
+Carra Caravan and Camping Park|cp|3||Glebe, Belcarra|F23 TW02||||m|1
+Carrowkeel Camping and Caravan Park|cp|3||Carrowkeel, Turlough|F23 NX74||||m|1
+Creagh Cottage|ch||||||1xb|1fy|mo
+Lough Lannagh Caravan Park|cp|3||Lough Lannagh Village|F23 VW73||||m|1
+Lough Lannagh Cottages|x|4||Lannagh Road|F23 VW73||||m|1
+Macalla Hall|ch||||||1x9|1g1|mo
+Mayo Glamping|x|||Keeloges Old|F23 A446||24m|2jm|m|1

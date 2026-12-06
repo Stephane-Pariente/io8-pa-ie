@@ -1,0 +1,4 @@
+@ie_louisburg|53.6|-10.1|ie|Louisburg
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ocean Lodge Hotel|h|2|10|Killadoon|F28 DA31||ta|1iz||1
+Louisburgh Lodge B&B|mh||||||18x|27d|o

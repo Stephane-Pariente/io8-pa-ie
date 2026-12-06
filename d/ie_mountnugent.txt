@@ -1,0 +1,12 @@
+@ie_mountnugent|53.7|-7.5|ie|Mountnugent
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Crover House Hotel|h|4|44|Lough Sheelin|A82 P2D9||z7|1kz||1
+Dan Ruas Cottage|mh||||||zk|1r1|o
+Holywell Lodge|mh||||||ze|1b3|o
+Chalet (nom non renseigné)|ch||||||yt|1kw|mo
+Kit's Lodge|ch||||||yc|1no|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ashford Downs 16|||19f|28d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||zd|1ln|mo
+Ross Castle Historic Accommodation|x|||Ross|A82 HF89||||m|1
+Tea Rose Cottage|x|||Ross|A82 XY70||||m|1
+The Quarry House|x|||Ross|A82 HY58||||m|1

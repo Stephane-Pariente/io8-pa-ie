@@ -1,0 +1,50 @@
+@ie_wexford|52.1|-7.0|ie|Wexford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Whites of Wexford|h|4|160|Abbey Street|Y35 C5PF||1ut|44z||1
+Newtown Park Hotel|h|3|110|Ballindinas|Y35 E8KT||1tw|3r1||1
+Talbot Hotel|h|4|107|Trinity Street|Y35 FP9P||1ti|46r||1
+Ferrycarrig Hotel|h|4|102|Ferrycarrig|Y35 Y9TA||1yo|3td||1
+The Ravenport Resort|h||49|Kilmacoe, Curracloe|Y21 WEOV|||||1
+Whitford House Hotel|h|4|36|New Line Road|Y35 WD3C||1qc|3uw||1
+Coast Rosslare Strand|h||32|Rosslare Strand|Y35 Y93X||1dv|4om||1
+Crown Quarter|h||26|Monck Street, Ferrybank South|Y35 XC95||1v4|457||1
+Riverbank House Hotel|h|3|23|Ferrybank|Y35 AH33||1vx|47d||1
+The Farmers Kitchen|h|3|21|Rosslare Road|Y35 FX46|||||1
+Faythe Guesthouse|mh|3|10|Swan View, The Faythe|Y35 PD70||1sq|46q||1
+Rathaspeck Manor|h||4||||1lc|3v5|o
+The Brambles|mh||4|New Line Road|||1q7|3ul|o
+The Lodge|mh||3|New Line Road|||1q9|3up|o
+Abbey House B&B|mh|||Abbey Street|||1us|44p|o
+Blue Door B&B|mh|||Lower George's Street 18|||1ux|44r|o
+Bugler Doyles Guest Accomodation|mh|||South Main Street 79|||1tl|464|o
+Clonard House|mh||||||1os|3ug|o
+Dixie Barrett's Guest House|mh|||Custom House Quay|||1ue|45z|o
+Dooley's B&B|mh|||Barrack Street|||1t0|46i|o
+Elm Grove|mh|||Ballinaboola|||22p|197|o
+Fairy Garden|mh||||||1g7|3ey|o
+Ferrycarrig Lodge B&B|mh|||Ferrycarrig|||1xe|3tn|o
+Jim McGee's Guest Accomodation|mh|||Lower John Street|||1ud|44d|o
+Lighthouse B&B|mh||||||141|51j|o
+McMenamin's Townhouse B&B|mh|||Spawell Road|||1ve|43h|o
+Newbay House|mh||||||1re|3r2|o
+O'Learys Farm B&B|mh||||||zk|566|o
+Old Orchard Lodge|mh||||||13q|4z5|o
+Padua Guesthouse|mh||||||142|4tg|o
+Riverview B&B|mh||||||1wl|486|o
+Rock Brook Lodge|mh|||Rosslare Road|||1ox|47g|o
+Saint John's B&B|mh|||Lower John Street 11|||1ug|44b|o
+Sinnott's Bar Guest Rooms|mh|||Distillery Road|||1rs|448|o
+Slaney Manor|mh||||||1wa|3mb|o
+St. Ruane's B&B|mh|||Kilrane|||13h|4z6|o
+The Farmer's Kitchen Hotel|h|3||Rosslare Road|||1ln|46v|o
+The Foggy Dew B&B|mh|||South Main Street|||1tf|46a|o
+The Quay Lodge|mh|||Common Quay Street|||1ul|45f|o
+The Round Chalet|mh||||||298|3z9|o
+Ferrybank Caravan Park|cp|4||Ferrybank|Y35 PP64||||m|1
+Maison d'hôtes (nom non renseigné)|mh|||Upper George's Street|||1un|44b|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13d|505|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rosslare Road|||1ja|46a|mo
+Selskar Court Accommodation|ap|||Temperance Row|||1v4|44o|mo
+Talbot Suites at Stonebridge|ap|4||Paul Quay|Y35 TR28||||m|1
+The Brambles Self Catering at Whitford|x|4||New Line Road|Y35 WD3C||||m|1
+The Doll's House|ap||||||1kv|3wq|mo

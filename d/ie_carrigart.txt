@@ -1,0 +1,5 @@
+@ie_carrigart|0|0|ie|Carrigart
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mevagh House|mh|3|6|Milford Road|F92 YN59|||||1
+Donegal Boardwalk Resort|x|||Glenree|F92 FX33||||m|1
+Mulroy Drive Camping|x|||Devlinmore|F92 T880||||m|1

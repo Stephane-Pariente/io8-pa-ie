@@ -1,0 +1,6 @@
+@ie_malahide|0|0|ie|Malahide
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Grand Hotel|h|4|201|Grove Road|K36 XT65|||||1
+Beechwood Country House|mh|4|4|Blackwood Lane|K36 FC91|||||1
+Heather View|mh|3|4|Malahide Road, Kinsealy|K36 Y283|||||1
+Hidden Acres-Malahide Glamping|x|||Back Road|K36 X033||||m|1

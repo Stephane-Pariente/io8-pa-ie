@@ -1,0 +1,10 @@
+@ie_tarbert|52.4|-9.5|ie|Tarbert
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Lanterns Hotel|h||18|Ballydonohoe|V31 T681||1an|16m||1
+Ailis’s B&B|h||||||1or|110|o
+Clonoughter Heights|mh||||||1ao|1xv|o
+Cois Na Sionna B&B|mh||||||1og|wt|o
+Fort Field Farm B&B|mh||||||1ta|u1|o
+Killofin House|mh||||||1ot|1tf|o
+The Ferry House|ah||||||1bv|yw|o
+Norah's Cottage|ch||||||2ee|29f|mo

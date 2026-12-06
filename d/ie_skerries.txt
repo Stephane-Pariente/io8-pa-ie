@@ -1,0 +1,6 @@
+@ie_skerries|53.4|-6.3|ie|Skerries
+Woodview Farmhouse|mh|3|7||||1cs|13t|o
+Jantol House|mh|||Balbriggan Street|||1dz|1gb|o
+The Redbank Guesthouse|mh||||||1dy|1gz|o
+The White Cottages B&B|mh|||Balbriggan Street|K34Y753||1eo|1ek|o
+Maison d'hôtes (nom non renseigné)|mh|||Thomas Hand Street|||1e7|1hg|mo

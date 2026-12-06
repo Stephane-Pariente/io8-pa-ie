@@ -1,0 +1,4 @@
+@ie_ballincollig|51.7|-8.8|ie|Ballincollig
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Talbot Hotel Cork|h|4|99|Main Road|P31 DY93||1ga|1j8||1
+The Orchard B&B|mh||10||||1gg|1ja|o

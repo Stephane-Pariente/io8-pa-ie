@@ -1,0 +1,20 @@
+@ie_killorglin|51.9|-10.0|ie|Killorglin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ard na Sidhe Country House|h|4|18|Glounaguillagh, Caragh Lake|V93 HV57||18i|184||1
+Carrig Country House|mh|4|16|Glannnagilliagh, Caragh Lake|V93 WK83|||||1
+The Bianconi Inn|mh|3|14|Annadale Road|V93 XN83|||||1
+Aloha House|mh||||||1m5|1nk|o
+Blackstones House|mh|4|||||w3|xh|o
+Carrig Country House & Restaurant|h||||||1cb|15l|o
+Lakeshore Lodge|mh||||||1bl|178|o
+Mountain Widok|mh||||||1mu|1e7|o
+Poc Fada|mh||||||1lg|1mz|o
+River's Edge B&B|mh|||Lower Bridge Street|V93 E095||1le|1o2|o
+Rowan Tree Inn|mh||||||vh|15h|o
+The Bianconi|h|||Annadale Road|V93 XN83||1l9|1ns|o
+Blackstones Lodge|ch||||||w6|ym|mo
+Caragh Lake House|x|||Glannagilliagh, Caragh Lake|V93 R2C8||||m|1
+Dromstábla Cottage|ch||||||wk|13l|mo
+Grove Lodge|ch||||||1k7|1qj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1li|1n1|mo
+Torine House|x|||Knockyline|V93 H289||||m|1

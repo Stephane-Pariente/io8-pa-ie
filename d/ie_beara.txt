@@ -1,0 +1,11 @@
+@ie_beara|51.5|-10.3|ie|Beara
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Harbour View B&B|mh|||Garnish Billerough|P75 K722||uw|19b|o
+Sea View Guesthouse|mh||||||133|1z4|o
+Seahaven B&B|mh||||||10d|1xp|o
+Veronica's B&B|mh||||||12q|1yo|o
+Youth Hostel|ah||||||13e|1z4|o
+Allihies Coppermines Lodge|x|||1 Cluin Upper, Allihies|P75 RH90||||m|1
+Beara Holiday Homes|x|4||Cahermeelaboe, Allihies|P75 CD37||||m|1
+Dzogchen Beara Retreat Centre|x|||Garranes, Allihies|P75 V058||||m|1
+Hungry Hill Lodge & Campsite|x|4||Adrigole|P75 CY62||||m|1

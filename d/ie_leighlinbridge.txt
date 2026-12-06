@@ -1,0 +1,3 @@
+@ie_leighlinbridge|0|0|ie|Leighlinbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Lord Bagenal Inn|h|4|40|Carlow Road|R93 E189|||||1

@@ -1,0 +1,190 @@
+@ie_killarney|51.8|-9.8|ie|Killarney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Gleneagle Killarney|h|4|287|Muckross Road|V93 V6WF|||||1
+Killarney Plaza Hotel and Spa|h|4|198|Kenmare Place, East Avenue|V93 X3VW||1zk|28s||1
+Hotel Killarney|h|4|190|Cork Road|V93 FX00||206|2fr||1
+Killarney Towers Hotel & Leisure Centre|h|4|182|College Street|V93 HP7A|||||1
+The Europe Hotel & Resort|h|5|182|Fossa|V93 KHN6||224|1r3||1
+Great Southern Killarney|h|5|177|East Avenue|V93 R866||1zt|2am||1
+Lake Hotel|h|4|131|Lake Shore, Muckross Road|V93 RR59||1u8|2be||1
+Scotts Hotel|h|4|125|College Street|V93 FY7A|||||1
+The Brehon|h|4|125|Muckross Road|V93 RT22||1wb|2a3||1
+Castlerosse Park Resort|h|4|120|Gortroe|V93 VN5P||21v|206||1
+Killarney Court Hotel|h|3|116|Tralee Road|V93 AW82||22l|273||1
+Scott's Hotel|h||115|College Street|V93 FY7A||1zy|29p|o
+Eviston House Hotel|h|3|112|97-99 New Street|V93 V0HR||1zx|28e||1
+The Parkavon Hotel Killarney|h|3|100|Muckross Road|V93 YX95|||||1
+International Hotel Killarney|h|4|98|Kenmare Place, East Avenue|V93 PXK3|||||1
+Randles Hotel|h|4|84|Muckross Road|V93 N264||1yj|29m||1
+Dromhall Hotel|h|4|83|Muckross Road|V93 PY80||1yc|29l||1
+Aghadoe Heights Hotel & Spa|h|5|74|Aghadoe, Lakes of Killarney|V93 DH59||252|1vt||1
+Innisfallen Hotel|h|4|73|Fossa|V93 CR90|||||1
+The Heights Hotel Killarney|h|4|72|Cork Road|V93 XKR4|||||1
+Muckross Park Hotel & Spa|h|5|70|Dromyrourk, Muckross|V93 NH5W||1qg|2eb||1
+The Killarney Oaks|h|4|70|Muckross Road|V93 D593||1uj|2cv||1
+Riverside Hotel Killarney|h|4|69|Muckross Road|V93 V260|||||1
+The Killarney Park|h|5|69|East Avenue|V93 CF30||1zn|2a1||1
+Killarney Avenue Hotel|h|4|66|Kenmare Place, East Avenue|V93 YW9D||1zg|29o||1
+Cahernane House Hotel|h|4|48|Muckross Road|V93 E78W||1vl|28i||1
+Torc Hotel|h|3|43|Lissivigeen|V93 F98V||1y3|2pl||1
+Earls Court Hotel|h|4|42|Woodlawn Road|V93 E782||1xx|2a2||1
+The Victoria|h|4|33|Poulnamuck, Muckross|V93 K0FE||1vm|2bc||1
+Killarney Royal Townhouse|h|4|32|Fair Hill|V93 XC90||209|29s||1
+Fairview Boutique Hotel|h|4|31|Michael Collins Place, College Street|V93 Y59V|||||1
+Brook Lodge Hotel|h|4|30|Monsignor O'Flaherty Road, High Street|V93 EY48|||||1
+Old Weir Lodge|mh|4|30|Muckross Road|V93 W640||1xv|29c||1
+Arbutus Hotel|h|4|29|1 College Street, Town Centre|V93 AYP9||204|29p||1
+Foleys Town House|mh|4|29|22/23 High Street|V93 X721|||||1
+The Ross|h|4|29|Kenmare Place, East Avenue|V93 NP9Y||1zn|298||1
+Killeen House Hotel|h|3|27|Knoppoge, Aghadoe|V93 WR04|||||1
+McSweeney Arms Hotel|h|3|26|College Street|V93 F57F||209|29p||1
+The Whitegates Hotel|h||24|Muckross Road, Woodlawn|V93 XK31||1xi|29o||1
+Murphys of Killarney|mh|3|20|18 College Street|V93 EFP1|||||1
+Kathleens Country House|h|4|17|Coolgarriv|V93 X642|||||1
+Killarney Lodge|mh|4|16|Countess Road|V93 CX88|||||1
+Gleann Fia Country House|mh|4|15|Lower Coolcorcoran, Kilcummin Road|V93 XY01|||||1
+Glenn Fia Country House|mh|4|15|Kilcummin Road|V93 XY01||24f|29i|o
+Crystal Springs|mh|3|14|Woodlawn, Ballycasheen Road|V93 NR44||1y9|2er||1
+The Fáilte Hotel|h|2|14|College Street|V93 N625|||||1
+Randles Townhouse|mh||13|Woodlawn Road|V93 N264||1xu|2a7|o
+19th Green|mh|3|12|Lackabane, Fossa|V93 Y894||22p|1u8||1
+Alderhaven Country Home|mh|3|6|Ballycasheen|V93 XK4N|||||1
+Mystical Rose|mh|3|6|Woodlawn Road|V93 E043||1xr|2c4||1
+Salmon Leap Farm|mh|3|6|Inch, Clonkeen|V93 DF8H||1f3|3n5||1
+Cillcearn House|mh|3|5|4 Ballycasheen Road|V93 W024||1zf|2j1||1
+Applecroft House|mh|4|4|Brosnan's Boreen, Woodlawn Road|V93 D218||1y7|2c0||1
+Ashbrook|mh|4|4|Doonryan, Tralee Road|V93 PP83|||||1
+Emerville House|mh|3|4|Muckross Drive|V93 PE00||1yz|2a0||1
+Reeks View|mh|3|4|Tullig|V93 T2TD|||||1
+Sancta Maria|mh|3|4|53 Park Drive|V93 RK53|||||1
+The Harp|mh|3|4|Muckross Road|V93 C970|||||1
+Valley View Farmhouse|mh|3|4|Gortdromakiery, Muckross|V93 DY73|||||1
+An Duna Ri|mh|3|3|Mangerton Road, Muckross|V93 X3T9|||||1
+Gormans|mh|4|3|Tralee Road|V93 4D66|||||1
+Lios na Manach|mh|3|3|Faughbane, Muckross|V93 ED90|||||1
+Aghadoe View B&B|mh||||||24z|1v5|o
+Alderhaven B&B|mh|||Flesk Grove|||1zj|2fr|o
+Algret House B&B|mh|||Countess Grove 80|||1z0|2ak|o
+Ardree House|mh|||Muckross Road|||1yw|29l|o
+B&B Flesk Lodge|mh|||Muckross Road|||1wk|29q|o
+Blenheim B&B|mh||||||207|2cb|o
+Camellia House B&B|mh|||Rock Road|||215|27y|o
+Carriglea House|mh||||||1tw|2dn|o
+Castle Lodge|h|||Muckross Road|||1yy|299|o
+Charlie Foley's Lounge Bar|mh|||New Street 101|V93 RW25||1zy|28h|o
+Cherry Tree Guest House|mh|||Muckross Road|||1yy|29j|o
+Collins B&B|mh||||||216|2ai|o
+Cottage Lotti|mh||||||29a|2o0|o
+Countess House B&B|mh||||||1zb|2a5|o
+Dan Linehan's Bed and Breakfast Lounge Bar|mh|||College Street 13|V93 P903||1zx|29f|o
+Dunloe View Hostel|ah|||Fossa|||24h|1ds|o
+Dunn Court House|mh||||||1yr|2kv|o
+Elyod House B&B|mh|||Ross Road|||1y2|27i|o
+Falshea House|mh||||V93 RK65||29u|26o|o
+Foley's Town House Guest House Grade A|h|||High Street 22-24|V93 X721||20g|28l|o
+Forrest Hills|mh|||Muckross Road|||1y0|29c|o
+Fossa Holiday Hostel|ah|||Fossa|V93 V208|||||1
+Greenmount B&B|mh|||Muckross Road|||1xl|29m|o
+Guaire House|mh|||Countess Grove|||1yo|2a9|o
+Harmony Inn|mh|||Muckross Road|||1y2|29b|o
+Hazelwood B&B|mh|||Hazelwood Drive 36|||20m|2ho|o
+Herbert House|mh|||Muckross Road|||1xo|29a|o
+Hilton Heights|mh||||||2dx|2cm|o
+Inveraray Guesthouse|mh||||||21i|19w|o
+Kathleen's Country House|mh|||Tralee Road|V93 X642||262|26o|o
+Killaran House|mh|||Park Road|||208|2cw|o
+Killarney Grand Hotel|h|||Main Street|||1zp|28u|o
+Killarney Inn|mh|||Muckross Road|||1xj|29b|o
+Killarney Peaks|mh||||||22b|23s|o
+Killarney Railway Hostel|ah|||Dennehy's Boreen, Fair Hill|V93 PX23|||||1
+Killarney Riverside Hotel|h|4|||||1x7|29b|o
+Killarney Towers|h|||College Street|V93 HP7A||1zv|29c|o
+Killarney View House|mh|||Muckross Road|||1wq|29r|o
+Killarney Villa|mh||||||1xs|2o4|o
+Kingdom Lodge|ah|||New Street 31|||1zv|27l|o
+Lake Lodge|mh|||Muckross Road|||1xt|29l|o
+Larkfield House B&B|mh|||Ballycasheen Road|||1ze|2im|o
+Larkinley Guest Accommodation|mh|||Lower Lewis Road 2|||20v|29k|o
+Leens B&B|mh|||Marian Terrace 22|||21d|28z|o
+Lios Daire B&B|mh||||||1xi|2nn|o
+Lios Na Manach Eco B&B|h||||||1wg|2kr|o
+McSorleys|mh|||College Street 10|V93 WP65||1zz|29h|o
+Muckross Church Youth Venture Centre|ah||||||1r1|2eq|o
+Murphy's|mh|||College Street 18|V93 EFP1||203|29n|o
+Neptune's Hostel|ah|||New Street|||202|28e|o
+Noraville House B&B|mh|||Millwood 7|||226|25w|o
+Oak View B&B|mh||||||21i|25k|o
+Parkfield House|mh|||Park Road|||20d|2cr|o
+Peacock Farm Hostel|ah||||||1j6|2tn|o
+Rathmore House B&B|mh|||Rock Road|||216|27y|o
+Redwood B&B and Apartments|mh|||Gortnacarriga|V93 EV21||2a8|26n|o
+Riverbrook House B&B|mh|||Whitebridge Manor 3|||1zl|2i8|o
+Robeen House B&B|mh||||||1xy|29m|o
+Rockfield House B&B|mh|||Gortnacarriga|V93 RF30||29y|26p|o
+Roisin House B&B|mh|||Lower Lewis Road|V93 T863||216|29k|o
+Ros Villa|mh|||Park Road|||20g|2fc|o
+Ross Castle Lodge|mh|||Ross Road|||1wj|25h|o
+Rossarney House B&B|mh||||||225|25z|o
+Rossmore House|mh|||Ross Road|||1yl|288|o
+Shraheen House|mh|||Ballycasheen Road|||1z7|2gi|o
+Slievebloom Manor|mh||||||1xn|29c|o
+Springfield Lodge B&B|mh||||||1yk|2eq|o
+St. Anthony's Lodge B&B|mh|||Park Road|||20e|2eg|o
+St. Joseph's House|mh|||New Street 67|||1zr|272|o
+Sugan Hostel|ah||||||209|29k|o
+Sunny Bank B&B|mh|||Fairhill|||20b|2ax|o
+Tatler Jack|mh||||||1zs|290|o
+The Birches|mh||||||1zc|2a7|o
+The Black Sheep Hostel|ah|||New Street 68|||1zr|273|o
+The Dunloe|h|5|||V93 E029||206|1bw|o
+The Fairview|h|4|||||207|29l|o
+The Gardens|mh||||||1z3|2a2|o
+The Gleneagle Hotel|h|||Muckross Road|V93 V6WF||1vr|2ax|o
+The Heights|h|||Cork Road|||201|2gv|o
+The International Hotel|h||||||1zo|29a|o
+The Mountain Dew B&B|mh|||Ross Road|||1yr|28j|o
+The Parkavon Hotel|h||||||1xd|299|o
+Westlink B&B|mh|||Millwood 6|||227|25t|o
+Windway House B&B|mh|||New Road|||20v|26u|o
+Woodlands B&B|mh||||||22i|23m|o
+Woodlawn House|h|||Woodlawn Road|V93 C429||1xy|29y|o
+Killarney Manor House|ap||11|Woodlawn Road|V93 KD58||1xu|2ab|mo
+House 2, The Oak, Reeks Gateway|ap||3|Rock Road House 2|V93 A0XH||22g|26l|mo
+Abbey Lodge|x|||Muckross Road|V93 E022||1yx|29j|m|1
+Arbutus Lodge Apartments|ap||||||24w|1uu|mo
+Ashville House|x|||Rock Road|V93 VK06||217|27x|m|1
+Carriglea House and Courtyard Cottages|x|||Muckross Road|V93 Y8PP||||m|1
+Castlerosse Park Resort|x|4||Gortroe|V93 VN5P||21v|206|m|1
+Cedar Lodge|x|||Clash|V93 Y9Y5||||m|1
+Coolclogher House|x|||Coolclogher House, Mill Road|V93 K4D7||||m|1
+Draíocht at The Pot of Gold|x|||Beaufort Village|V93 V978||||m|1
+Flemings White Bridge Caravan and Camping|cp|4||Ballycasheen Road|V93 HW56||||m|1
+Fossa Caravan and Camping Park|cp|4||Fossa|V93 V208||23b|1nm|m|1
+Glenview Cottage|x|4||Kilkneedan, Ballyhar|V93 N2W6||||m|1
+Hôtel (nom non renseigné)|h||||V93CR90||236|1qv|mo
+Inveraray Farm|x|||Coolmagort, Beaufort|V93 A066||||m|1
+Kenmare House - Castlerosse Park Resort|x|||Gortroe, Fossa|V93 VN5P||||m|1
+Killarney Flesk Caravan Park|cp|4||Poulnamuck, Muckross|V93 D6PN||||m|1
+Killarney Flesk River Apartments|ap|||Muckross Road|V93 KX05||||m|1
+Killarney Glamping - Ross Road|x|||Ross Road|V93 KR0H||||m|1
+Killarney Glamping at the Grove|x|4||Ballycasheen Road|V93 TP3Y||||m|1
+Killarney Haven Suites|ap|3||50 High Street|V93 W57T||||m|1
+Killarney Lakeland Cottages|x|3||Muckross|V93 H304||||m|1
+Kingfisher Lodge|x|||Lower Lewis Road|V93 X759||218|29s|m|1
+Maison d'hôtes (nom non renseigné)|mh|||Upper Lewis Road|||21k|29r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Mill Road|||1w3|2ar|mo
+Maison d'hôtes (nom non renseigné)|mh|||Park Road|||20g|2fl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Park Drive 53,54|||201|2e7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ballycasheen Road|V93 NR44||1y9|2er|mo
+No 3 Fair Hill House|x|||Fair Hill Cottages, 3 Fair Hill|V93 E8VF||||m|1
+No. 4 Fair Hill House|x|4||4 Fair Hill House, Fair Hill|V93 A4XW||||m|1
+Nádúr Pods|x|||Corran, Headford|V93 HXF6||||m|1
+Park Place Apartments|ap|4||High Street|V93 AY0A||||m|1
+Paudie and Anne's B&B|x|||Sheheree, Muckross|V93 V250||||m|1
+Rookery Mews Apartments|ap|3||Rookery Road, Ballycasheen|V93 Y054||1zb|2d3|m|1
+Sika Lodge|x|||Ballydowney|V93 TY09||22a|244|m|1
+Solas at The Pot of Gold|x|||Beaufort Village|V93 V978||||m|1
+The Avenue Holiday Cottages|x|||Countess Road|V93 KVY9||||m|1
+The Copper Kettle|x|||5 York Terrace, Lewis Road|V93 X092||||m|1
+The Gleneagle River Apartments|ap|4||Gleneagle Hotel & Apartments, Muckross Road|V93 V6WF||||m|1
+Wild Atlantic Way Apartments|ap|||Cork Road|||209|2fb|mo

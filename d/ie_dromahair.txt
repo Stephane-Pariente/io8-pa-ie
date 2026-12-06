@@ -1,0 +1,6 @@
+@ie_dromahair|54.1|-8.5|ie|Dromahair
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castle View B&B|mh||8||||1ah|18w|o
+Alder Cottage|x|4||Bluebell Organic Farm, Boihy|F91 R9N4||||m|1
+Millmaster Apartments|x|||Killananima|F91 WPC9||||m|1
+The Mill Masters House|x|||Killananima|F91 N9WH||||m|1

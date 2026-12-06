@@ -1,0 +1,10 @@
+@ie_urlingford|52.6|-7.7|ie|Urlingford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Springview House|mh|4|3|Springview House, Borrisbeg|E41 V9K3||xp|131||1
+Castle View|mh||||||15z|209|o
+Farrell's Bar|mh||||||10s|2c7|o
+Kate's Rest|mh||||||yv|1rr|o
+Tess's B&B|mh||||||10k|295|o
+The Valley Inn|mh||||||u8|1lh|o
+Urlingford Arms|mh|||Main Street|E41 HE20||xb|w9|o
+Maison d'hôtes (nom non renseigné)|mh||||||xf|wh|mo

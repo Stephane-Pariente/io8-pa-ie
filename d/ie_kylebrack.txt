@@ -1,0 +1,6 @@
+@ie_kylebrack|52.9|-8.6|ie|Kylebrack
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cartron House Farm|mh|3|4|Ballinakill|H62 YR59||1gw|12f||1
+Green Valley Court|ap||||||168|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gu|12b|mo
+Slieve Aughty Centre|x|||Kylebrack West|H62 DX77||1sx|zc|m|1

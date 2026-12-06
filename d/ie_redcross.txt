@@ -1,0 +1,4 @@
+@ie_redcross|0|0|ie|Redcross
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Green Meadow Farm Holiday Accommodation|x|||Green Meadow Farm|A67 HX05||||m|1
+River Valley Glampotel|x|4||Main Street|A67 H799||||m|1

@@ -1,0 +1,3 @@
+@ie_bodyke|0|0|ie|Bodyke
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+East Clare Holiday Village|x|3||Coolreagh|V94 RWH9||||m|1

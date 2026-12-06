@@ -1,0 +1,15 @@
+@ie_carlow|52.7|-7.2|ie|Carlow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Seven Oaks Hotel|h|4|89|Athy Road|R93 V4K5||137|239||1
+Talbot Carlow|h|4|84|Portlaoise Road|R93 Y504||14n|1z9||1
+The Woodford Dolmen Hotel|h|4|81|Kilkenny Road, Mortarstown Upper|R93 N207|||||1
+The Clink Boutique Hotel|h||18|38/39 Dublin Street|R93 D7X9|||||1
+Dinn Ri Hotel|h|3|10|22-25 Tullow Street|R93 C8X5||11t|231||1
+Avlon House B&B|mh|4|4|Green Lane, Dublin Road|R93 NT26|||||1
+Charlotte Rooms @ The Ritz Centre|ah|||131 Tullow Street|R93 T8P4|||||1
+Coolanowle Country House and Organic Farm|mh||||||1lr|1b8|o
+Dolmen Hotel|h|3|||||vm|1wy|o
+Otterholt Riverside Lodge|ah||||||109|21d|o
+Quarry Ridge Bed and Breakfast|mh||||||17a|1dw|o
+Ballykealey Court|x|||Rosslare Road, Ballon|R93 A9K1||||m|1
+Ceatharlach Moorings Holiday Homes|ch||||||10p|20t|mo

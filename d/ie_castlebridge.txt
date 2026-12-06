@@ -1,0 +1,3 @@
+@ie_castlebridge|0|0|ie|Castlebridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Maple Lodge|mh|4|6|Castlebridge|Y35 PH48|||||1

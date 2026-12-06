@@ -1,0 +1,3 @@
+@ie_moyard|0|0|ie|Moyard
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ben Breen House|mh|4|5|Tooreen|H91 TK83|||||1

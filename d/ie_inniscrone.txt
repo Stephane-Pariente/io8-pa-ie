@@ -1,0 +1,7 @@
+@ie_inniscrone|54.1|-9.3|ie|Inniscrone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Diamond Coast Hotel|h|4|99|Bartragh|F26 E9F9||t2|1in||1
+Ocean Sands Hotel|h|4|62|Main Street|F26 Y3Y9||vd|1l4||1
+Seasons Lodge|mh||||||u0|1jp|o
+Beach House|x|4||Bartragh|F26 AP23||||m|1
+Waterfront House|x|||Cliff Road|F26 P9Y2||||m|1

@@ -1,0 +1,8 @@
+@ie_durrow|52.7|-7.7|ie|Durrow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castle Durrow Country House Hotel|h|4|48|Castle Durrow Demesne|R32 EA02|||||1
+Castle Arms Hotel|h|2|16|The Square|R32 NW25||14d|2cf||1
+Castle View|mh||4||||14f|2cl|o
+Gormagh|mh|3|3|Gormagh|R35 KT51|||||1
+The Foxrock Inn|mh||||||1fv|1gi|o
+Dunmore Country School|x|||Swan Road|R32 HC93||||m|1

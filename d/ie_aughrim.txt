@@ -1,0 +1,3 @@
+@ie_aughrim|0|0|ie|Aughrim
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Macreddin Rock B&B|mh|3|6|Macreddin|Y14 AX05|||||1

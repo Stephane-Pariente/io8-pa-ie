@@ -1,0 +1,4 @@
+@ie_kilmore|0|0|ie|Kilmore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilmore Cottage|x|4||Ballask|Y35 XR83||||m|1
+Woodvilla Lodge|x|||Tullabards Little|Y35 WF21||||m|1

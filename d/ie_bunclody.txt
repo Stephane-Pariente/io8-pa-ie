@@ -1,0 +1,11 @@
+@ie_bunclody|52.5|-6.9|ie|Bunclody
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Meadowside B&B|mh|4|4|Ryland Street|Y21 D1F8||171|1xe||1
+Mon Petit Cottage|mh|5|3|Mill Road|Y21 E9R5|||||1
+Ballykealey Manor|h||||||1wi|xa|o
+Carlton Millrace Hotel|h|4|||||176|1vt|o
+Carraig B&B|mh||||||1ib|1uc|o
+Millview House|mh||||||14x|1uu|o
+Berna's Cottage|x|||St Anne's, Mill Road|Y21 EK50||||m|1
+Jardiners Cottage|x|||Ballyprecas|Y21 TK46||||m|1
+The Lodge Bolinahaney|x|||Bolinahaney|Y21 XN53||||m|1

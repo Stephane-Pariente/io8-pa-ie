@@ -1,0 +1,7 @@
+@ie_gort|52.9|-9.0|ie|Gort
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lady Gregory Hotel Leisure Club & Beauty Rooms|h|3|87|Ennis Road|H91 KN2N|||||1
+Sullivan's Royal Hotel|h|2|12|Market Square|H91 VP77||1aj|1e5||1
+Cashelview House B&B|mh||||||ux|zx|o
+Lady Gregory|h||||||18t|1fd|o
+Chalet (nom non renseigné)|ch||||||12p|22j|mo

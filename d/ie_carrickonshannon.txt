@@ -1,0 +1,16 @@
+@ie_carrickonshannon|53.2|-8.3|ie|Carrick-On-Shannon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bush Hotel|h|3|62|Main Street|N41 H5P1|||||1
+Landmark Hotel|h|4|49|Dublin Road|N41 N9W4||5ql|1ll||1
+Cryans Hotel on the Quay|h|3|24|Bridge Street|N41 PX65|||||1
+Aisleigh|mh|3|10|Attyrory|N41 TK64||5q9|1ry||1
+Derrbehy House|mh||3|Lough Allen, Arigna|N41 TN96|||||1
+Cryan's Hotel|h||||||5qk|1l9|o
+Leixlip House Hotel|h||||||19z|dz6|o
+Carrick Craft|x|||The Marina, Saint George's Terrace|N41 XA00||||m|1
+Carrick Plaza Suites|x|||Mercantile Plaza, Bridge Street|N41 Y4AO||||m|1
+Carrick Self Catering|x|||Quay Road|N41 DT89||||m|1
+Library Court Apartments|x|||Library Court, Priest's Lane|N41 CF68||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||5pf|1j3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||5q9|1rx|mo
+The Courtyard Apartments|x|||Unit 10, Main Street|N41 V2T9||19i|dz6|m|1

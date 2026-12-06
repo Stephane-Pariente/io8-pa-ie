@@ -1,0 +1,12 @@
+@ie_arklow|52.6|-6.3|ie|Arklow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Arklow Bay Hotel|h|4|91|Sea Road|Y14 DX02||1kf|17k||1
+Bridge Hotel|h|2|15|Bridge Street|Y14 A303||1j3|151||1
+Royal Hotel Arklow|h||12|25 Main Street|Y14 C9E2|||||1
+Glenart castle|h|||Vale Road|||1ly|tg|o
+Moneyland Farm|mh||||||1dd|12x|o
+Port a chulaigh|mh||||||1k3|16i|o
+Weaman B&B|mh||||||1iz|157|o
+Ballybeg House & Cottages|x|||Ballinglen, Tinahely|Y14 R201||||m|1
+Moneylands Farm|x|||Moneylands Farm|Y14 F858||||m|1
+Sheepwalk House & Cottages|x|||Beech Road|Y14 XK44||||m|1

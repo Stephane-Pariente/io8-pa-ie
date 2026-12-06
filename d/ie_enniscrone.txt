@@ -1,0 +1,7 @@
+@ie_enniscrone|54.1|-9.2|ie|Enniscrone
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Point View|mh||||||v4|t1|o
+St. Martins|mh||||||v6|t9|o
+Cahermore Holiday Village|x|4||Carrowhubbock South|F26 P302||||m|1
+Ceol na Mara|x|||Ceol na Mara, Main Street|F26 D2X8||v6|t6|m|1
+Ocean Sands Apartments|x|||Main Street|F26 Y3Y9||vd|tc|m|1

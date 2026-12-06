@@ -1,0 +1,5 @@
+@ie_fanore|52.9|-9.5|ie|Fanore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Orchid House|mh|3|4|Derreen West, Craggagh|H91 HW68||1hs|1hx||1
+Fanore Cottages|mh||||||1ra|1qr|o
+Into the Burren|x|||Murroughtoohy South|H91 A33D||||m|1

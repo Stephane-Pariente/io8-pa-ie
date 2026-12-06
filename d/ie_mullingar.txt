@@ -1,0 +1,22 @@
+@ie_mullingar|53.3|-7.8|ie|Mullingar
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bloomfield House Hotel, Leisure Club & Spa|h|4|111|Belvedere|N91 HP8E|||||1
+Mullingar Park Hotel|h|4|95|Dublin Road|N91 A4EP||1py|3ts||1
+Greville Arms Hotel|h|3|37|33-37 Pearse Street|N91 X9RN||1qn|3jk||1
+Annebrook House Hotel|h|4|28|Austin Friars Street|N91 YH2F||1qg|3k6||1
+Newbury|h|3|27|45-57 Dominick Street|N91 YP9Y||1qa|3ht||1
+Marlinstown Court|mh|4|5|Marlinstown|N91 AX76||1pr|3t9||1
+Austin Friar Hotel|h||||||1qv|3kk|o
+Bloomfield House Hotel|h|||Lynn|N91 HP8E||1g5|3dm|o
+Dunromin Lodge|mh||||||1sx|1i3|o
+Feericks Hotel and Restaurant|h||||||2r4|25f|o
+Glenmore House B&B|mh|||Dublin Road|N91 Y526||1qh|3oy|o
+Hotel Castlepollard|h||||||2xd|3v6|o
+Inny River Lodge|mh||||||2gf|24g|o
+Lake Lodge.ie|mh|||Ballinafid|N91 Y293||2bj|30j|o
+Lough Bishop Country House B&B|mh||||||2ky|42y|o
+Mullingar B&B|mh||||||1qj|3j6|o
+Prospect B&B|mh|||Prospect|||1qd|3mz|o
+Railway House B&B|mh||||||1qd|3hp|o
+Lakelodge|x|4||Ballinafid|N91 Y293||||m|1
+Lough Ennell Caravan Park|cp|||Tudenham Shore, Carrickwood|N91 P798||||m|1

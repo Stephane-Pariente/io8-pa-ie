@@ -1,0 +1,5 @@
+@ie_furbo|53.1|-9.4|ie|Furbo
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Connemara Coast Hotel|h|4|141|Cushmaigmore|H91 KX27||158|1jc||1
+Pádraicín’s|mh|||Furbo Hill|H91 YW68||15s|1cn|o
+Chalet (nom non renseigné)|ch||||||157|11t|mo

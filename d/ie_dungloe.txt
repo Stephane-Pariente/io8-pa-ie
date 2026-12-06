@@ -1,0 +1,16 @@
+@ie_dungloe|54.7|-8.7|ie|Dungloe
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Waterfront Hotel|h|4|49|Meenmore, Dungloe|F94 W974|||||1
+Sweeney's Hotel|h||16|18 Lower Main Street|F94 N74X|||||1
+Radharc an Oileain|mh|3|3|Quay Road|F94 DV70|||||1
+Arranmore Hostel|ah||||||27v|1k8|o
+Atlantic House|mh|||Lower Main Road|||1xn|2m9|o
+Carey's Viking House Hotel|h||||||2f2|2bf|o
+Killeens|h||||||249|1f4|o
+The Cove|mh||||||288|1k7|o
+Ard Cashel|ap||||||1xy|2m3|mo
+Chalet (nom non renseigné)|ch||||||1w7|2kp|mo
+Chalet (nom non renseigné)|ch||||||1c8|2wg|mo
+Fairgreen Holiday Cottages|x|3||Meenmore|F94 H286||||m|1
+Inishcoo|ch||||||26s|1un|mo
+Termon House - Irish Landmark Trust|x|||Termon, Maghery|F94 R8NO||||m|1

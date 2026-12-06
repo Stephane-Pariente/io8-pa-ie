@@ -1,0 +1,5 @@
+@ie_kilcullen|53.0|-7.0|ie|Kilcullen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rooms at Bardons|mh||||||10i|1z0|o
+Teach Baile Máirtín|mh||||||tu|1dg|o
+Ash House Bed and Breakfast|x|||Blackhall, Calverstown|R56 KP48||||m|1

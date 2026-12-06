@@ -1,0 +1,4 @@
+@ie_ballintra|0|0|ie|Ballintra
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lough Mardal Lodge|x|4||Bradlieve|F94 W4FE||||m|1
+Scotts Holiday Homes|x|||Murvagh|F94 Y7N8||||m|1

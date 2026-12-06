@@ -1,0 +1,4 @@
+@ie_dublin13|0|0|ie|Dublin 13
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+White Sands Hotel|h||58|Strand Road, Portmarnock|D13 W7X2|||||1
+Marine Hotel|h|3|56|Sutton Cross, Sutton|D13 P3Y8|||||1

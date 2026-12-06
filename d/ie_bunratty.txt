@@ -1,0 +1,16 @@
+@ie_bunratty|52.5|-9.0|ie|Bunratty
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bunratty Castle Hotel|h||138|Bunratty West|V95 DW9N||1ih|1ff||1
+Bunratty Manor Hotel|h|3|20|Bunratty Village|V95 N2D7||1j6|1ek||1
+Bunratty Courtyard Guesthouse|mh|3|10|Bunratty West|V95 W275|||||1
+Park House|mh|4|6|Low Road, Bunratty East|V95 HH68|||||1
+Avarest|mh|4|4|Hurler's Cross|V14 Y300|||||1
+Briar Lodge|mh|3|4|15 Briar Park, Hill Road|V95 W942|||||1
+Bunratty Haven|mh|4|4|Clonmoney North|V95 RK29|||||1
+Ashgrove House Bed & Breakfast|mh|||The Low Road|||1m7|1h5|o
+Headley Court Bed and Breakfast|mh||||||1pd|1fv|o
+Innisfree Bed & Breakfast|mh||||||1ma|1h6|o
+The Carriage Houses, Beechpark House|mh||||V95D6Y6||1q2|1er|o
+Castle Gardens Holiday Homes|x|||Bunratty Castle Gardens|V95 Y208||||m|1
+Cluain Raite|x|3||Bunratty West|V95 PP20||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1hx|1vd|mo

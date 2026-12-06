@@ -1,0 +1,5 @@
+@ie_killenard|53.0|-7.3|ie|Killenard
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Heritage|h|4|98|Killenard|R32 PW10||115|15c||1
+Maison d'hôtes (nom non renseigné)|mh||||||1rd|1ua|mo
+The Heritage Apartments|x|||The Heritage|R32 PW10||115|15c|m|1

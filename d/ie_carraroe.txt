@@ -1,0 +1,6 @@
+@ie_carraroe|53.6|-7.4|ie|Carraroe
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+An Dóilín Hotel|h||10|Carraroe North|H91 E52E|||||1
+Carraroe Holiday Village|x|4||Carraroe Holiday Village, Carraroe|H91 X792||||m|1
+Chalet (nom non renseigné)|ch||||||1fn|12b|mo
+Orchard Cottage|x|4||Carragubada|F91 HK43||1fo|12a|m|1

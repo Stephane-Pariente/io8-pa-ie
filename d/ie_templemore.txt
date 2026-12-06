@@ -1,0 +1,6 @@
+@ie_templemore|52.6|-8.0|ie|Templemore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Templemore Arms Hotel|h|3|15|93 Main Street|E41 CC42||1is|1ac||1
+Codladh Sámh|mh||||||1ic|19d|o
+Mountain View B&B|mh||||||1o3|1bd|o
+Templemore B&B|mh|||Featherbed Lane|||1fw|14x|o

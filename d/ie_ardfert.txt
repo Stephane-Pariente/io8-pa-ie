@@ -1,0 +1,4 @@
+@ie_ardfert|0|0|ie|Ardfert
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Curlew Cottage|x|||Curlew Cottage, Barrow West|V92 WC9Y||||m|1
+Sir Rogers Caravan and Camping Park|cp|3||Sandy Lane, Banna|V92 WV83||||m|1

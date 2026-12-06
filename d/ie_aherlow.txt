@@ -1,0 +1,11 @@
+@ie_aherlow|52.2|-8.5|ie|Aherlow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Aherlow House Hotel|h|3|30|Glen Of Aherlow|E34 VW22|||||1
+Aherlow House Hotel and Lodges|h||||E34 VW22||1qf|2dj|o
+Glengarra Mountain Lodge|ah||||||12z|2yh|o
+Appartement touristique (nom non renseigné)|ap||||||1qo|2dr|mo
+Appartement touristique (nom non renseigné)|ap||||||1qe|2ea|mo
+Ballinacourty House|cp|4||Ballinacourty|E34 DF43||1o2|28j|m|1
+Chalet (nom non renseigné)|ch||||||1oy|2cq|mo
+Glen of Aherlow Caravan & Camping Park|cp|4||Newtown|E34 NH58||1pb|2en|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||21f|159|mo

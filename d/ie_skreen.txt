@@ -1,0 +1,6 @@
+@ie_skreen|51.9|-10.6|ie|Skreen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Garvey's Farmhouse|mh||||||1mw|1kr|o
+Slea Head Farm / Café na Trá|mh||||||1ll|144|o
+Katie Ann's Cottage|x|||Laragh|F91 PD71||||m|1
+The Old Irish Farmhouse|x|||Carrowcullen|F91 EVK6||1jj|18q|m|1

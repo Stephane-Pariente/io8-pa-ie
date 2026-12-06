@@ -1,0 +1,9 @@
+@ie_clogheen|52.1|-8.2|ie|Clogheen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyboy House B&B|mh||||||1eo|1rl|o
+Kilcoran Lodge Hotel|h|3|||||1w1|1bo|o
+The Hermitage B&B|mh||||||1dp|1kn|o
+The Old Convent|h||||||1bm|1lx|o
+The Sallows|ah|||Lower Main Street|||1df|1ks|o
+GarryDuff Farm|ch||||||1if|291|mo
+Parsons Green|cp|3||Ballyboy West|E21 A377||||m|1

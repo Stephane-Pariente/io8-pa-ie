@@ -1,0 +1,3 @@
+@ie_ballisodare|0|0|ie|Ballisodare
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Seashore|mh|4|3|Lisduff|F91 HT38|||||1

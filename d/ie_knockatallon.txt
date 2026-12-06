@@ -1,0 +1,3 @@
+@ie_knockatallon|0|0|ie|Knockatallon
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Sliabh Beagh Hotel & Tourism Centre|h|2|12|Corlatt|H18 H985|||||1

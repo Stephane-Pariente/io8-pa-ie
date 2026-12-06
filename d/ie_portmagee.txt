@@ -1,0 +1,5 @@
+@ie_portmagee|52.1|-7.1|ie|Portmagee
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Moorings|h|3|17|Portmagee Village|V23 RX05||xt|19t||1
+Chalet (nom non renseigné)|ch||||||sb|xw|mo
+Wild Atlantic Pods|x|||Atlantic Sunset, New Road|V23 AK46||||m|1

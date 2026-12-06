@@ -1,0 +1,4 @@
+@ie_hollywood|0|0|ie|Hollywood
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Abhainn Ri Cottages|x|4||Ballintober|W91 W310||||m|1
+Abhainn Ri Farmhouse & Suite|x|||Ballintober|W91 W2P1||||m|1

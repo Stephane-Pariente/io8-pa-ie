@@ -1,0 +1,3 @@
+@ie_ballyfin|52.9|-7.6|ie|Ballyfin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyfin Demesne|h|5|21|Ballyfin Demesne|R32 PN34||17p|1ar||1

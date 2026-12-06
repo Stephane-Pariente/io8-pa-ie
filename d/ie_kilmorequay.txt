@@ -1,0 +1,9 @@
+@ie_kilmorequay|52.0|-6.7|ie|Kilmore Quay
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Oak Tree Lane Bed and Breakfast|mh||5||||1o7|16q|o
+Harbour Lights|mh|||Kilmore Road|||1ce|uo|o
+Quay House B&B|mh|||Kilmore Road|||1d8|w2|o
+Saltees Coast|h||||||1dk|vz|o
+Bluebell Cottage|x|||Nemestown|Y35 P893||||m|1
+Kilmore Quay Marina|x|||West Pier|Y35 DX85||||m|1
+Mill Road Farm|x|4||Mill Road|Y35 A596||||m|1

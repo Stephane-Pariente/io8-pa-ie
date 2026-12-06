@@ -1,0 +1,5 @@
+@ie_listowel|0|0|ie|Listowel
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Listowel Arms Hotel|h|3|42|The Square|V31 V962|||||1
+North County House|mh|3|6|67 Church Street|V31 VK75|||||1
+Billeragh House|ah|||Billeragh|V31 P440|||||1

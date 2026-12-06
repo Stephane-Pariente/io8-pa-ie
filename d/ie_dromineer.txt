@@ -1,0 +1,3 @@
+@ie_dromineer|0|0|ie|Dromineer
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Gort na gCapall Cottage|x|4||Annaghbeg|E45 RW02||||m|1

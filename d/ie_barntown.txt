@@ -1,0 +1,4 @@
+@ie_barntown|0|0|ie|Barntown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glen Hill|mh|3|5|Ballygoman|Y35 R260|||||1
+Old Boley Country House|x|4||Old Boley|Y35 X662||||m|1

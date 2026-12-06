@@ -1,0 +1,4 @@
+@ie_kiltimagh|0|0|ie|Kiltimagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kiltimagh Park Hotel|h|4|49|Corrahoor|F12 NY17|||||1
+Cill Aodain Court Hotel|h|3|17|Main Street|F12 RH95|||||1

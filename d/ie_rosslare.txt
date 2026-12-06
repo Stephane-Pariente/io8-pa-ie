@@ -1,0 +1,10 @@
+@ie_rosslare|52.1|-6.5|ie|Rosslare
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kelly's Resort Hotel|h|4|120|Rosslare|Y35 Y83V||1cm|v0||1
+Tuskar House by the Sea|mh||6|St. Martins Road, Rosslare Harbour|Y35 P6XO|||||1
+Burrow Park|ch|||Burrow Park|||1gt|t7|mo
+Central Holiday Park Rosslare|ch||||||1cj|ug|mo
+Chalet (nom non renseigné)|ch||||||1gw|tk|mo
+Chalet (nom non renseigné)|ch||||||1h3|t0|mo
+Chalet (nom non renseigné)|ch||||||1gi|th|mo
+St Awaries Cottage|ch|||St Awaries|Y35 E2P3||to|z7|mo

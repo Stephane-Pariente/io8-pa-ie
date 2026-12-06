@@ -1,0 +1,12 @@
+@ie_kells|51.9|-10.2|ie|Kells
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Headfort Arms Hotel|h|4|45|Headfort Place|A82 D2C1||e3k|pnp||1
+Taobh Coille|mh|3|3|Gleensk|V23 T277||11m|122||1
+Caitin's Pub & Accommodation|ah||||||10w|xy|o
+Kells Holiday Hostel|ah||||||e4f|plt|o
+Teach Cuailgne B&B|mh||||||ebl|pwo|o
+Teach Tailteann|mh||||||dvv|qd6|o
+The Owl's Rest|mh||||||e13|pxs|o
+White Gables B&B|mh|4|||||e3g|poj|o
+Caitins Pub & Accommodation|x|||Gleensk|V23 KO23||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||ebl|pwk|mo

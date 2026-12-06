@@ -1,0 +1,23 @@
+@ie_glendalough|52.8|-6.5|ie|Glendalough
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glendalough Hotel|h|3|44|Glendalough|A98 X9C1||1mq|1cg||1
+Lynhams Hotel|h|3|13|Laragh|A98 K576|||||1
+Bramble Rock|mh|4|4|Laragh East|A98 HK49||1ma|1lv||1
+Derrybawn Mountain Lodge|ah||||||1h9|1h9|o
+Derrymore House|mh||||||1m6|18l|o
+Dunroamin House|mh||||||1m5|1j5|o
+Glendalough Hermitage|mh||||||1me|1ij|o
+Glendalough International Hostel|ah||||||1ms|1b2|o
+Glendalough International Youth Hostel|ah|||The Lodge, Camaderry|A98 F576|||||1
+Heather House|mh||||||1ly|1jt|o
+Lynham's Hostel|ah||||||1lq|1kb|o
+Pinewood Lodge|mh||||||1n3|1in|o
+Riversdale House|mh||||||1oa|18d|o
+Riverside Bed and Breakfast|mh||||||1kl|1k0|o
+Trooperstown Wood Lodge|mh||||||1na|1ph|o
+Tudor Lodge Bed and Breakfast|mh||||||1ko|1k0|o
+Woodbrook Bed and Breakfast|mh||||||1kj|1jz|o
+Glendale Holiday Cottages|ch||||||1lq|1na|mo
+Glendalough Glamping|x|4||Laragh|A98 C6X5||1n2|1l0|m|1
+Riverside|x|||Riverside, Laragh|A67 HH95||||m|1
+The Deerstone Eco Hideaway|x|||Glendale, Laragh East|A98 K599||||m|1

@@ -1,0 +1,28 @@
+@ie_cashel|52.3|-10.0|ie|Cashel
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cashel Palace Hotel|h|5|42|Main Street|E25 EF61||1od|gab||1
+Cashel House Hotel|h|4|29|Galway|H91 XE10||8n0|1hc||1
+Baileys Hotel Cashel|h|4|20|42 Main Street|E25 XF79|||||1
+Rockville House|mh||6|10 Moor Lane|E25 YA38||1ot|gao||1
+Copperfield House|mh|4|5|Boherclogh Street|E25 XD68|||||1
+Rossroe Lodge|mh|4|4|Rossroe|H91 V20K||8hq|11t||1
+Ashmore House|mh||||||1nx|gay|o
+Bailey's Hotel|h|||Main Street 42|E25 XF79||1nx|ga5|o
+Carna Bay Hotel|h||||||7x5|18s|o
+Dundrum House Hotel|h||||||1xh|f7b|o
+International Hostel|ah||||||1o0|gar|o
+Ladyswell B&B|mh||||||1p3|gay|o
+O'Briens Holiday Lodge|ah||||||1p6|g8d|o
+Peggy O'Neills B&B|mh||||||1nz|g85|o
+Radharc na nOileán|mh||||||7tw|2s2|o
+Teac Wattie's B&B|mh|||Dominic Street 14|||1op|gaq|o
+Zetland Hotel|h||||||8lz|1ku|o
+Doon House|x|||Doon House, Doonreaghan|H91 R6Y5||||m|1
+Hôtel (nom non renseigné)|h||||||1oa|gaj|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1nl|g9r|mo
+Maison d'hôtes (nom non renseigné)|mh||||||84v|28x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||82t|28h|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1p6|g8c|mo
+O'Briens Cashel Lodge|cp|||Saint Patrick's Rock|E25 PY79||||m|1
+O'Briens' Cashel Lodge|x|||Cashel Lodge, St. Patrick's Rock|E25 PY79||||m|1
+The Farmhouse|ch||||||194|fvu|mo

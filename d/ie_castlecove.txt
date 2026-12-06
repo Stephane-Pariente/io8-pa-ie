@@ -1,0 +1,4 @@
+@ie_castlecove|0|0|ie|Castlecove
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Dereenaraig|x|||Liss Upper|V93 D2Y1||||m|1
+Westcove House|x|||Westcove|V93 X5V0||||m|1

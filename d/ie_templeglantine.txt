@@ -1,0 +1,5 @@
+@ie_templeglantine|52.2|-9.3|ie|Templeglantine
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Devon Inn Hotel|h|3|58|Templeglantine East|V94 H489||1is|yz||1
+Greenway Glamping|x|4||Meenoline South|V94 4N24||||m|1
+Mary Lacys Place|x|||Meenoline South|V94 4N24||||m|1

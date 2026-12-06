@@ -1,0 +1,3 @@
+@ie_millstreettown|0|0|ie|Millstreet Town
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Knockdrish|mh|3|3|Knockdrish, Drishane Road|P51 YE20|||||1

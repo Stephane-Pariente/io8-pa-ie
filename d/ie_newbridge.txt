@@ -1,0 +1,8 @@
+@ie_newbridge|53.0|-7.0|ie|Newbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Keadeen Hotel|h|4|69|Ballymany|W12 T925||1bc|1fh||1
+The Gables|mh|3|29|Ryston, Kilcullen Road|W12 C864|||||1
+Eyre Powell|h|||Main Street|||1en|1l0|o
+The Gables Guest House & Leisure Centre|h|||Athgarvan Road|||1cn|1lh|o
+Lavender Cottage|x|||Walshestown|W12 HE93||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||18z|1n5|mo

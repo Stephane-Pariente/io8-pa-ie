@@ -1,0 +1,30 @@
+@ie_dungarvan|51.9|-7.8|ie|Dungarvan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Park Hotel and Leisure Centre|h|4|105|Shandon Road|X35 CC97|||||1
+Lawlors Hotel|h|3|84|Bridge Street|X35 DT04|||||1
+Clonea Strand Hotel|h||58|Tallacoolmore|X35 C624|||||1
+Gold Coast Golf Hotel|h|3|19|Ballinacourty|X35 EA40|||||1
+The Hat Maker Hotel|h||16|12 Parnell Street|X35 V577|||||1
+Barrowview B & B|mh||||||5dd|6l3|o
+Brenda's Bed and Breakfast|mh||||||5cq|6v1|o
+Carrickmourne House|mh|||Carrickmourne, Co. Kilkenny Ireland|||4pr|5c9|o
+Cois Cuain|mh||||X35 HD28||15z|1vj|o
+Comeragh View|mh||||||1n3|298|o
+Gold Coast Resort Hotel|h||||||1fj|1ru|o
+Laurel House|mh||||||5fk|6lj|o
+Ocean View B&B|mh||||X35 X250||164|1vu|o
+St. Anthony's|mh||||||1hl|1gn|o
+Tannery Townhouse|mh||||||1ge|1ep|o
+The Columbian|mh||||X35 E168||143|1ok|o
+The Park Hotel|h|||Shandon Road|X35 CC97||1i2|1cz|o
+Tudor House|mh|||Saint Mary Street|||1ge|1di|o
+Bayview Caravan and Camping Park|cp|4||Gold Coast Road|X35 EA40||||m|1
+Casey's Caravan and Camping Park|cp|4||Tallacoole, Clonea|X35 EP20||||m|1
+Crew's Restaurant & Accommodation|x|||27A Church Street|X35 YP08||||m|1
+Crews Boutique B&B|x|||27A Church Street|X35 YP08||||m|1
+Glenmore Villa|x|||Glenmore|X35 PE89||||m|1
+Kilbawn Country House|x|||Cloghala|R95 V6PO||58s|5co|m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1g7|1wd|mo
+No.12|x|||12 Cois Abha, Sean Dún|X35 DY82||||m|1
+Tannery Restaurant, Townhouse and Cookery School|x|||Quay Street|X35 XN99||||m|1
+The Getaway|x|||The Getaway, Kilnafrehan East|X35 RT18||1sv|1hj|m|1

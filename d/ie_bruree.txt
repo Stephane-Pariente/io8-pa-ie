@@ -1,0 +1,4 @@
+@ie_bruree|0|0|ie|Bruree
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballyteigue House|x|4||Ballytigue Upper|V35 Y478||||m|1
+Courtyard Cottage|x|||Ballyteigue, Rockhill|V35 Y478||||m|1

@@ -1,0 +1,4 @@
+@ie_carrigallen|0|0|ie|Carrigallen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Kilbrackan Arms Hotel|h|2|12|Main Street|H12 T270|||||1
+Allendale|mh|3|3|Longford Road|H12 E642|||||1

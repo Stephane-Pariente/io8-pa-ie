@@ -1,0 +1,4 @@
+@ie_ramelton|0|0|ie|Ramelton
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Oakwell Holiday Village|x|||Ballylin|F92 VXC4||||m|1
+Riverfront Apartments at The Blue Goat|x|||The Quay, Rossreagh|F92 D9KE||||m|1

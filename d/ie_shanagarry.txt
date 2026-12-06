@@ -1,0 +1,5 @@
+@ie_shanagarry|51.7|-8.2|ie|Shanagarry
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ballymaloe House|h||32|Ballymaloe More|P25 YO70|||||1
+White Lodge B&B|mh||5||||16j|1d9|o
+Maison d'hôtes (nom non renseigné)|mh||||||16k|1da|mo

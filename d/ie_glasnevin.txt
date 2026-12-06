@@ -1,0 +1,4 @@
+@ie_glasnevin|0|0|ie|Glasnevin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+DCU All Hallows Campus|x|||Campus Residences DAC, Dublin City University|D09 W6Y4||||m|1
+DCU Rooms Glasnevin|x|||Campus Residences, Dublin City University|D09 W6Y4||||m|1

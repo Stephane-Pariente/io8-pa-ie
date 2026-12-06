@@ -1,0 +1,9 @@
+@ie_ballycastle|54.1|-9.7|ie|Ballycastle
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Stella Maris Shore House|h|4|10|Killerduff|F26 YX97|||||1
+Bourke's of Ballycastle|ah||||||1dx|2jl|o
+Creevagh Heights|mh||||||1j1|3e0|o
+Donmar Cottage|ah||||||1gl|2ic|o
+Keadyville House B&B|mh||||||1ck|2mm|o
+Stella Maris Country House Hotel|h||||||1jg|2dg|o
+Maison d'hôtes (nom non renseigné)|mh||||||1if|16d|mo

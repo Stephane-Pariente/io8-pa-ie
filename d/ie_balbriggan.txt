@@ -1,0 +1,4 @@
+@ie_balbriggan|53.5|-6.3|ie|Balbriggan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bracken Court|h|4|66|Bridge Street|K32 D521||u9|wm||1
+Bedford House Hotel|h|||Church Street 1|K32 YY92||u3|x9|o

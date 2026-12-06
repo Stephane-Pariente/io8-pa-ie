@@ -1,0 +1,7 @@
+@ie_cleggan|53.4|-10.3|ie|Cleggan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Ocean Wave|mh|3|4|Sellerna|H71 EF84||17w|18q||1
+Harbour House|mh||||||17h|1fr|o
+Hazelbrook Farmhouse B&B|mh||||||176|1f4|o
+Oliver’s|mh|||Main Street|H71 FF80||17h|1gd|o
+Claddaghduff Cottage|ch||||||13q|191|mo

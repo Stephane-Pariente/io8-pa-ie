@@ -1,0 +1,7 @@
+@ie_inverin|53.1|-9.7|ie|Inverin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tigh Chualain|mh|3|9|Kilroe East|H91 P654||147|2oo||1
+Aran View B&B|mh||||||144|2ur|o
+Ard Aoibhinn B&B|mh||||||143|2xj|o
+Ard Eoinin B&B|mh||||||150|31m|o
+Cois Cuain B&B|mh||||||1bg|15y|o

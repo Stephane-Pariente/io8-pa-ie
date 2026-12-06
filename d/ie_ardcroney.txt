@@ -1,0 +1,4 @@
+@ie_ardcroney|52.8|-8.4|ie|Ardcroney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ashley Park House|mh|4|6|Ashleypark|E45 RW32||yx|1p2||1
+Lough Derg House|mh||||||yv|y7|o

@@ -1,0 +1,7 @@
+@ie_ballinasloe|53.2|-8.4|ie|Ballinasloe
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Shearwater Hotel & Spa|h|4|104|Marina Point, Canal Drive|H53 F5P9||z4|1e7||1
+Gullane's Hotel|h|2|27|Main Street|H53 DC99||10a|1dp||1
+Moycarn Lodge and Marina|h||15|Shannonbridge Road|H53 AC83||xr|1kc||1
+Haydens|h|||Dunlo Street|||zm|1d4|o
+Maison d'hôtes (nom non renseigné)|mh||||||u3|17b|mo

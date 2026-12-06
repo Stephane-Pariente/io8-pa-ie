@@ -1,0 +1,4 @@
+@ie_rathkeale|52.3|-9.1|ie|Rathkeale
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Rathkeale House Hotel|h|3|27|Main Street, Rathkeale|V94 NP64||1px|17z||1
+The Mustard Seed at Echo Lodge|h|4|18||||1cs|1sr|o

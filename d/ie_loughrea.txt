@@ -1,0 +1,9 @@
+@ie_loughrea|53.0|-8.9|ie|Loughrea
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lough Rea Hotel & Spa|h|4|91|Athenry Road|H62 Y189||1ka|2f7||1
+Meadow Court|h|4|21|Clostoken|H62 N922||1mc|21c||1
+Bookeen Hall|mh||||||1ze|23z|o
+Brodericks|h||||||1je|2l1|o
+Loughrea Lodge|mh|||Bride Street|H62TE22||1j9|2kq|o
+Maison d'hôtes (nom non renseigné)|mh||||||1jb|2in|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wdky|||14d|19j|mo

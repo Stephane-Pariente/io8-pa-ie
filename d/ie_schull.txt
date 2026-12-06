@@ -1,0 +1,6 @@
+@ie_schull|51.4|-9.7|ie|Schull
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Schull Harbour Hotel|h|3|30|East End|P81 DY88||zc|17e||1
+Grove House Schull|x|||Grove House, Colla Road|P81 H725||||m|1
+Lednura|ap||||||z8|15n|mo
+Schull Harbour Apartments|x|||Main Street|P81 DY88||zc|17e|m|1

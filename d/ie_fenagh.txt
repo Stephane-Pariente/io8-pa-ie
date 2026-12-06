@@ -1,0 +1,3 @@
+@ie_fenagh|0|0|ie|Fenagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Old Rectory Apartments - Loft|ap|4||Glebe House, Glebe|N41 AK31||||m|1

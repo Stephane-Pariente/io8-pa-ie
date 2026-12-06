@@ -1,0 +1,11 @@
+@ie_cahersiveen|51.8|-10.4|ie|Cahersiveen
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+San Antoine|mh|3|6|Valentia Road, Garranebane|V23 VN81||13d|19s||1
+O'Connor's B&B|mh||2|Strandsend|V23 T802|||||1
+Kerry Coast|h||||||14v|1d2|o
+O'Sheas|mh||||||14y|1cz|o
+Quinlan & Cooke Boutique Town House|h||||||14j|1c3|o
+Sive|ah||||||154|1ds|o
+Southern Sun|mh||||||160|1gl|o
+The Final Furlong|mh||||||17o|1lc|o
+Maison d'hôtes (nom non renseigné)|mh||||||14e|1bi|mo

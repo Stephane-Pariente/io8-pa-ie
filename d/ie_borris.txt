@@ -1,0 +1,7 @@
+@ie_borris|0|0|ie|Borris
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Step House|h|4|20|Main Street, Knocknagundarragh|R95 V2CR|||||1
+Blackstairs Ecotrails|x|||Old Rectory, Killedmond|R95 N1K7||||m|1
+Borris House|x|||Borris|R95 W983||||m|1
+Joyce's Borris|x|||Main Street|R95 DV76||||m|1
+Osborne's Storehouse|x|||Rathanna|R95 R2A4||||m|1

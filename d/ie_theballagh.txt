@@ -1,0 +1,3 @@
+@ie_theballagh|0|0|ie|The Ballagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Trading Post Camper Park|cp|4||Ballinamona, Ballaghkeen|Y21 A093||||m|1

@@ -1,0 +1,6 @@
+@ie_barna|53.1|-9.3|ie|Barna
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Twelve|h|4|47|Freeport|H91 Y3KA||162|14w||1
+Seaclusion Barna|h||8|Galway Bay 9|H91 Y39P||15c|11v|o
+Galway Coast Cottages|x|||10 Galway Bay Cottages, Forramoyle East|H91 VXY0||||m|1
+Tubbrid Castle|x|||Tubbrid Castle|E41 AE93||||m|1

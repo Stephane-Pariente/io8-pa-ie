@@ -1,0 +1,3 @@
+@ie_glencolumkille|0|0|ie|Glencolumkille
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Malinbeg Hostel|ah|||Malin Beg|F94 CX31|||||1

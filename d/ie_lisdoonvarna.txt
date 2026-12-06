@@ -1,0 +1,23 @@
+@ie_lisdoonvarna|52.8|-9.5|ie|Lisdoonvarna
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hydro Hotel|h|3|110|Main Street|V95 RY61|||||1
+Wild Honey Inn|mh|4|13|Kincora Road|V95 P234||1ri|1kp||1
+Royal Spa Hotel|h|2|12|Main Street|V95 X6WX||1rj|1mb||1
+Rathbaun Hotel|h|2|11|Main Street|V95 Y768||1rj|1mh||1
+Ravine Hotel|h||11|Main Street|V95 RWF5||1rv|1mb||1
+Sheedy's Hotel & Restaurant|h|4|11|Main Street|V95 NH22|||||1
+Slieve Elva B&B|mh|3|4|Kilmoon|V95 TX62|||||1
+Crosswinds|mh|3|3|Aughiskamore|V95 WOY2|||||1
+Burren Breeze|mh||||||1rc|1hu|o
+Gowlaun O'Flahertys Bed&Breakfast|mh||||||1rq|1o3|o
+Kilfenora Hostel|ah||||||1gs|25x|o
+O'Loughlin's Bed & Breakfast|mh|||Main Street|||1rz|1mj|o
+Sleepzone Clare|ah|||Kincora Road|V95 WP40|||||1
+The Boghill Centre|ah||||||1o8|1wh|o
+The Burren Hostel|ah||||||1rk|1ld|o
+The Imperial Hotel|h||||||1rf|1mh|o
+Woodhaven B & B|mh|3|||||1rg|1gx|o
+Hôtel (nom non renseigné)|h||||||1ov|1f4|mo
+Imperial Lodge|x|||Main Street|V95 AFH7||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1q1|1oo|mo
+The Ritz Bar|x|||The Square|V95 Y624||||m|1

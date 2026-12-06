@@ -1,0 +1,5 @@
+@ie_glenties|54.6|-8.4|ie|Glenties
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Highlands Hotel|h|3|30|Main Street|F94 NT67||1ig|wt||1
+Glenties|ah||||||1i9|wz|o
+The sustainble cottage|mh||||||1eq|12k|o

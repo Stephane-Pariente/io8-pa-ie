@@ -1,0 +1,3 @@
+@ie_killotteran|0|0|ie|Killotteran
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Greenway Manor Hotel|h||22|Old Kilmeaden Road|X91 X4RP|||||1

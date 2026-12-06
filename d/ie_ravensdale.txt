@@ -1,0 +1,4 @@
+@ie_ravensdale|53.9|-6.5|ie|Ravensdale
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Carrickdale Hotel|h|4|126|Carrickcarnan|A91 PR63||1jj|12t||1
+The Grand Central Hotel|h||||||1gi|1vc|o

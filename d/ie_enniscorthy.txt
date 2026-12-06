@@ -1,0 +1,10 @@
+@ie_enniscorthy|52.3|-6.7|ie|Enniscorthy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Riverside Park Hotel and Leisure Club|h|4|100|The Promenade|Y21 T2F4||1iw|10z||1
+Monart Destination Spa|h|5|70|The Still|Y21 XY79|||||1
+Treacys Hotel|h|4|48|Templeshannon|Y21 V0F5|||||1
+Slaney Suites|h||18|Station Road|||1kl|111|o
+Murphy's B&B|mh|||Main Street|||1k6|101|o
+Old Bridge House|mh|||Slaney Street|||1k4|110|o
+Treacy's Hotel|h|4||Templeshannon|||1ke|11g|o
+Blackstairs Glamping|x|||Killanne|Y21 AK2D||||m|1

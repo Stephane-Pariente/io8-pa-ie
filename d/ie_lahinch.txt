@@ -1,0 +1,18 @@
+@ie_lahinch|52.8|-9.5|ie|Lahinch
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lahinch Coast Hotel & Suites|h|4|131|Main Street, Station Road|V95 VP9H||10m|177||1
+Vaughan Lodge|h|4|32|Ennistymon Road|V95 WF30||112|186||1
+Sancta Maria Hotel|h|2|24|Ennistymon Road|V95 YK37|||||1
+Lehinch Lodge|mh|3|15|Ennistymon Road|V95 NX68|||||1
+The Atlantic Hotel|h|3|14|Main Street, Main Street|V95 D525|||||1
+The Shamrock Inn Hotel|h|3|10|Main Street, Main Street|V95 A4TX|||||1
+Cois Farraige|mh|3|6|Miltown Malbay Road, Cregg|V95 DA25|||||1
+Byrne's|mh||||||12u|1lc|o
+Castleview Lodge|mh||||||11l|1ad|o
+Coach House Lodge B&B|mh||||||y4|16k|o
+Crag Shore|mh||||||xv|16n|o
+Moy House|mh||||||wr|160|o
+Santa Maria Hotel|h||||||115|17g|o
+Atlantic Way Farmhouse|x|||Rineen|V95 T677||||m|1
+Castledarcy Glamping|x|||Calluragh South|V95 F78W||||m|1
+No 5 Greenfield Park|x|4||5 Greenfield Park|V95 YF98||||m|1

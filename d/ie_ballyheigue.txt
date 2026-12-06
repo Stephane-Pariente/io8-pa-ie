@@ -1,0 +1,6 @@
+@ie_ballyheigue|52.2|-10.0|ie|Ballyheigue
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+White Sands Hotel|h|3|81|Main Street|V92 EYV9||1gh|1aa||1
+Banna Beach|h||||||12q|1el|o
+Brassil's B&B|mh||||||1gp|1as|o
+O'Neill's Bed and Breakfast|mh||||||1go|198|o

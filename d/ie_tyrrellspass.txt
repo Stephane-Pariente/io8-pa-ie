@@ -1,0 +1,3 @@
+@ie_tyrrellspass|0|0|ie|Tyrrellspass
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+New Forest Apartments|x|||New Forest Golf Club, Higginstown|N91 F782||||m|1

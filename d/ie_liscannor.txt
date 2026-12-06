@@ -1,0 +1,10 @@
+@ie_liscannor|52.8|-9.6|ie|Liscannor
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cliffs of Moher Hotel|h||23|Main Street|V95 K59V||12m|1m9||1
+Atlantic View Bed and Breakfast|mh||||||17j|1e4|o
+Cliff View Lodge|mh||||||160|1gx|o
+Liscannor Hotel|h||||||12e|1mk|o
+Vaughan's Anchor Inn|mh||||||12k|1m1|o
+Maison d'hôtes (nom non renseigné)|mh||||||17v|1q3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||11h|1k9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||13g|1nq|mo

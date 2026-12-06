@@ -1,0 +1,8 @@
+@ie_ballydavid|52.0|-10.5|ie|Ballydavid
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Imeall na Mara (Seashore House)|mh|4|6|Murreagh|V92 Y8CF|||||1
+An Sanctur|ah||||||1ia|14n|o
+Ard na Carraige|mh||||||1gn|136|o
+Ceann Trá Heights|mh||||||11b|13r|o
+Smerwick Harbour Hotel|h||||||19p|12m|o
+Campail Teach an Aragail|cp|3||Oratory House Camping, Gallarus|V92 HX95||1c6|140|m|1

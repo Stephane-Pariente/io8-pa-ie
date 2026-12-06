@@ -1,0 +1,6 @@
+@ie_carrickmacross|53.8|-6.9|ie|Carrickmacross
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Shirley Arms Hotel|h|4|25|Market Square|A81 W677||1dg|1dz||1
+Arradale House|mh|3|5|Corduffkelly|A81 PH27|||||1
+Lisaniske House|mh||||||1ci|1hw|o
+Nuremore Hotel & Country Club|h||||||19b|1kx|o

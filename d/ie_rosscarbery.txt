@@ -1,0 +1,9 @@
+@ie_rosscarbery|51.4|-9.2|ie|Rosscarbery
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Celtic Ross Hotel, Conference, Leisure Centre & Holistic Suite|h|4|66|Rosscarbery|P85 WF86|||||1
+An Rosalithir|mh|3|4|Rosalithir, Freahanes|P85 E443|||||1
+Ethan House B&B|mh|3|3|Coach Road|P85 T620|||||1
+Celtic Ross Hotel|h||||||1cw|1bi|o
+Cumar Dearg B&B|mh||||||19c|15l|o
+deBarra Lodge|mh||||P85 HY59||1gt|1ea|o
+Chalet (nom non renseigné)|ch||||||1a8|1m8|mo

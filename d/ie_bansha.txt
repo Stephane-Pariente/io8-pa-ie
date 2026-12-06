@@ -1,0 +1,7 @@
+@ie_bansha|52.3|-8.2|ie|Bansha
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bansha House|mh|3|5|Templenahurney|E34 TR23||178|12l||1
+Foxford Farm House|mh|3|3|Bansha West|E34 R598|||||1
+Shadowvale E34X773|mh||||||zu|xb|o
+Bansha Castle|x|4||Bansha Castle|E34 KH36||||m|1
+Grantstown Castle|ch||||||1m1|16o|mo

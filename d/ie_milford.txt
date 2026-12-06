@@ -1,0 +1,6 @@
+@ie_milford|54.9|-7.8|ie|Milford
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Mulroy Woods Hotel|h|4|45|Loughnakey|F92 TD4F||1d0|x5||1
+Birch Grove|x|||Birch Grove, Rossgarrow|F92 EY74||||m|1
+Millstone Cottages|x|4||Tirhomin|F92 A072||||m|1
+Willowfarmhouse|x|||Gortmacoll|F92 DCY6||||m|1

@@ -1,0 +1,15 @@
+@ie_castletroy|52.5|-8.7|ie|Castletroy
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Castletroy Park Hotel|h|4|134|Plassey Road|V94 Y0AN|||||1
+Kilmurry Lodge Hotel|h|3|109|Dublin Road|V94 WTC9||1av|14o||1
+Travelodge Castletroy|h|3|70|Park Point, Dublin Road|V94 Y83C|||||1
+Annville B&B|mh||||||1a5|18n|o
+Blackberry Way B&B|mh||||||1a9|18q|o
+Carlton Castletroy Park Hotel|h|||Plassey Park Road|||1ac|y8|o
+Castlemoor B&B|mh||||||1al|182|o
+Castletroy House B&B|mh||||||1ab|zd|o
+Castletroy Inn B&B|mh||||||1aa|z2|o
+Cregan's B&B|mh||||||1a9|yz|o
+Travelodge Limerick Castletroy|h||||||19q|vx|o
+Brennan Court Guest Accommodation|x|||University of Limerick, Kilmurry Village|V94 H5TE||||m|1
+University of Limerick Accommodation|x|||Plassey Campus Centre, University of Limerick|V94 Y672||||m|1

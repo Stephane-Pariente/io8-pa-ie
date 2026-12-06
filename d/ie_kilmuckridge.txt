@@ -1,0 +1,3 @@
+@ie_kilmuckridge|0|0|ie|Kilmuckridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Morriscastle Strand Family Caravan Park|cp|4||Morriscastle Strand, Tinacree|Y25 E9P5||||m|1

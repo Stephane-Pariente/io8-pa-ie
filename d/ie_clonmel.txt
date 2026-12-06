@@ -1,0 +1,19 @@
+@ie_clonmel|52.2|-9.9|ie|Clonmel
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Talbot Hotel Clonmel|h|4|100|Cahir Road|E91 X0N7|||||1
+Minella Hotel and Leisure Centre|h|4|90|Coleville Road|E91 FY97|||||1
+Mulcahy's Hotel|h|2|15|47 Gladstone Street|E91 C7Y8|||||1
+Raheen House Hotel|h|3|15|10 Raheen Road, Raheen|E91 AC82|||||1
+Hillcrest Guesthouse|mh|4|9|1 Árd Na Gréine|E91 AF59||f06|186||1
+Ennisdrums|mh||||||f05|16i|o
+Hearns Hotel|h||||||16o|gzc|o
+Hotel Minella|h|4||Coleville Road|E91FY97||16i|h3g|o
+McCarthy's|mh||||||16w|gzr|o
+Nagles|mh||||||18p|hx3|o
+Talbot Hotel|h||||E91 X0N7||17h|gog|o
+Trail View Lodge|mh||||||f03|19h|o
+Birdhill House and Gardens|x|||Marlfield Road|E91 NH26||||m|1
+Hôtel (nom non renseigné)|h||||||eeh|wm|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15z|gqk|mo
+Powers the Pot Caravan and Camping Park|cp|||Harneys Cross, Boola|E91 F782||||m|1
+Sheskin Lodge|ch||||||f7t|27j|mo

@@ -1,0 +1,3 @@
+@ie_killanne|0|0|ie|Killanne
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Woodbrook House|x||4|Woodbrook|Y21 TP92||||m|1

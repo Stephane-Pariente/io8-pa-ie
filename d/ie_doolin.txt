@@ -1,0 +1,83 @@
+@ie_doolin|52.8|-9.6|ie|Doolin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hotel Doolin|h|4|17|Fitz's Cross|V95 DE2X||1jw|1oo||1
+Ballinalacken Castle|h|4|15|Coast Road|V95 H998|||||1
+Fiddle & Bow Hotel|h||12|Teergonean|V95 XR0K||1o7|1qh||1
+Churchfield|mh|3|6|Killilagh|V95 K523||1p3|1rk||1
+Daly's House|mh|4|6|Doonmacfelim|V95 RW62|||||1
+Moloney House|mh|4|6|Doonmacfelim|V95 C2F7|||||1
+Twin Peaks B&B|mh|4|6|Twin Peaks|V95 KX45||1nl|1n9||1
+Doolin View B&B|mh||4|Teergonean|V95 E894||1jm|1os||1
+Doonagore Farmhouse|mh|3|4|Doonagore House, Doonagore|V95 F688||1j3|1mq||1
+Ashbrook Lodge B & B|mh|4|3||||1m5|1va|o
+Cois na hAbhann B&B|mh||3||V95 V9P1||1nw|1pp|o
+Doolin Village Accommodation|mh||3|Toomullin|V95 VHP4||1py|1sg|o
+Riverdale Farmhouse|mh|3|3||||1q2|1ya|o
+Riverside Cottage|mh|3|3|Riverside Cottage, Fisherstreet|V95 K5C7||1n3|1nw||1
+Aille River Hostel|ah||||||1o5|1pk|o
+Aran View Hotel|h||||||1rb|1t1|o
+Atlantic Sunset|mh||||||1lv|1wh|o
+B&B Ocean View|mh||||||1fr|1g9|o
+Ballinalacken Castle Country House and Restaurant|h||||||1wh|20s|o
+Blackberry Lodge Accomodation|mh||||||1pa|1sv|o
+Boherbui B&B|mh||||||1mq|1un|o
+Cahermaclanchy House|mh||||||1te|1uo|o
+Coastal View House|mh||||||1tb|1uj|o
+Country House|ah||||||1n4|1nz|o
+Cullinan's Restaurant & Guesthouse|mh||||||1o4|1pv|o
+Daleview B&B|mh||||||1q9|1vw|o
+Doll's Cottage|mh||||||1n7|1n0|o
+Doolin Cottage B&B|mh||||||1o8|1pd|o
+Doolin Court S/C Cottages|mh||||||1oc|1or|o
+Doolin House B&B|mh||||||1od|1r5|o
+Doolin Sunset|mh||||||1se|21e|o
+Doonmacfelim House B&B|mh||||||1ne|1ob|o
+Dubhlinn House B&B|mh||||||1ob|1p2|o
+Dunroman House|mh||||||1nw|1pf|o
+Fairwinds|mh||||||1p4|1rt|o
+Fisherman's Rest|mh||||||1n6|1n2|o
+Flanagan's Village Hostel|ah||||||1pr|1sb|o
+Glasha Meadows B&B|mh||||||1sy|1u7|o
+Harbor View|mh|4|||||1lk|1vy|o
+Kate's Place B&B|mh||||||1nf|1n4|o
+Killilagh House B&B|mh||||||1p0|1ri|o
+Knockaguilla Country House B & B|mh||||||1pt|227|o
+Lane Lodge|mh|||Lane Lodge Fisher Street Doolin Co. Clare V95 HX47 Ireland|||1n8|1mw|o
+Nellie Dee's B&B|mh||||||1pl|1rx|o
+O'Connor's Guesthouse|mh||||||1o4|1p9|o
+Pairc Lodge|mh||||||1n1|1mm|o
+Rainbow Hostel|ah|||Toomullin|V95 T951||1p2|1rq||1
+Riverfield House B&B|mh||||||1oa|1q5|o
+Sea View House|mh||||||1mx|1nv|o
+Seascape Bed and Breakfast|mh||||||1p8|1qw|o
+St. Anthony's|mh||||||1n1|1n1|o
+Suantrai House B&B|mh||||||1oc|1q9|o
+The Piper's Rest|mh||||||1p3|1rc|o
+Toomullin House B&B|mh||||||1pd|1s0|o
+Trildoon house|mh||||||1kf|1tv|o
+West Haven House|mh||||||1p9|1rx|o
+Aille River Tourist Hostel & Campsite|x|||Aille River|V95 AN80||||m|1
+Atlantic View Cottages|x|||Coogygulla|V95 R5W9||1mq|1ve|m|1
+Ballyvara House|x|||Ballyvara House, Ballyvara|V95 K440||1my|1t2|m|1
+Chalet (nom non renseigné)|ch||||||1mr|1vg|mo
+Cliff View|x|3||Fisher Street|V95 D6V4||||m|1
+Cloghaun Luxury Homes|x|||Ballinalacken|V95 RK2N||||m|1
+Doolin Holiday Homes|ap||||||1lv|1vf|mo
+Doolin Inn|x|||1 Fisher Street, Ballyvara|V95 CC79||1n2|1o2|m|1
+Doolin Riverside Caravan and Camping Park|cp|3||Doolin|V95 KP99||||m|1
+Doolin Village Lodges|x|||Roadford|V95 CP21||||m|1
+Elfin Cottage|x|||Cronagort|V95 H0XD||||m|1
+Half Door Cottage|ap||||||1ox|1rc|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kf|1ty|mo
+Nagles Doolin Camping and Caravan Park|cp|4||Ballaghaline|V95 HX25||||m|1
+Pipers Chair Houses|x|3||Doolin Village, Fitz's Cross|V95 DE2X||||m|1
+Saltcliff Cottage|x|||Lough South|V95 WF38||||m|1
+Sea View House Doolin|x|||Fisher Street|V95 CC6V||||m|1
+Sheedy's Doolin|x|||Teergonean|V95 A0XD||||m|1
+Storytellers Cottage|x|||Luogh South|V95 E4H1||||m|1
+The Lodge Doolin|x|||The Lodge Doolin|V95 DDN0||1nd|1ow|m|1
+The Lodges @ Sea View House Doolin|x|||Fisher Street|V95 PC81||||m|1
+The Wildberry Cottage & Fuschia Cottage|x|||Ballinahawn|V95 T6C0||||m|1
+Wild Meadow Huts|x|4||Hayfield, Tirgoneen|V95 R5P2||||m|1
+Yellow Cottage|x|||Yellow Cottage, Tournahoon|V95 D8N8||||m|1
+Zepher Apartment|ap||||V95 HH2F||1jl|1oq|mo

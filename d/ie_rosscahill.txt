@@ -1,0 +1,4 @@
+@ie_rosscahill|53.6|-7.5|ie|Rosscahill
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ross Castle|x|||Ross Demesne|H91 K25N||1ic|1lq|m|1
+Ross House|ch|||Ross Mountnugent|A82 F8D2||1hq|1hu|mo

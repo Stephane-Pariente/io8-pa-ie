@@ -1,0 +1,18 @@
+@ie_navan|53.4|-6.8|ie|Navan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Newgrange Hotel|h|3|62|Bridge Street|C15 A6WV||1y0|wo||1
+Bellinter House Hotel & Spa|h||43|Bellinter|C15 F2XA||1j1|12a||1
+Ardboyne Hotel|h|4|29|Dublin Road|C15 C9YA||1ut|zm||1
+Athlumney Manor|mh|4|7|Athlumney|C15 PT1W|||||1
+Ballymagarvey House|h||||||1p5|2e1|o
+Ma Dwyer's B&B|mh||||||1vr|z7|o
+Meadow View BnB|mh||||||21a|zz|o
+St. Tomas Bed and Breakfast|mh||||||1x6|14f|o
+Balreask Bar, Restaurant and Guest Accommodation|x|||Balreask, Trim Road|C15 T0CR||||m|1
+Decoy Country Cottages|x|4||Decoy House, Garlow Cross|C15 YY7N||1ku|1nk|m|1
+Ladyrath Lodge|x|||Ladyrath Lodge, Castletown|C15 RRY9||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1xx|zl|mo
+Rambling Rover|x|||Rathdrinagh, Beauparc|C15 PY76||||m|1
+Tara na Rí|x|||Garlow Cross|C15 V9TW||||m|1
+The Old Mill House Rosnaree|x|||Rosnaree, Beauparc|C15 Y5N8||||m|1
+The Townhouse at Leons|x|||Leon's, 22 Market Square|C15 XF40||||m|1

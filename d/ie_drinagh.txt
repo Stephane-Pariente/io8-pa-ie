@@ -1,0 +1,4 @@
+@ie_drinagh|52.1|-6.6|ie|Drinagh
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Killiane Castle Country House & Farm|mh|5|8|Killiane|Y35 E1NC||1hc|165||1
+Killiane Castle Courtyard Apartments|ap|4||Killiane|Y35 E1NC||||m|1

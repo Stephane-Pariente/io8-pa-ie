@@ -1,0 +1,5 @@
+@ie_kilbrittain|51.5|-8.9|ie|Kilbrittain
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Bridgeview Farmhouse|mh|3|4|Granfeen|P72 W544||186|1p1||1
+Glen Country House B&B|mh||||||16v|1i7|o
+Harbour Crest B&B|mh||||||176|1jp|o

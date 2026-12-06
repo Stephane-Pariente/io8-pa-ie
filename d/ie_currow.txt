@@ -1,0 +1,4 @@
+@ie_currow|52.0|-9.7|ie|Currow
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glenbrook House|mh|3|3|Ranalough|V93 TX89||1ge|1l2||1
+Hannah's Cottage|mh||||||1dt|176|o

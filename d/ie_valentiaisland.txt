@@ -1,0 +1,15 @@
+@ie_valentiaisland|51.7|-10.5|ie|Valentia Island
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Royal Valentia|h||29|Knightstown|V23 XR88||1qu|1mw||1
+Atlantic Villa|mh||||||1qr|1lj|o
+Blasket View House Bed and Breakfast|mh||||||1b5|xj|o
+Portmagee Heights|mh||||||1es|yk|o
+Seagull Cottage B&B|mh||||||1cz|10f|o
+Skellig Ring House Budget Accommodation (Hostel)|ah||||||1eu|105|o
+Skelligs view B&B|ah||||||145|1cv|o
+The Ferry Boat|mh||||||1fn|11r|o
+Waterfront B&B|mh||||||1fd|12o|o
+Glanleam House|x|||Glanleam|V23 AC80||||m|1
+Ivy House|x|4||Cable Station Terrace, Knightstown|V23 E275||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1fd|12p|mo
+Valentia Island Caravan & Camping|x|4||Knightstown|V23 Y068||1pu|1kd|m|1

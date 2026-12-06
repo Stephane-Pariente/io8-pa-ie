@@ -1,0 +1,10 @@
+@ie_dublin17|53.2|-6.3|ie|Dublin 17
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Hilton Dublin Airport|h|4|179|Northern Cross, Malahide Road|D17 Y924||1kn|xe||1
+San Juan|mh|3|4|Baskin Lane, Kinsealy|D17 WR89|||||1
+Evergreen B&B|mh||||||1t0|10r|o
+Four Seasons B&B|mh|||Grange Park Green 15|||1fv|116|o
+Oakleigh B&B|mh||||||1t7|1bu|o
+Portmarnock Hotel & Golf Links|h||||||1rt|1c8|o
+Maison d'hôtes (nom non renseigné)|mh|||Grange Park Green 15|||1fu|116|mo
+niham robee|ap||||||1iv|zs|mo

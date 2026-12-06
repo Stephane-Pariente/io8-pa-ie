@@ -1,0 +1,6 @@
+@ie_ballymote|53.9|-8.7|ie|Ballymote
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Coach House Hotel|h|3|12|Grattan Street|F56 NF85||1gf|1fx||1
+Temple House|x||6|Templehouse Demesne|F56 NN50||||m|1
+Leonards Doocastle House|x|||Esker, Doocastle|F56 HW77||||m|1
+Templehouse Cottage|x|||Templehouse Cottage, Templehouse Demesne|F56 R602||||m|1

@@ -1,0 +1,5 @@
+@ie_culdaff|55.1|-7.3|ie|Culdaff
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+McGrory's of Culdaff|h|3|18|Main Street|F93 TP9N|||||1
+McGrory's|h|||Malin Road|||1fr|11c|o
+Maison d'hôtes (nom non renseigné)|mh||||||1iz|11l|mo

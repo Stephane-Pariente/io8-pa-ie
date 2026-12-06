@@ -1,0 +1,5 @@
+@ie_clonbur|0|0|ie|Clonbur
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Fairhill House Hotel|h|3|20|Fairhill House Hotel|F12 KF22|||||1
+Lakeshore House|mh|3|5|Ballard|F12 DP73|||||1
+Island View House|mh|3|3|Dooroy|F12 K651|||||1

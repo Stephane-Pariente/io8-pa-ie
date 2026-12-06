@@ -1,0 +1,5 @@
+@ie_ballyvourney|51.8|-9.3|ie|Ballyvourney
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Abbey Hotel|h|3|39|Flatts|P12 FW30||12s|13i||1
+Airbnb Country House|mh||||||17p|12d|o
+Geararoe B&B|mh||||||1vw|1v0|o

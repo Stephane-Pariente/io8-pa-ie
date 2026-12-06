@@ -1,0 +1,6 @@
+@ie_castlegregory|0|0|ie|Castlegregory
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Shores Country House|mh|5|4|Cappateige|V92 HC43|||||1
+Anchor Caravan Park|cp|4||Aughacasla North|V92 YD42||||m|1
+Atlantic Waves Cottage|x|||Cappateige|V92 C5X9||||m|1
+Green Acres Caravan Park|cp|3||Aughacasla|V92 TK40||||m|1

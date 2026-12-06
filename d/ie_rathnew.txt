@@ -1,0 +1,4 @@
+@ie_rathnew|0|0|ie|Rathnew
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Tinakilly Country House and Restaurant|h|4|52|Tinakilly|A67 EE09|||||1
+Hunters Hotel|h|3|12|Newrath Bridge|A67 TN30|||||1

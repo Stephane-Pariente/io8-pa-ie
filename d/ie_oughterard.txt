@@ -1,0 +1,22 @@
+@ie_oughterard|53.3|-9.5|ie|Oughterard
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Connemara Lake Hotel|h||16|Main Street|H91 TNH5||zr|1e3||1
+Mountain View|mh|4|8|Aughnaure|H91 K6CT|||||1
+Carrown Tober House|mh|4|6|Billymore|H91 A78P|||||1
+Crossriver|mh|3|6|Glann Road|H91 P6Y3|||||1
+Corrib View Country House|mh|3|5|Knockkillaree|H91 YD65|||||1
+Camillaun Lodge|mh|4|4|Eighterard|H91 DD28||112|1e8||1
+Forest Hill|mh|3|4|Derrymoyle|H91 AC93||173|19y||1
+Riverwalk House|mh|4|4|Carrowmanagh|H91 YX90||zv|1ci||1
+The Western Way|mh|3|4|Camp Street|H91 YR98||109|1e0||1
+Woodlands|mh|4|4|Cregg|H91 TR62|||||1
+Abhainn Ruibhe B&B|mh||||||105|1e5|o
+Fough East B&B|mh||||||106|1e7|o
+Lakeland Midsummer Lakehouse|h||||||10o|1o0|o
+Tullaleagan Guesthouse|mh||||||19m|zi|o
+Waterfall Lodge|mh||||||yy|19f|o
+Corrib Lodge|x|||Gortnashingaun|H91 H2HT||||m|1
+Curraghduff Farm|x|||Curraghduff Farm, Glann|H91 R2Y7||||m|1
+Currarevagh House|x|||Currarevagh|H91 X3C2||1a2|147|m|1
+Lough Corrib Escape|x|||Oakland, Glann Road|H91 FTD2||||m|1
+The White Cottage|x|3||Ardnasillagh|H91 X6HX||||m|1

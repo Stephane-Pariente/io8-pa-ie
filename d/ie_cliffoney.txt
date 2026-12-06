@@ -1,0 +1,7 @@
+@ie_cliffoney|54.3|-8.6|ie|Cliffoney
+Beach Hotel|h||||||1a9|160|o
+Pier Head Hotel|h||||||1ae|16c|o
+Slievebawn Bed and Breakfast|mh||||||10f|14z|o
+Chalet (nom non renseigné)|ch||||||16y|1e7|mo
+Chalet (nom non renseigné)|ch||||||198|13t|mo
+Hôtel (nom non renseigné)|h||||||1ad|15z|mo

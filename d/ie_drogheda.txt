@@ -1,0 +1,20 @@
+@ie_drogheda|53.5|-6.6|ie|Drogheda
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The d Hotel|h|4|111|Scotch Hall, Marsh Road|A92 HF5F|||||1
+Boyne Valley Hotel and Country Club|h|3|59|Dublin Road, Stameen|A92 EY89|||||1
+The Marcy Hotel|h|3|27|West Street|A92 A8XF|||||1
+The Glenside|h||17|Dublin Road|A92 Y196|||||1
+Scholars Townhouse Hotel|h|3|16|King Street|A92 ED71||1oi|1xu||1
+Aaron Vale|mh|3|3|85 Ashfield Green|A92 NC42|||||1
+Boyne Valley Hotel|h|3||Dublin Road|A92EY89||1lu|27j|o
+Church Lane Townhouse B&B|mh|||Church Lane 1|||1oe|1xk|o
+Harpur House B&B|mh||||||1o6|1y0|o
+Killowen House B&B|mh||||||1i6|28l|o
+Newgrange Lodge|ah|||Staleen, Donore|A92 PP89||1i1|17p||1
+Spoon and Stars Hostel|ah||||||1n7|1ze|o
+The Waterside|h||||||20j|2j0|o
+Westcourt Hotel|h||||||1nq|1wf|o
+Maison d'hôtes (nom non renseigné)|mh||||||1lk|26f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Narrow West Street 62-63|||1nz|1vg|mo
+Peggy Moore's|x|||Sunday's Gate|A92 V447||||m|1
+Sunday Street Boutique|x|||Sunday's Gate|A92 CF63||||m|1

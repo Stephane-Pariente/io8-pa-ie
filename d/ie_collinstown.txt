@@ -1,0 +1,12 @@
+@ie_collinstown|53.9|-7.8|ie|Collinstown
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Lough Bawn House|mh|3|4|Carrick|N91 EYX4||vl|23h||1
+Eonish Lodge|mh||||||xe|2et|o
+Lakeview|mh||||||we|22d|o
+Nanna Tilly's B&B|mh||||||wm|29x|o
+Lough Bishop House|x||3|Derrynagarragh|N91 CPX6||||m|1
+Chalet (nom non renseigné)|ch||||||1bo|1dh|mo
+Chalet (nom non renseigné)|ch||||||1bb|1dq|mo
+Chalet (nom non renseigné)|ch||||||1b6|1d4|mo
+Chalet (nom non renseigné)|ch||||||1ay|1e1|mo
+Chalet (nom non renseigné)|ch||||||1aq|1d9|mo

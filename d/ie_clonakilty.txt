@@ -1,0 +1,31 @@
+@ie_clonakilty|51.4|-9.1|ie|Clonakilty
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Clonakilty Park Hotel|h|3|96|Clogheen, Park Road|P85 RD23||1o3|1kt||1
+Inchydoney Island Lodge & Spa|h|4|67|Inchydoney|P85 X258||1it|1u3||1
+Fernhill Hotel & Estate|h|4|43|Tawnies Lower|P85 X322|||||1
+The Clonakilty Hotel|h|2|31|Wolfe Tone Street|P85 KN30|||||1
+Dunmore House Hotel|h|4|30|Dunmore|P85 HC03||1gv|1sj||1
+O'Donovan's Hotel|h|2|26|44/45 Pearse Street|P85 V205||1py|1me||1
+Emmet Hotel|h|3|19|2/3 Emmet Square|P85 PC89||1pp|1m0||1
+Imperial Hotel|h||10|Wolfe Tone Street|P85 PX99||1q1|1o1||1
+Ballard House|mh|3|3|Ballymacowen|P85 R234||1u2|1yg||1
+An Súgán Restaurant & Guest House|mh|||Wolfe Tone Street 41|||1q0|1nh|o
+Bay View House|mh|||Old Timoleague Road|||1q3|1oz|o
+Clonakilty Park Hotel Self Catering Homes|x|||Park Road|P85 RD23|||||1
+Duvane Farm|mh|||Ballyduvane|||1og|1c6|o
+Fernhill House Hotel|h||||||1r0|1hd|o
+Glendine|mh||||||1rd|1jx|o
+The Well B&B|mh||||P85 D322||1sf|1ry|o
+Wytchwood|mh||||||1pq|1ld|o
+An Garrán Cóir|x|||Lisavaird, Garranecore|P85 AC62||||m|1
+Appartement touristique (nom non renseigné)|ap||||||1iv|1ub|mo
+Appartement touristique (nom non renseigné)|ap||||||1ny|1ki|mo
+Appartement touristique (nom non renseigné)|ap||||||1o2|1l3|mo
+Ardnavaha Cottages|ch|||Kilmaloda|P85 W110||236|25x|mo
+Chalet (nom non renseigné)|ch||||||15b|1bm|mo
+Desert House Caravan and Camping Park|cp|||Ring Road, Desert|P85 XE29||1pz|1q8|m|1
+Dunowen House|x|4||Dunowen House, Ardfield|P85 DX25||17b|1i3|m|1
+Galley Head Lightkeeper's Cottages - Irish Landmark Trust|x|||Dundeady|P85 PP83||||m|1
+Inchydoney Island Apartments|ap|4||Inchydoney|P85 X258||||m|1
+Mountain Forge Escape|x|||Mountain Common, Ardfield|P85 XK19||1dq|1id|m|1
+The Coach House|ch||||||1qh|1h8|mo

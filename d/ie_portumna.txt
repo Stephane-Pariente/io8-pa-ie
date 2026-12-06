@@ -1,0 +1,4 @@
+@ie_portumna|0|0|ie|Portumna
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Pod Umna|x|||Dominic Street|H53 E953||||m|1
+That Old House - Dominic Street|x|||Dominic Street|H53 P970||||m|1

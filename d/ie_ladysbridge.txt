@@ -1,0 +1,5 @@
+@ie_ladysbridge|51.7|-8.2|ie|Ladysbridge
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Garryvoe Hotel|h|4|80|Garryvoe|P25 DR94||18a|1i8||1
+Chalet (nom non renseigné)|ch||||||1a7|1k8|mo
+Chalet (nom non renseigné)|ch||||||18i|1jt|mo

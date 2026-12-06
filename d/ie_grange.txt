@@ -1,0 +1,13 @@
+@ie_grange|52.5|-8.9|ie|Grange
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Ashgrove House|mh||||||1bz|1v3|o
+Brookville House B&B|mh||||||1bz|1wo|o
+Coonagh Lodge|mh|3|||||1ao|1n3|o
+Grange B&B|mh||||||1hd|1az|o
+Greenhill's Hotel|h|4|||||1cb|1ro|o
+Radisson BLU Hotel & Spa|h||||||1fa|1go|o
+Travelodge|h||||||1c6|1q9|o
+Armada Lodge Apartment|ap|4||Donegal Road, Mountemple|F91 H212||1bw|1sa|m|1
+Milk Harbour Holidays|x|||Carns|F91 TW30||||m|1
+North Shore Sligo|x|||Cloontyprocklis|F91 FTX2||||m|1
+Sligo Self Catering Cottages|x|||Augharrow, Ballinful|F91 N772||||m|1

@@ -1,0 +1,37 @@
+@ie_limerick|52.5|-8.8|ie|Limerick
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Limerick Strand Hotel|h|4|184|Ennis Road|V94 03F2|||||1
+Clayton Hotel Limerick|h|4|158|Steamboat Quay, Dock Road|V94 H6HN|||||1
+Radisson Blu Hotel & Spa Limerick|h|4|154|Ennis Road|V94 YA2R|||||1
+Maldron Hotel Limerick|h|3|142|Roxboro|V94 EDP4||14x|1eb||1
+Limerick City Hotel|h|4|141|Lower Mallow Street|V94 NH93||18p|1ae||1
+The George Boutique Hotel|h|4|125|Shannon Street|V94 FC65||195|1bj||1
+South Court Hotel|h||124||||zl|11x|o
+The Savoy Hotel|h|5|107|Henry Street|V94 EY2P|||||1
+Absolute Hotel Limerick|h|4|99|Sir Harry's Mall|V94 WP52|||||1
+Travelodge Limerick|h|3|72|Ennis Road|V94 R990|||||1
+Greenhills Hotel|h|4|58|Ennis Road|V94 X2RV|||||1
+The Pier Hotel|h|3|54|Sarsfield Street|V94 E6HD|||||1
+The Old Quarter Townhouse|h||43|Little Ellen Street|V94 P386|||||1
+Woodfield House Hotel|h|3|22|Ennis Road|V94 N2CF|||||1
+No 1 Pery Square Hotel & Spa|h|4|21|Georgian Quarter, Pery Square|V94 EKP9||17y|1b8||1
+The Bedford Townhouse|mh|4|12|11-12 Bedford Row|V94 NNPO|||||1
+Absolute Hotel|h|4||Sir Harry's Mall|||1af|1e5|o
+Almeda B&B|mh||||||14u|18m|o
+Avondoyle Bed and Breakfast|mh|3|||||xs|198|o
+Boutique|h||||||19l|1cp|o
+Courtbrack Accommodation|ah|||Courtbrack Avenue, South Circular Road|V94 N6X6|||||1
+Courtbrack Accommodation - Off Campus Accommodation|h|||Courtbrack Avenue|||175|169|o
+Glenlaven|mh||||||1ai|195|o
+Milk Market Inn|mh|||Mungret Street 64|V94 R6N3||19o|1dt|o
+Pery's Best Western|h||||||18k|1bu|o
+Punch’s Courtyard|h|||Punch's Cross|V94 X3T0||15r|19b|o
+Robins Nest|mh|||The Moorings 10|||1f2|1j0|o
+The Bedford Café and Townhouse|h||||||19g|1bs|o
+The Irish House|mh||||||1ai|19a|o
+The Old Quarter|h|||Little Ellen Street|||19n|1cs|o
+Trebor|mh||||||1ae|19g|o
+White House B&B|mh||||V94 DY27||zu|12l|o
+Wilmount|mh||||||1ai|197|o
+Fanningstown House|x|||Fanningstown, Patrickswell|V94 N256||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||xs|198|mo

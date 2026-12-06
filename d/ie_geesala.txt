@@ -1,0 +1,3 @@
+@ie_geesala|0|0|ie|Geesala
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Erris Coast Hotel|h||31|Geesala|F26 H6C2|||||1

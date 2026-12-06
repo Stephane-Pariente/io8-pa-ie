@@ -1,0 +1,29 @@
+@ie_bundoran|54.3|-8.5|ie|Bundoran
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Allingham Arms Hotel|h|4|132|West End|F94 XNH0||1d0|1o4||1
+Great Northern Hotel|h|4|102|Sea Road|F94 YX30||1fi|1pz||1
+Holyrood Hotel|h|4|91|Main Street|F94 N6W9||1de|1pb||1
+Grand Central Hotel|h||65|Main Street|F94 C67P|||||1
+Fitzgeralds Hotel|h|3|16|West End|F94 RT99|||||1
+Augusta|mh||||||1f2|1tt|o
+Bay View|h||||||1d7|1og|o
+Beldoran|mh||||||1f3|1u1|o
+Boathouse Hostel|ah||||||1d2|1mu|o
+Clarkes|mh||||||1ev|1sv|o
+Killavil House|mh||||||1f3|1ty|o
+Maddens|mh||||||1da|1ov|o
+No. 1|mh||||||1d7|1ov|o
+Roughy Hostel|ah||||||1ef|1rl|o
+Sea Bank|mh||||||1d2|1ly|o
+Surf Lodge|mh||||||1ec|1rc|o
+Zephyr Lodge|mh|||West End|||1d2|1lp|o
+Atlantic Apartotel|ap|3||Main Street|F94 ER80||||m|1
+Bundoran Apartments|x|||Apartment 69, Atlantic Point|F94 NY58||||m|1
+Chalet (nom non renseigné)|ch||||||1d6|1m8|mo
+Chalet (nom non renseigné)|ch||||||1ej|1r1|mo
+Chalet (nom non renseigné)|ch||||||1da|1q7|mo
+Chalet (nom non renseigné)|ch||||||1f0|1sk|mo
+Chalet (nom non renseigné)|ch||||||1f9|1tz|mo
+Darty View Caravan Park|ch||||||1di|1rd|mo
+Mountcrest|ch||||||1cn|1ia|mo
+Portbeg Holiday Homes at Donegal Bay|x|||13 Portbeg, Magheracar|F94 P308||||m|1

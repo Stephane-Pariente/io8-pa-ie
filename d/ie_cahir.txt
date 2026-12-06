@@ -1,0 +1,12 @@
+@ie_cahir|52.2|-8.2|ie|Cahir
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Cahir House Hotel|h|3|41|The Square|E21 H244|||||1
+Carrigeen Castle|mh|3|7|Mitchelstown Road|E21 KF74|||||1
+The Rectory|mh||3|Cashel Road|E21 N889|||||1
+Tinsley House|mh|3|3|Old Church Street|E21 KP92||1cp|24o||1
+Hollymount House|mh||||||1ed|1wl|o
+The Lodge|mh||||||1cf|24w|o
+Boolakennedy Self Catering Farm Cottages|x|||Boolakennedy, Ballylooby|E21 FE48||||m|1
+Kilcoran Lodge|ch||||||14n|1cb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cy|22i|mo
+The Apple Camping and Caravan Park|cp|3||Moorstown|E21 YX33||||m|1

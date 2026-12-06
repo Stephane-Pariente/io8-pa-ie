@@ -1,0 +1,11 @@
+@ie_dublin7|53.2|-6.4|ie|Dublin 7
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Staycity Aparthotels Dublin City Centre|h||340|Staycity Aparthotel, Mary Street Little|D07 PKW5||158|105||1
+Ruby Molly Hotel & Bar|h||272|26 - 33 East Arran Street|D07 YY97||154|102||1
+Hampton by Hilton Dublin Four Courts|h|3|253|21-25 Chancery Street, 25 Chancery Street|D07 KX21|||||1
+Maldron Hotel Smithfield|h|4|92|Smithfield Square, Smithfield|D07 RF2Y||15l|xo||1
+easyHotel Dublin City Centre|x|||28 - 31 Benburb Street|DO7 FFK1||151|wh||1
+Auberge de jeunesse (nom non renseigné)|ah|||Mary's Abbey 5|||150|10b|mo
+McGettigan's Townhouse|x|||78 Queen Street, Arran Quay|D07 PW67||||m|1
+Stoneybatter Place|x|||20 Stoneybatter|D07 A324||||m|1
+The Hendrick|x|||6 -11 Hendrick  Street, Smithfield|D07 A8N1||||m|1

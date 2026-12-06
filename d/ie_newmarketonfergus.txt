@@ -1,0 +1,11 @@
+@ie_newmarketonfergus|52.6|-9.1|ie|Newmarket-On-Fergus
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Rine Hotel|h|3|124|Dromoland|V95 EPF5|||||1
+Dromoland Castle Hotel|h|5|121|Dromoland|V95 ATD3||1f0|1hz||1
+Carrygerry Country House|h|3|11|Carrigerry|V95 FE81|||||1
+Cahergal House|mh|4|4|Urlan More|V95 DDC3|||||1
+The Inn at Dromoland|h||||V95 EPF5||1gm|1ff|o
+Chalet (nom non renseigné)|ch||||||1ds|1fv|mo
+Chalet (nom non renseigné)|ch||||||1e6|1fq|mo
+Chalet (nom non renseigné)|ch||||||1eq|1fq|mo
+Thomond House|x|||Dromoland Estate|V95 PF99||||m|1

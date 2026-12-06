@@ -1,0 +1,14 @@
+@ie_maynooth|53.2|-6.8|ie|Maynooth
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Glenroyal Hotel|h|4|170|Straffan Road|W23 C2V1||1dy|1my||1
+Carton House, A Fairmont Managed Hotel|h|5|169|Carton Demesne|W23 TD98|||||1
+Aaronbeg Bed and Breakfast|mh|||Moyglare Road|||1jx|1jb|o
+Ashford House B&B|mh||||||1lx|sy|o
+Ballygoran Lodge (B&B)|mh||||||19z|1u3|o
+Carton House|h||||||1h0|1sv|o
+Celtic Lodge B&B|mh||||||1cp|1nk|o
+Kilcar House B&B|mh||||W23HD91||1c1|1sk|o
+Maynooth Campus Conference and Accommodation|h||||||1dy|1kt|o
+Maynooth College Hospitality - Accommodation|x|||South Campus|W23 DD4R||||m|1
+Maynooth University Apartments|x|||Maynooth University, North Campus|W23 C6T0||||m|1
+Moyglare Manor Self Catering|ch|||Moyglare Road|W23 RT91||1m9|1gc|mo

@@ -1,0 +1,14 @@
+@ie_castletownbere|51.5|-10.1|ie|Castletownbere
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+The Beara Coast Hotel|h|4|16|Cametrignane|P75 WF59||15b|1gt||1
+Summer Hill|mh|4|5|Droum North|P75 FN32|||||1
+Harbour View Bed & Breakfast|mh|||North Road|P75 RH79||16x|1hw|o
+Island View House|mh||||||165|1fw|o
+Knockanroe House|mh||||||15h|1f2|o
+Lynch's on the Pier|h||||||15w|1go|o
+The Old Medical Hall B&B|mh||||||15r|1fs|o
+Birch Tree Cottage Self Catering Accomodation|ch||||||16q|1ek|mo
+Eagle Hill Cottage|ch||||||1bs|1i1|mo
+Harbour View Accommodation|x|||1 Brookfield, North Road|P75 RH79||||m|1
+Lighthouse View Cottage|ch||||||138|1dw|mo
+Stream Lodge|ch|||Derrymihan West|P75 WR13||16r|1k6|mo

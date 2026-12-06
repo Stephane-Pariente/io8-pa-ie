@@ -1,0 +1,3 @@
+@ie_clondalkin|53.2|-6.6|ie|Clondalkin
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Camac Valley Tourist Caravan & Camping Park|cp|4||Corkagh Park, Green Isle Link Road|D22 DR60||td|1f6|m|1

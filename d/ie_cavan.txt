@@ -1,0 +1,17 @@
+@ie_cavan|53.8|-7.6|ie|Cavan
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Farnham Estate|h||158||H12 H6Y8||1k6|1jh|o
+Farnham Estate Spa & Golf Resort|h|4|158|Farnham Estate|H12 H6Y8|||||1
+Cavan Crystal Hotel|h|4|85|Dublin Road|H12 P6E5||1et|1zy||1
+Hotel Kilmore|h|4|74|Dublin Road|H12 F6Y7||1fy|24z||1
+Farnham Arms Hotel|h|3|32|Main Street|H12 Y6E4||1h6|1uq||1
+Annalee House B&B|mh||||||1vj|1pv|o
+Drumlanaught Cottage|mh||||||1j5|1g1|o
+Farnham House Bed and Breakfast|mh||||||1ix|1rh|o
+Farnham View|mh||||||1ho|1ey|o
+Mount Prospect|mh||||||1je|1a3|o
+Murray's B&B|h||||||19x|2uw|o
+Shamrock House|mh||||||1gq|1tn|o
+Cabu by the Lakes|x|||Cabu by the Lakes, Killykeen Forest Holidays|H12 XH36||||m|1
+Farnham Estate Resort Houses|x|||Farnham Estate Spa & Golf Resort, Farnham Estate|H12 H6Y8||||m|1
+Maison d'hôtes (nom non renseigné)|mh||||||1vi|1pw|mo

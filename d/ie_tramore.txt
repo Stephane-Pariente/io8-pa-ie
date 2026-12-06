@@ -1,0 +1,11 @@
+@ie_tramore|52.0|-7.3|ie|Tramore
+#1|Fáilte Ireland, National Quality Assurance Framework Register of Accommodation (open data API v2 CSV) (30/11/2026)
+Majestic Hotel|h|4|58|Lower Branch Road|X91 WC1Y||19c|165||1
+O'Shea's Hotel|h|3|17|Strand Street|X91 YTR5||18e|15k||1
+Rushmere House|mh||6||||19g|168|o
+Sea Court|mh|4|5|Waterford Road|X91 XE97|||||1
+Ardview House|mh||||||19g|168|o
+48 Atlantic Coast|x|||48 Atlantic Coast View, Riverstown|X91 DK57||||m|1
+Atlantic View Caravan Park|ch||||||195|19a|mo
+Fitzmaurice's Caravan & Camping Park|cp|||Old Crobally Road|X91 X2WH||||m|1
+Newtown Cove Caravan and Camping Park|cp|4||Newtown|X91 E099||||m|1
